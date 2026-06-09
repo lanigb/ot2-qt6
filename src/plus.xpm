@@ -1,0 +1,25 @@
+/* XPM */
+static const char *nav_start[] =
+{
+/* width height ncolors chars_per_pixel */
+"13 11 6 1",
+/* colors */
+"A c None",
+"B c #737373737373",
+"C c #939393939393",
+"F c #5D5D5D5D5D5D",
+"G c #404040404040",
+"H c #000000000000",
+/* pixels */
+"GHFAAAAAAAAAA",
+"GHFAAAAAAAAGH",
+"GHFAAAAAAFHHH",
+"GHFAAAABHHHHH",
+"GHFAABHHHHHHH",
+"GHFAFHHHHHHHH",
+"GHFAACGHHHHHH",
+"GHFAAAACHHHHH",
+"GHFAAAAAABHHH",
+"GHFAAAAAAAABH",
+"GHFAAAAAAAAAA",
+};

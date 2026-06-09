@@ -1,0 +1,24 @@
+/* XPM */
+static char *icon_add[] =
+{
+/* width height ncolors chars_per_pixel */
+"11 11 5 1",
+/* colors */
+"A c None",
+"B c #A0A0A0A0A0A0",
+"C c #808080808080",
+"D c #404040404040",
+"E c #000000000000",
+/* pixels */
+"AAABBBBAAAA",
+"AAABEEEAAAA",
+"AAABEEEAAAA",
+"AAABEEEAAAA",
+"CDDDEEEDDDB",
+"DEEEEEEEEEC",
+"DEEEEEEEEEC",
+"BCCCEEECCCB",
+"AAABEEEAAAA",
+"AAABEEEAAAA",
+"AAABEEEAAAA",
+};

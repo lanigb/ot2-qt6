@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE kiviodoc>
+<kiviosheet gridFregHeight="10" gridSnapHeight="10" gridIsSnap="1" gridIsShow="1" mime="application/x-kivio" gridFregWidth="10" gridSnapWidth="10" units="mm" editor="Kivio" gridColor="#c8c8c8" >
+ <ViewItems/>
+ <Options>
+  <DefPaperLayout marginBottom="56.693" width="595.277" marginTop="56.693" marginLeft="56.693" format="A4" height="841.891" marginRight="56.693" orientation="Portrait" />
+ </Options>
+ <KivioStencilSpawnerSet id="Dave Marotti - Basic Flowcharting Shapes I" >
+  <KivioSMLStencilSpawner id="Card" />
+  <KivioSMLStencilSpawner id="Data" />
+  <KivioSMLStencilSpawner id="Decision" />
+  <KivioSMLStencilSpawner id="Direct Data" />
+  <KivioSMLStencilSpawner id="Display" />
+  <KivioSMLStencilSpawner id="Document" />
+  <KivioSMLStencilSpawner id="Internal Storage" />
+  <KivioSMLStencilSpawner id="Loop Limit" />
+  <KivioSMLStencilSpawner id="Manual Input" />
+  <KivioSMLStencilSpawner id="Manual Operation" />
+  <KivioSMLStencilSpawner id="Off-Page Reference" />
+  <KivioSMLStencilSpawner id="On-Page Reference" />
+  <KivioSMLStencilSpawner id="Paper Tape" />
+  <KivioSMLStencilSpawner id="Predefined Process" />
+  <KivioSMLStencilSpawner id="Preperation" />
+  <KivioSMLStencilSpawner id="Process" />
+  <KivioSMLStencilSpawner id="Sequential Data" />
+  <KivioSMLStencilSpawner id="Stored Data" />
+  <KivioSMLStencilSpawner id="Terminator" />
+ </KivioStencilSpawnerSet>
+ <KivioMap>
+  <KivioPage hide="0" name="Page 1" >
+   <PageLayout marginBottom="56.693" width="595.277" marginTop="56.693" marginLeft="56.693" format="A4" height="841.891" marginRight="56.693" orientation="Portrait" />
+   <GuidesLayout/>
+   <KivioLayer flags="1" name="Calque 1" >
+    <KivioSMLStencil setId="Dave Marotti - Basic Flowcharting Shapes I" id="Process" >
+     <Position x="100" y="70" />
+     <Dimension w="72" h="54" />
+     <KivioConnectorTargetList>
+      <KivioConnectorTarget x="100" y="70" />
+      <KivioConnectorTarget x="136" y="70" />
+      <KivioConnectorTarget x="172" y="70" />
+      <KivioConnectorTarget x="172" y="97" />
+      <KivioConnectorTarget x="172" y="124" />
+      <KivioConnectorTarget x="136" y="124" id="1" />
+      <KivioConnectorTarget x="100" y="124" />
+      <KivioConnectorTarget x="100" y="97" />
+     </KivioConnectorTargetList>
+     <KivioShape shapeType="7" name="Process" >
+      <KivioShapeData>
+       <Position x="0" y="0" />
+       <Dimension w="72" h="54" />
+       <KivioLineStyle width="1" capStyle="32" pattern="1" joinStyle="128" color="#000000" />
+       <KivioFillStyle colorStyle="1" color="#ffffff" />
+      </KivioShapeData>
+     </KivioShape>
+     <KivioShape shapeType="12" name="Text" >
+      <KivioShapeData>
+       <Position x="0" y="0" />
+       <Dimension w="72" h="54" />
+       <KivioLineStyle width="1" capStyle="32" pattern="1" joinStyle="128" color="#000000" />
+       <KivioTextStyle vTextAlign="64" isHtml="0" hTextAlign="4" text="Démarrage OT2" >
+        <Font fixedPitch="0" size="12" strikeOut="0" family="Arial" bold="0" underline="0" color="#000000" italic="0" />
+       </KivioTextStyle>
+       <KivioFillStyle colorStyle="1" color="#ffffff" />
+      </KivioShapeData>
+     </KivioShape>
+    </KivioSMLStencil>
+    <KivioSMLStencil setId="Dave Marotti - Basic Flowcharting Shapes I" id="Process" >
+     <Position x="100" y="150" />
+     <Dimension w="72" h="54" />
+     <KivioConnectorTargetList>
+      <KivioConnectorTarget x="100" y="150" />
+      <KivioConnectorTarget x="136" y="150" id="2" />
+      <KivioConnectorTarget x="172" y="150" />
+      <KivioConnectorTarget x="172" y="177" />
+      <KivioConnectorTarget x="172" y="204" />
+      <KivioConnectorTarget x="136" y="204" id="3" />
+      <KivioConnectorTarget x="100" y="204" />
+      <KivioConnectorTarget x="100" y="177" />
+     </KivioConnectorTargetList>
+     <KivioShape shapeType="7" name="Process" >
+      <KivioShapeData>
+       <Position x="0" y="0" />
+       <Dimension w="72" h="54" />
+       <KivioLineStyle width="1" capStyle="32" pattern="1" joinStyle="128" color="#000000" />
+       <KivioFillStyle colorStyle="1" color="#ffffff" />
+      </KivioShapeData>
+     </KivioShape>
+     <KivioShape shapeType="12" name="Text" >
+      <KivioShapeData>
+       <Position x="0" y="0" />
+       <Dimension w="72" h="54" />
+       <KivioLineStyle width="1" capStyle="32" pattern="1" joinStyle="128" color="#000000" />
+       <KivioTextStyle vTextAlign="64" isHtml="0" hTextAlign="4" text="lecture prefs
+" >
+        <Font fixedPitch="0" size="12" strikeOut="0" family="Arial" bold="0" underline="0" color="#000000" italic="0" />
+       </KivioTextStyle>
+       <KivioFillStyle colorStyle="1" color="#ffffff" />
+      </KivioShapeData>
+     </KivioShape>
+    </KivioSMLStencil>
+    <KivioPluginStencil setId="Kivio - Internal - Do Not Touch" id="Dave Marotti - Straight Connector" >
+     <KivioStencilProperties>
+      <Kivio1DProperties connectorWidth="36" needsWidth="0" />
+      <KivioLineStyle width="1" capStyle="32" pattern="1" joinStyle="128" color="#000000" />
+      <KivioFillStyle colorStyle="1" color="#ffffff" />
+      <KivioTextStyle vTextAlign="64" isHtml="0" hTextAlign="4" text="" >
+       <Font fixedPitch="0" size="12" strikeOut="0" family="Arial" bold="0" underline="0" color="#000000" italic="0" />
+      </KivioTextStyle>
+      <KivioConnectorList>
+       <KivioConnectorPoint x="136" y="150" connectable="1" targetId="2" />
+       <KivioConnectorPoint x="136" y="124" connectable="1" targetId="1" />
+       <KivioConnectorPoint x="154" y="137" connectable="0" />
+       <KivioConnectorPoint x="118" y="137" connectable="0" />
+       <KivioConnectorPoint x="266" y="187" connectable="0" />
+      </KivioConnectorList>
+      <CustomData>
+       <KivioArrowHeads>
+        <KivioArrowHead w="10" l="10" type="0" cut="0" />
+        <KivioArrowHead w="10" l="10" type="0" cut="0" />
+       </KivioArrowHeads>
+      </CustomData>
+     </KivioStencilProperties>
+    </KivioPluginStencil>
+    <KivioSMLStencil setId="Dave Marotti - Basic Flowcharting Shapes I" id="Decision" >
+     <Position x="70" y="240" />
+     <Dimension w="130" h="54" />
+     <KivioConnectorTargetList>
+      <KivioConnectorTarget x="135" y="240" id="4" />
+      <KivioConnectorTarget x="167.5" y="253.5" />
+      <KivioConnectorTarget x="200" y="267" id="5" />
+      <KivioConnectorTarget x="167.5" y="280.5" />
+      <KivioConnectorTarget x="135" y="294" id="6" />
+      <KivioConnectorTarget x="102.5" y="280.5" />
+      <KivioConnectorTarget x="70" y="267" />
+      <KivioConnectorTarget x="102.5" y="253.5" />
+     </KivioConnectorTargetList>
+     <KivioShape shapeType="5" name="Decision" >
+      <KivioShapeData>
+       <Position x="0" y="0" />
+       <Dimension w="72" h="72" />
+       <KivioLineStyle width="1" capStyle="32" pattern="1" joinStyle="128" color="#000000" />
+       <KivioFillStyle colorStyle="1" color="#ffffff" />
+      </KivioShapeData>
+     </KivioShape>
+     <KivioShape shapeType="12" name="Text" >
+      <KivioShapeData>
+       <Position x="18" y="13.5" />
+       <Dimension w="36" h="27" />
+       <KivioLineStyle width="1" capStyle="32" pattern="1" joinStyle="128" color="#000000" />
+       <KivioTextStyle vTextAlign="64" isHtml="0" hTextAlign="4" text="lang définie?" >
+        <Font fixedPitch="0" size="12" strikeOut="0" family="Arial" bold="0" underline="0" color="#000000" italic="0" />
+       </KivioTextStyle>
+       <KivioFillStyle colorStyle="1" color="#ffffff" />
+      </KivioShapeData>
+     </KivioShape>
+    </KivioSMLStencil>
+    <KivioPluginStencil setId="Kivio - Internal - Do Not Touch" id="Dave Marotti - Straight Connector" >
+     <KivioStencilProperties>
+      <Kivio1DProperties connectorWidth="36" needsWidth="0" />
+      <KivioLineStyle width="1" capStyle="32" pattern="1" joinStyle="128" color="#000000" />
+      <KivioFillStyle colorStyle="1" color="#ffffff" />
+      <KivioTextStyle vTextAlign="64" isHtml="0" hTextAlign="4" text="" >
+       <Font fixedPitch="0" size="12" strikeOut="0" family="Arial" bold="0" underline="0" color="#000000" italic="0" />
+      </KivioTextStyle>
+      <KivioConnectorList>
+       <KivioConnectorPoint x="135" y="240" connectable="1" targetId="4" />
+       <KivioConnectorPoint x="136" y="204" connectable="1" targetId="3" />
+       <KivioConnectorPoint x="153.493" y="222.5" connectable="0" />
+       <KivioConnectorPoint x="117.507" y="221.5" connectable="0" />
+       <KivioConnectorPoint x="133" y="222" connectable="0" />
+      </KivioConnectorList>
+      <CustomData>
+       <KivioArrowHeads>
+        <KivioArrowHead w="10" l="10" type="0" cut="0" />
+        <KivioArrowHead w="10" l="10" type="0" cut="0" />
+       </KivioArrowHeads>
+      </CustomData>
+     </KivioStencilProperties>
+    </KivioPluginStencil>
+    <KivioSMLStencil setId="Dave Marotti - Basic Flowcharting Shapes I" id="Process" >
+     <Position x="310" y="240" />
+     <Dimension w="122" h="90" />
+     <KivioConnectorTargetList>
+      <KivioConnectorTarget x="310" y="240" />
+      <KivioConnectorTarget x="371" y="240" />
+      <KivioConnectorTarget x="432" y="240" />
+      <KivioConnectorTarget x="432" y="285" />
+      <KivioConnectorTarget x="432" y="330" />
+      <KivioConnectorTarget x="371" y="330" />
+      <KivioConnectorTarget x="310" y="330" />
+      <KivioConnectorTarget x="310" y="285" />
+     </KivioConnectorTargetList>
+     <KivioShape shapeType="7" name="Process" >
+      <KivioShapeData>
+       <Position x="0" y="0" />
+       <Dimension w="72" h="54" />
+       <KivioLineStyle width="1" capStyle="32" pattern="1" joinStyle="128" color="#000000" />
+       <KivioFillStyle colorStyle="1" color="#ffffff" />
+      </KivioShapeData>
+     </KivioShape>
+     <KivioShape shapeType="12" name="Text" >
+      <KivioShapeData>
+       <Position x="0" y="0" />
+       <Dimension w="72" h="54" />
+       <KivioLineStyle width="1" capStyle="32" pattern="1" joinStyle="128" color="#000000" />
+       <KivioTextStyle vTextAlign="64" isHtml="0" hTextAlign="4" text="trouver translator adéquat
+installer translator" >
+        <Font fixedPitch="0" size="12" strikeOut="0" family="Arial" bold="0" underline="0" color="#000000" italic="0" />
+       </KivioTextStyle>
+       <KivioFillStyle colorStyle="1" color="#ffffff" />
+      </KivioShapeData>
+     </KivioShape>
+    </KivioSMLStencil>
+    <KivioSMLStencil setId="Dave Marotti - Basic Flowcharting Shapes I" id="Process" >
+     <Position x="60" y="320" />
+     <Dimension w="133.333" h="60" />
+     <KivioConnectorTargetList>
+      <KivioConnectorTarget x="60" y="320" />
+      <KivioConnectorTarget x="126.667" y="320" id="7" />
+      <KivioConnectorTarget x="193.333" y="320" />
+      <KivioConnectorTarget x="193.333" y="350" id="8" />
+      <KivioConnectorTarget x="193.333" y="380" />
+      <KivioConnectorTarget x="126.667" y="380" />
+      <KivioConnectorTarget x="60" y="380" />
+      <KivioConnectorTarget x="60" y="350" />
+     </KivioConnectorTargetList>
+     <KivioShape shapeType="7" name="Process" >
+      <KivioShapeData>
+       <Position x="0" y="0" />
+       <Dimension w="72" h="54" />
+       <KivioLineStyle width="1" capStyle="32" pattern="1" joinStyle="128" color="#000000" />
+       <KivioFillStyle colorStyle="1" color="#ffffff" />
+      </KivioShapeData>
+     </KivioShape>
+     <KivioShape shapeType="12" name="Text" >
+      <KivioShapeData>
+       <Position x="0" y="0" />
+       <Dimension w="72" h="54" />
+       <KivioLineStyle width="1" capStyle="32" pattern="1" joinStyle="128" color="#000000" />
+       <KivioTextStyle vTextAlign="64" isHtml="0" hTextAlign="4" text="Trouver la locale
+fixer lang" >
+        <Font fixedPitch="0" size="12" strikeOut="0" family="Arial" bold="0" underline="0" color="#000000" italic="0" />
+       </KivioTextStyle>
+       <KivioFillStyle colorStyle="1" color="#ffffff" />
+      </KivioShapeData>
+     </KivioShape>
+    </KivioSMLStencil>
+    <KivioPluginStencil setId="Kivio - Internal - Do Not Touch" id="Dave Marotti - Straight Connector" >
+     <KivioStencilProperties>
+      <Kivio1DProperties connectorWidth="36" needsWidth="0" />
+      <KivioLineStyle width="1" capStyle="32" pattern="1" joinStyle="128" color="#000000" />
+      <KivioFillStyle colorStyle="1" color="#ffffff" />
+      <KivioTextStyle vTextAlign="64" isHtml="0" hTextAlign="4" text="Non" >
+       <Font fixedPitch="0" size="12" strikeOut="0" family="Arial" bold="0" underline="0" color="#000000" italic="0" />
+      </KivioTextStyle>
+      <KivioConnectorList>
+       <KivioConnectorPoint x="126.667" y="320" connectable="1" targetId="7" />
+       <KivioConnectorPoint x="135" y="294" connectable="1" targetId="6" />
+       <KivioConnectorPoint x="147.974" y="312.494" connectable="0" />
+       <KivioConnectorPoint x="113.692" y="301.506" connectable="0" />
+       <KivioConnectorPoint x="135.833" y="307" connectable="0" />
+      </KivioConnectorList>
+      <CustomData>
+       <KivioArrowHeads>
+        <KivioArrowHead w="10" l="10" type="0" cut="0" />
+        <KivioArrowHead w="10" l="10" type="0" cut="0" />
+       </KivioArrowHeads>
+      </CustomData>
+     </KivioStencilProperties>
+    </KivioPluginStencil>
+    <KivioPluginStencil setId="Kivio - Internal - Do Not Touch" id="Dave Marotti - Straight Connector" >
+     <KivioStencilProperties>
+      <Kivio1DProperties connectorWidth="36" needsWidth="0" />
+      <KivioLineStyle width="1" capStyle="32" pattern="1" joinStyle="128" color="#000000" />
+      <KivioFillStyle colorStyle="1" color="#ffffff" />
+      <KivioTextStyle vTextAlign="64" isHtml="0" hTextAlign="4" text="oui" >
+       <Font fixedPitch="0" size="12" strikeOut="0" family="Arial" bold="0" underline="0" color="#000000" italic="0" />
+      </KivioTextStyle>
+      <KivioConnectorList>
+       <KivioConnectorPoint x="310" y="270" connectable="1" />
+       <KivioConnectorPoint x="200" y="267" connectable="1" targetId="5" />
+       <KivioConnectorPoint x="255.491" y="250.507" connectable="0" />
+       <KivioConnectorPoint x="254.509" y="286.493" connectable="0" />
+       <KivioConnectorPoint x="255" y="268.5" connectable="0" />
+      </KivioConnectorList>
+      <CustomData>
+       <KivioArrowHeads>
+        <KivioArrowHead w="10" l="10" type="0" cut="0" />
+        <KivioArrowHead w="10" l="10" type="0" cut="0" />
+       </KivioArrowHeads>
+      </CustomData>
+     </KivioStencilProperties>
+    </KivioPluginStencil>
+    <KivioPluginStencil setId="Kivio - Internal - Do Not Touch" id="Dave Marotti - Straight Connector" >
+     <KivioStencilProperties>
+      <Kivio1DProperties connectorWidth="36" needsWidth="0" />
+      <KivioLineStyle width="1" capStyle="32" pattern="1" joinStyle="128" color="#000000" />
+      <KivioFillStyle colorStyle="1" color="#ffffff" />
+      <KivioTextStyle vTextAlign="64" isHtml="0" hTextAlign="4" text="" >
+       <Font fixedPitch="0" size="12" strikeOut="0" family="Arial" bold="0" underline="0" color="#000000" italic="0" />
+      </KivioTextStyle>
+      <KivioConnectorList>
+       <KivioConnectorPoint x="300" y="270" connectable="1" />
+       <KivioConnectorPoint x="193.333" y="350" connectable="1" targetId="8" />
+       <KivioConnectorPoint x="235.867" y="295.6" connectable="0" />
+       <KivioConnectorPoint x="257.467" y="324.4" connectable="0" />
+       <KivioConnectorPoint x="246.667" y="310" connectable="0" />
+      </KivioConnectorList>
+      <CustomData>
+       <KivioArrowHeads>
+        <KivioArrowHead w="10" l="10" type="0" cut="0" />
+        <KivioArrowHead w="10" l="10" type="0" cut="0" />
+       </KivioArrowHeads>
+      </CustomData>
+     </KivioStencilProperties>
+    </KivioPluginStencil>
+   </KivioLayer>
+  </KivioPage>
+ </KivioMap>
+</kiviosheet>

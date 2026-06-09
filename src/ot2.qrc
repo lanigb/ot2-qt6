@@ -1,0 +1,27 @@
+<RCC>
+    <qresource prefix="/" >
+	 <file>base_content.sql</file>
+        <file>base_mysql.sql</file>
+        <file>base_sqlite.sql</file>
+	<file>update_base_content_nl.sql</file>
+	<file>update_base_content_sp.sql</file>
+        <file>close_tab.png</file>
+        <file>icon_add.xpm</file>
+        <file>nav_back.png</file>
+        <file>nav_end.png</file>
+        <file>nav_forward.png</file>
+        <file>nav_start.png</file>
+        <file>sort_asc.png</file>
+        <file>sort_desc.png</file>
+	<file>question_24.png</file>
+	<file>header.htm</file>
+	<file>ot2.french.qm</file>
+        <file>ot2.german.qm</file>
+        <file>ot2.dutch.qm</file>
+        <file>ot2.spanish.qm</file>
+ 	<file>qt_de.qm</file>
+	<file>qt_fr.qm</file>
+	<file>qt_nl.qm</file>
+	<file>qt_es.qm</file>
+    </qresource>
+</RCC>

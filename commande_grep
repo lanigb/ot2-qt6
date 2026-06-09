@@ -1,0 +1,2 @@
+grep -rn "Qt::LocalDate\|Qt::SystemLocaleDate\|Qt::SystemLocaleLongDate\|Qt::SystemLocaleShortDate" src/*.cpp src/*.h
+

@@ -1,0 +1,23 @@
+#! /bin/bash
+# A script to create and relocate frameworks in the app bundle
+# © Michael Petre
+# Modified Alain Bertrand 2009
+
+qtloc=~
+mkdir -p bin/ot2.app/Contents/Frameworks
+for i in `otool -L bin/ot2.app/Contents/MacOS/ot2 | awk ' /qt4/ { print $1 }'`
+do
+j=`expr $i : '\(.*.framework\).*'`
+cp -R $j bin/ot2.app/Contents/Frameworks
+done
+
+# Rename and relocate the frameworks inside the frameworks
+cd bin
+
+for k in Core Gui Sql Xml ;
+do
+
+install_name_tool -change $qtloc/qt4/lib/QtCore.framework/Versions/4/QtCore @executable_path/../Frameworks/QtCore.framework/Versions/4/QtCore ot2.app/Contents/Frameworks/Qt${k}.framework/Versions/4/Qt${k}
+install_name_tool -id @executable_path/../Frameworks/Qt${k}.framework/Versions/4/Qt${k} ot2.app/Contents/Frameworks/Qt${k}.framework/Versions/4/Qt${k}
+install_name_tool -change $qtloc/qt4/lib/Qt${k}.framework/Versions/4/Qt${k} @executable_path/../Frameworks/Qt${k}.framework/Versions/4/Qt${k} ot2.app/Contents/MacOS/ot2
+done

@@ -1,0 +1,37 @@
+<!--
+/***************************************************************************
+                          styles.ccs  -  description
+                             -------------------
+    begin                : 2002
+    copyright            : (C) 2002 by Jean Christophe Godard
+    email                : jc@freesoft.be
+
+    Style sheet for Bud
+ ***************************************************************************/
+
+/***************************************************************************
+ *                                                                         *
+ *   This program is free software; you can redistribute it and/or modify  *
+ *   it under the terms of the GNU General Public License as published by  *
+ *   the Free Software Foundation; either version 2 of the License, or     *
+ *   (at your option) any later version.                                   *
+ *                                                                         *
+ ***************************************************************************/
+-->
+body,td,th,a,p,h1,h2,h3,h4,h5,h6,input,select,textarea {font-family:Verdana,Arial,Helvetica,sans-serif}
+
+body,td,th {color:#003366; font-size:10pt; border-width:0px; margin:0px}
+
+input,select,textarea {font-size:12pt; font-weight:normal}
+input  {text-align: left}
+s1 {text-align: left}
+h1,h2,h3,h4,h5,h6,.t1,.t2,.t3 {color:#996633; font-weight:bold}
+.t1 {font-size:12pt}
+.t2 {font-size:14pt}
+.t3 {font-size:18pt}
+.p4 {font-size:16pt}
+.s1  {font-size:10pt}
+:link {color:#000000}
+:visited {color:#666666}
+:active {color:#000000}
+

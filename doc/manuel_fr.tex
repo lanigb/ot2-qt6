@@ -1,0 +1,233 @@
+\documentclass[10pt,frenchb]{article}
+\usepackage{ucs}
+\usepackage[utf8]{inputenc} 
+\usepackage{geometry}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{babel}
+\usepackage{picins}
+\usepackage{subfigure}
+\usepackage{babel}
+\usepackage{subfigure}
+\usepackage{epsfig}
+\usepackage{fourier}
+\usepackage[obeyspaces]{url}
+\usepackage{hyperref}
+
+
+
+
+\makeatletter
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% User specified LaTeX commands.
+\geometry{verbose,a4paper,tmargin=1.5cm,bmargin=2.5cm,lmargin=1.5cm,rmargin=1cm}
+%\renewcommand{\thesection}{\Roman{section}}
+%\renewcommand{\thesubsection}{\Alph{subsection}]}
+%\renewcommand{\thesubsubsection}{\arabic{subsubsection}}
+
+
+ \newcommand*{\url@emstyle}{\renewcommand*{\UrlFont}{\em}}
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%% User specified LaTeX commands.
+
+\date{}
+\author{Alain Bertrand}
+
+\makeatother
+
+ 
+\begin{document}
+%providecommand*{\UrlFont}{}
+% \DeclareUrlCommand \path {\urlstyle{em}}
+\title{Manuel d'utilisation d'OT2}
+\maketitle
+\tableofcontents
+\newpage
+\section{Démarrage rapide}
+Cette rubrique va vous permettre d'installer OT2 en moins de 5 minutes.
+\subsection{Téléchargement}
+Pour télécharger OT2, vous devez aller sur le site sourceforge, l'adresse des téléchargements  est :
+\begin{center}
+ \url{http://sourceforge.net/project/showfiles.php?group_id=99249}
+\end{center}
+Vous aurez alors le choix entre différentes versions d'OT2. Choisissez la dernière. Au moment de la rédaction de ce document il s'agît de la version : 1.0.1. Nous allons donc choisir ce fichier qui se nomme \emph{ot2-win-1.0.1-setup.exe}, le votre aura un nom similaire. Nous allons maintenant pouvoir l'installer.
+\subsection{Installation}
+L'installation est simple : double-cliquez sur le fichier que vous venez de télécharger et répondez aux questions. L'installateur se chargera du reste.
+\par Vous devez maintenant créer un dossier pour stocker toutes les données afférentes à votre collection. Dans la suite de ce manuel, ce dossier sera appelé \emph{macollection}. Nous allons maintenant pouvoir exécuter le logiciel pour la première fois. 
+\subsection{Initialisation}
+Pour exécuter OT2, lancer le programme en double-cliquant sur le fichier ot2.exe ou choississez Ot2 dans le menu application du menu démarrer. Lors de la première exécution du logiciel, vous allez devoir configurer quelques paramètres,
+une fenêtre de dialogue s'ouvre donc pour vous informer que vous allez devoir répondre aux questions suivantes que nous allons détailler ensemble. Cliquer sur le bouton suivant pour accéder à l'écran présenté sur la figure \ref{fig:1}.  
+\begin{figure}
+	\centering
+	\includegraphics[width=10 cm,bb=0 0 236 150]{images/wiz2_fr.jpg}
+% wiz2_fr.jpg: 300dpi, width=2.00cm, height=1.27cm, bb=0 0 236 150
+	\caption{L'écran de configuration de base}
+	\label{fig:1}
+\end{figure}
+
+\begin{itemize}
+\item La première question est le nom que vous voulez donner  à votre collection. Pour la suite du document, nous l'appelerons \emph{bonsai}.
+
+\item La seconde permet de donner le chemin du dossier où seront stockées toutes les données de votre collection. Dans notre cas, nous choisirons le dossier \emph{macollection} , en cliquant sur le bouton \emph{choisir}, il faudra naviguer jusqu'à trouver le bon nom de dossier comme le montre la figure \ref{fig:2}
+
+\item La dernière question concerne le choix de votre éditeur graphique, c'est à dire le logiciel que vous utilisez pour modifier des photos. Sous windows, il peut s'agir de \emph{Photoshop, Photofiltre, Paint}, etc. Si vous n'en avez aucun, ne pascocher la case correspondante comme sur la figure \ref{fig:1}. Sinon utiliser le bouton \emph{choisir}, pour sélectionner le fichier exécutable de  votre éditeur, nous préciserons ceci dans la suite du document. A ce stade votre logiciel est opérationnel.
+\end{itemize}
+ \begin{figure}
+	\centering
+	\includegraphics[width=10cm, keepaspectratio,bb=0 0 209 146]{images/wiz1_fr.jpg}
+% wiz1_fr.jpg: 300dpi, width=1.77cm, height=1.24cm, bb=0 0 209 146
+	\caption{Choix du dossier \emph{macollection}}
+	\label{fig:2}
+\end{figure}
+\subsection{Utilisation }
+
+
+Vous venez de terminer la configuration du programme. L'écran ressemble donc à la photo \ref{fig:3}. La fenêtre principale est divisée en deux, la partie gauche comporte quatre onglets : \emph{Arbres, évènements, photos, pots}. Nous allons d'abord nous occuper de cette partie.
+\begin{figure}[h!]
+	\centering
+	\includegraphics[bb=0 0 403 319]{images/main1_fr.jpg}
+% main1_fr.jpg: 300dpi, width=3.41cm, height=2.70cm, bb=0 0 403 319
+	\caption{Fenêtre principale du programme}
+	\label{fig:3}
+\end{figure}
+
+\subsubsection{Ajout ou modification d'un arbre}
+Lors de son initialisation, la base de donnée a créé un arbre "test". Comme ce nom a peu de chances de vous plaire, modifions-le ensemble. Avec le bouton droit de la souris, cliquez sur la rangée qui en présente le résumé. Un menu surgit, sélectionnez l'élément \emph{Modifier les données de l'arbre}. Un dialogue comme celui présenté sur la figure \ref{fig:4} apparaît. Les champs marqués d'une croix rouge doivent impérativement être remplis avant que le bouton \emph{Accepter} soit actif. Choisissez les valeurs qui vous conviennent, l'ensemble ne devrait pas poser de difficultés sauf éventuellement l'intitulé \emph{dérivation} dans le type d'origine. Nous y reviendrons plus loin dans ce manuel. En ce qui nous concerne, nous avons juste changé le nom de \emph{test} en \emph{mon bâton} et l'espèce en \emph{Acer palmatum}. Cliquez sur le bouton \emph{Accepter}. Le dialogue se ferme et les données de l'arbre dans l'onglet \emph{arbres} se mettent à jour.
+\begin{figure}
+	\centering
+	\includegraphics[bb=0 0 396 301]{images/newtree_fr.jpg}
+% newtree_fr.jpg: 71.12dpi, width=14.14cm, height=10.75cm, bb=0 0 396 301
+	\caption{Dialogue pour la création ou la modification d'un arbre}
+	\label{fig:4}
+\end{figure}
+\par L'ajout d'un nouvel arbre se fait de manière similaire : cliquer sur le bouton \emph{Ajouter un arbre}, remplir les champs du dialogue, cliquer sur \emph{Accepter}. Le résumé correspondant à l'arbre que vous venez d'ajouter apparaît.
+\subsubsection{Ajout de photos à un arbre}
+Avant de commencer, une petite précision : lors de l'installation, nous avons choisi le dossier \emph{macollection} comme devant contenir nos données. Lors de l'initialisation du programme, des éléments ont été ajoutés, voir capture d'écran de la figure \ref{fig:5}.
+\begin{figure}[h!]
+	\centering
+	\includegraphics[bb=0 0 225 102]{images/macollection_fr.jpg}
+% macollection_fr.jpg: 300dpi, width=1.04cm, height=1.19cm, bb=0 0 123 141
+	\caption{Structure du dossier \emph{macollection}}
+	\label{fig:5}
+\end{figure}
+
+
+ Le fichier \emph{bonsai.otq} correspond à la base de données où sont gardés tous les renseignements concernant votre collection. Le dossier \emph{arrivages} est justement prévu, même si ce n'est pas obligatoire, pour y mettre les photos que l'on veut rajouter à la collection. Glissons y donc une photo de \emph{mon bâton}, cliquons encore du bouton droit de la souris sur le résumé, et choisissons  \emph{Ajouter une photo}.
+Une fenêtre de dialogue s'ouvre; appuyons sur le bouton \emph{Choisir} : le dialogue de choix de fichier s'ouvre dans le dossier \emph{arrivages}, choisissons le fichier qui nous intéresse (si la photo n'est pas dans ce dossier vous pouvez naviguer librement dans votre disque dur pour le trouver), \emph{Accepter}. Le dialogue d'ajout de photo ressemble alors à la figure \ref{fig:6}.
+\begin{figure}[h!]
+	\centering
+	\includegraphics[bb=0 0 299 244]{images/newpic_fr.jpg}
+% newpic_fr.jpg: 71.12dpi, width=10.68cm, height=8.71cm, bb=0 0 299 244
+	\caption{Dialogue d'ajout d'une photo}
+	\label{fig:6}
+\end{figure}
+
+Les champs marqués d'une croix rouge sont obligatoires, lorsque le dialogue est lancé comme nous l'avons fait, deux de ces champs, \emph{Type  } et \emph{Référence } sont pré-remplis et ne peuvent pas être modifiés. Pour l'instant, ne cochons pas l'option \emph{Utiliser la photo comme défaut}. Le rôle de ce choix est expliqué plus loin. Le dialogue comporte aussi une liste d'option de redimensionnement. Il n'est pas obligatoire de redimensionner, mais l'utilisation de photos trop lourdes peut ralentir sensiblement l'affichage. À vous de trouver le compromis qui correspond à votre ordinateur. Notez aussi que par défaut, une copie de la photo non redimensionnée est faite : vous ne perdez donc pas d'information lors de cette opération. Appuyons sur \emph{Accepter}.
+\par
+Vous observez alors qu'une photo réduite s'affiche alors automatiquement dans le résumé correspondant à \emph{mon bâton}. Si vous cliquez sur l'onglet \emph{photos}, vous constatez qu'il a aussi été mis à jour et qu'une vignette de la photo s'affiche dans la liste.
+\par Si vous explorer les sous dossiers du dossier \emph{macollection}, vous constatez alors :
+\begin{itemize}
+\item Que le dossier \emph{arrivages} est vide,
+\item que le dossier \emph{images} contient la photo redimensionnée qui sera utilisé pour l'affichage dans le programme,
+\item que le dossier \emph{originaux} contient la photo...originale et 
+\item que le dossier \emph{vignettes} contient un fichier du type \emph{thu\_ + nomdemaphoto}. Ce sont ces fichiers qui sont utilisés pour l'affichage dans les listes.
+\end{itemize}
+
+\subsubsection{Ajout d'évènements à un arbre}
+Un \emph{évènement} est \og{}quelque chose \fg{} qui arrive à votre arbre : le plus souvent cela sera un travail,mais cela peut aussi être une maladie, une exposition etc. Pour des raisons pédagogiques, nous allons ajouter deux évènements à \emph{mon bâton}.
+Cliquons donc encore du bouton droit sur le résumé, et choisissons \emph{Ajouter un évènement}. Le dialogue correspondant s'ouvre (Figure \ref{fig:7}.
+\begin{figure}[h!]
+	\centering
+	\includegraphics[bb=0 0 297 170]{images/newevent_fr1.jpg}
+% newevent_fr1.jpg: 71.12dpi, width=10.61cm, height=6.07cm, bb=0 0 297 170
+	\caption{Dialogue d'ajout d'évènement}
+	\label{fig:7}
+\end{figure}
+Comme d'habitude, les champs marqués d'une croix rouge doivent être remplis. Lorsque le dialogue est lancé ainsi, le champ \emph{Appliqué à } est prérempli et ne peut-être modifié. Toujours pour des raisons pédagogiques, nous allons ajouter un évènement fait dans le passé, par exemple un rempotage fait au printemps précédent. Ajustons donc la date \emph{Prévu pour } à une date passée, par exemple le  1\ier mars 2005, sans oublier que suite à un bug, il faut taper à la main les chiffres des années et non pas utiliser les flèches. Cochons aussi l'option \emph{Marquer comme fait} et mettons-y la même date que plus haut. Cliquons sur \emph{Accepter}.
+Recommençons le même processus. Cette fois-ci, nous allons fixer un évènement dans le futur. Cette fois, ce sera une exposition de quartier, la $\mathrm{ Kokuf\overline{u}ten }$. 2007, l'arbre ne sera pas prêt, 2008, c'est un peu tôt, va pour 2009. Il ne faut donc pas cocher la case \emph{Marquer comme fait}. Cliquons sur \emph{Accepter}. Le deuxième \emph{évènement} a été enregistré.
+\par
+Cliquons maintenant sur l'onglet \emph{évènements}. Les résumés des deux évènements s'affichent. Modifions le choix \emph{Tous les évènements} dans le menu déroulant en haut à droite du texte \emph{Voir} par l'une ou l'autre des possibilités et observons les différences. Sont considérés comme \og{} imminents \fg{} les évènements devant être réalisés dans moins d'un mois. Vous pouvez aussi imprimer cette liste pour l'emmener au jardin.
+\par
+Revenons à l'onglet \emph{arbres}, Si nous double-cliquons sur le résumé , un nouvel onglet s'ouvre dans la partie droite de la fenêtre qui récapitule par ordre chronologique l'ensemble des informations que nous avons insérées concernant cet arbre. La même possibilité est accessible par un clic droit sur le résumé, suivi du choix \emph{Voir l'historique}.Un clic droit sur les éléments affichés vous présente la possibilité de différentes actions. Je vous laisse expérimenter par vous même, notamment le menu \emph{Voir la photo en grand}.
+
+\subsection{Supprimer OT2}
+L'essai de ce programme ne vous a pas convaincu et vous souhaitez vous en débarrasser. Notez que l'auteur de ce logiciel serait intéressé de savoir pourquoi, afin de l'améliorer. Son adresse courriel est dans la fenêtre de dialogue \emph{A propos d'OT2}.
+\subsubsection{Sous windows}
+Dans le menu application choisir \emph{OT2->désinstaller OT2}. Le répertoire contenant l'application  et les préférences stockées dans le registre seront complètement effacées, mais pas le dossier contenant votre collection.
+\subsubsection{Sous GNU/Linux}
+Il suffit de supprimer le dossier contenant le programme. Pour une suppression des préférences,  il faut supprimer le dossier \path{~/.config/logodenn.com}, par exemple par \begin{verbatim}
+rm -rf ~/.config/logodenn.com
+\end{verbatim}
+
+
+Voilà, les principaux éléments de l'utilisation d'OT2 vous ont été présentés et vous devriez être capable de l'utiliser.  Par la suite, ce manuel va présenter en détail chaque aspect du programme.
+
+\section{Compiler le programme }
+Cette partie s'adresse plus spécifiquement à ceux qui souhaitent participer au développement d'OT2 ou aux utilisateurs de GNU/Linux.
+\subsection{Compiler sous GNU/Linux}
+\label{compLinux}
+\begin{itemize}
+\item Installer les en-têtes de développement de mySql 4.x. Sur un système de type \emph{Debian}, il s'agît du paquet libmysqlclient12-dev.
+\item Ensuite, installer les versions les plus récentes possibles de QT4, en incluant les bibliothèques pour le sql. Sur un système de type \emph{Debian}, il s'agît donc des paquets : libqt4-core,libqt4-gui, libqt4-sql, qt4-dev-tools et libqt4-dev. Alternativement, vous pouvez télécharger la dernière version depuis le site de Trolltech et la compiler vous même (c'est long) en tapant : \begin{verbatim}
+./configure  -qt-sql-mysql -qt-sql-sqlite 
+\end{verbatim} 
+Sur mon système Ubuntu 6.06, j'ai en plus besoin de rajouter 
+\begin{verbatim}
+-I/usr/include/mysql/
+\end{verbatim}
+Taper ensuite, \begin{verbatim}
+make
+\end{verbatim}
+puis, comme super-utilisateur,
+\begin{verbatim}
+make install
+\end{verbatim}
+
+\item Décompresser les sources d'OT2, aller dans le dossier ot2 et taper \begin{verbatim}
+qmake -o Makefile ot2.pro
+make
+\end{verbatim}
+L'exécutable est créé dans le dossier \path{ot2/bin/}.
+Il n'y a pas de \emph{make install} pour l'instant. Les binaires d'OT2 contenant tout ce qui est nécessaire pour son exécution, vous pouvez le mettre où vous le souhaitez.
+
+\end{itemize}
+\subsection{Compiler sous Windows}
+\begin{itemize}
+\item Télécharger QT4 pour Windows/MinGW sur le site de Trolltech. Choisir le fichier en *.exe. et l'installer. Cette version de QT4 n'est pas d'origine compatible avec Visual C++ ou .Net, mais il semble qu'il existe des moyens de la patcher dans ce but. Une recherche sur google sera peut-être fructueuse.
+\item Décompresser les sources, lancer le terminal de QT4 (attention, pour ceux qui auraient installé Cygwin, son terminal n'est pas utilisable dans ce cas, aller dans le répertoire \path{ot2\src\} et taper :
+\begin{verbatim}
+qmake -o Makefile src.pro
+make -f Makefile.release
+\end{verbatim}
+L'exécutable est créé dans le dossier \path{ot2\src\bin\}. Pour une redistribution éventuelle, bien recréer le dossier avec les bibliothèques mingwm10.dll, QtCore4.dll, QtGui4.dll, QtSql4.dll, et les sous-dossiers \path{plugins\imageformats\} contenant les fichiers qjpeg1.dll et qmng1.dll d'une part et \path{plugins\sqldrivers\} contenant les fichiers qsqlite.dll et qsqlodbc.dll.
+\end{itemize}
+
+\section{Gestion des arbres}
+L'essentiel de la gestion des arbres a été présenté dans le chapître \og{}Démarrage rapide\fg{}. Nous allons juste revenir sur certaines particularités ou fonction avancées.
+\subsection{Gestion par lots}
+Supposons que vous disposiez de semis en grand nombre. Au début, vous allez souhaiter les suivre tous ensemble, puis, les arbres grandissant et se différenciant, il sera intéressant de les individualiser. OT2 vous permet de le faire tout en conservant l'historique des opérations effectuées alors que l'arbre n'était pas individualisé.
+\par Pour ce faire, créez votre lot en appuyant sur le bouton \emph{Ajouter un arbre}, entrez le nombre d'arbres de votre lot. Quand vous voulez individualiser votre arbre, vous lancez de nouveau le dialogue de création d'un arbre et vous choississez \emph{dérivation} dans le type d'origine. \`A ce moment, le menu \emph{arbre d'origine} devient actif. Choisissez votre lot de semis comme origine, complétez le dialogue et appuyez sur \emph{accepter}. Le nombre d'arbres dans votre lot de semis a diminué du nombre que vous avez entré pour le nouvel arbre et si vous regardez l'historique du nouvel arbre, vous constaterez qu'il contient les informations 
+\begin{itemize}
+\item du lot de semis de la création de celui-ci jusqu'à la création de l'arbre,
+\item de l'arbre uniquement après sa création.
+\end{itemize}
+\subsection{Exportation des données sous forme de site Web}
+Une des possibilités très pratiques d'OT2 est de pouvoir exporter les données de votre collection sous forme de pages HTML. Pour cela, créez dans l'explorateur un dossier vide. Ensuite, dans le menu \emph{Fichier}n choisir \emph{Exporter les données en HTML}. Un petit dialogue s'ouvre alors; indiquer dans \emph{Emplacement du dossier} le dossier que vous venez de créer. Optionnellement, vous pouvez indiquer une photo servant d'arrière plan ou une feuille de style. Une feuille de style, appelée \emph{styles} est proposée dans le dossier de l'application.
+
+
+
+%\end{itemize}
+\section{Remerciements}
+\par
+Très sincères remerciements à tous ceux qui ont bien voulu me faire part de leurs critiques, conseils et rapports de bugs, notamment Yves (Khazaar) ,Petit-Arbre de \url{http://www.parlonsbonsai.com}, Anthony (totospv) de \url{http://www.edgbonsai-fr.com}, Yves Veau et Peter Goettsche.
+\bigskip
+
+
+
+\centering
+******************Fin provisoire du manuel*********************
+
+\end{document}
+
+                                                                                                                                                

@@ -1,0 +1,8 @@
+Number of log entries: 6
+In file /home/lanig/travail/ot2/src/otmainwindow.h at line 27 column 21: QMainWindow -> Q3MainWindow
+In file /home/lanig/travail/ot2/src/otmainwindow.h at line 28 column 22: QActionGroup -> Q3ActionGroup
+In file /home/lanig/travail/ot2/src/otmainwindow.h at line 63 column 40: QMainWindow -> Q3MainWindow
+In file /home/lanig/travail/ot2/src/otmainwindow.h at line 96 column 12: QToolBar -> Q3ToolBar
+In file /home/lanig/travail/ot2/src/otmainwindow.h at line 112 column 16: QActionGroup -> Q3ActionGroup
+In file /home/lanig/travail/ot2/src/otmainwindow.h: Added the following include directives:
+	#include <QTranslator> 

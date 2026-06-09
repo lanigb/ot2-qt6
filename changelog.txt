@@ -1,0 +1,38 @@
+changelog
+
+
+
+1.0.1 august 2006
+bug fixes:
+    -pot suppression doesn't work
+    -order button without effect in some views
+    -tree history view no updated after adding a picture or
+    an event
+    -price of tree limited to 99
+    -doubling of apostrophes when reentering text.
+    -crash when suppressing a picture in its full size view 
+    -pot price is not properly displayed
+    -bugs in default picture managment
+    -some spelling mistakes
+    -corrected bug which prevented the programm to run
+    correctly on non english or french systems (e.g. german)
+    -Fixed bug on tab tittle
+improvements:
+    -new full fledged windows installer
+    -display values (start, number to show, sorting order 
+    etc) remembered from one session to the next
+    -new dialog to easily choose the default pic of a tree
+    -for kusamonos, style is automatically set to "without"
+    -for pots, shape is not required anymore
+    -HTML export assistant now allow to choose a background
+    image and a cascading style sheet. A default style 
+    is proposed in the app folder.
+    -double click on a pot, photo or tree summary opens
+    the complete view in a new tab
+    -new tabs show on foreground
+    -creation of a new tree now just needs entering its 
+    name and its species
+    -Partially improved updating view when adding pictures
+   
+
+1.0. : initial release

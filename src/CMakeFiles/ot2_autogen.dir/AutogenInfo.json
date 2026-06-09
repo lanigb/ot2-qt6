@@ -1,0 +1,655 @@
+{
+	"BUILD_DIR" : "/home/alain/devel/ot2-qt6/src/ot2_autogen",
+	"CMAKE_BINARY_DIR" : "/home/alain/devel/ot2-qt6",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/alain/devel/ot2-qt6/src",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/alain/devel/ot2-qt6/src",
+	"CMAKE_EXECUTABLE" : "/usr/bin/cmake",
+	"CMAKE_LIST_FILES" : 
+	[
+		"/home/alain/devel/ot2-qt6/src/CMakeLists.txt",
+		"/home/alain/devel/ot2-qt6/src/ot2.qrc"
+	],
+	"CMAKE_SOURCE_DIR" : "/home/alain/devel/ot2-qt6",
+	"CROSS_CONFIG" : false,
+	"DEP_FILE" : "/home/alain/devel/ot2-qt6/src/ot2_autogen/deps",
+	"DEP_FILE_RULE_NAME" : "ot2_autogen/timestamp",
+	"HEADERS" : 
+	[
+		[
+			"/home/alain/devel/ot2-qt6/src/otabout.h",
+			"MU",
+			"EWIEGA46WW/moc_otabout.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otabstractnavwidget.h",
+			"MU",
+			"EWIEGA46WW/moc_otabstractnavwidget.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otabstracttableview.h",
+			"MU",
+			"EWIEGA46WW/moc_otabstracttableview.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otapplication.h",
+			"MU",
+			"EWIEGA46WW/moc_otapplication.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otcheckbox.h",
+			"MU",
+			"EWIEGA46WW/moc_otcheckbox.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otchoosedefaultpic.h",
+			"MU",
+			"EWIEGA46WW/moc_otchoosedefaultpic.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otdbprefpane.h",
+			"MU",
+			"EWIEGA46WW/moc_otdbprefpane.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otecwizardpage1.h",
+			"MU",
+			"EWIEGA46WW/moc_otecwizardpage1.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otecwizardpage2.h",
+			"MU",
+			"EWIEGA46WW/moc_otecwizardpage2.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/oteditpicdlg.h",
+			"MU",
+			"EWIEGA46WW/moc_oteditpicdlg.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/oteventdisplay.h",
+			"MU",
+			"EWIEGA46WW/moc_oteventdisplay.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/oteventdisplayview.h",
+			"MU",
+			"EWIEGA46WW/moc_oteventdisplayview.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/oteventnavwidget.h",
+			"MU",
+			"EWIEGA46WW/moc_oteventnavwidget.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/oteventsummary.h",
+			"MU",
+			"EWIEGA46WW/moc_oteventsummary.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/oteventtable.h",
+			"MU",
+			"EWIEGA46WW/moc_oteventtable.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/oteventview.h",
+			"MU",
+			"EWIEGA46WW/moc_oteventview.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otexportcollectionwizard.h",
+			"MU",
+			"EWIEGA46WW/moc_otexportcollectionwizard.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otfullsizepicview.h",
+			"MU",
+			"EWIEGA46WW/moc_otfullsizepicview.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/othomewidget.h",
+			"MU",
+			"EWIEGA46WW/moc_othomewidget.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/othtmlexportdlg.h",
+			"MU",
+			"EWIEGA46WW/moc_othtmlexportdlg.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/oticwizardpage1.h",
+			"MU",
+			"EWIEGA46WW/moc_oticwizardpage1.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/oticwizardpage2.h",
+			"MU",
+			"EWIEGA46WW/moc_oticwizardpage2.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otimportcollectionwizard.h",
+			"MU",
+			"EWIEGA46WW/moc_otimportcollectionwizard.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otindexedaction.h",
+			"MU",
+			"EWIEGA46WW/moc_otindexedaction.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otindexedlistitem.h",
+			"MU",
+			"EWIEGA46WW/moc_otindexedlistitem.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otlinenavwidget.h",
+			"MU",
+			"EWIEGA46WW/moc_otlinenavwidget.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otlistview.h",
+			"MU",
+			"EWIEGA46WW/moc_otlistview.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otlistviewitem.h",
+			"MU",
+			"EWIEGA46WW/moc_otlistviewitem.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otloadimagethread.h",
+			"MU",
+			"EWIEGA46WW/moc_otloadimagethread.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otmainwindow.h",
+			"MU",
+			"EWIEGA46WW/moc_otmainwindow.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otmanual.h",
+			"MU",
+			"EWIEGA46WW/moc_otmanual.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otmiscprefpane.h",
+			"MU",
+			"EWIEGA46WW/moc_otmiscprefpane.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otnavwidget.h",
+			"MU",
+			"EWIEGA46WW/moc_otnavwidget.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otneweventdlg.h",
+			"MU",
+			"EWIEGA46WW/moc_otneweventdlg.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otnewpicbox.h",
+			"MU",
+			"EWIEGA46WW/moc_otnewpicbox.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otnewpicdlg.h",
+			"MU",
+			"EWIEGA46WW/moc_otnewpicdlg.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otnewpotdlg.h",
+			"MU",
+			"EWIEGA46WW/moc_otnewpotdlg.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otnewspeciesdlg.h",
+			"MU",
+			"EWIEGA46WW/moc_otnewspeciesdlg.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otnewtreedlg.h",
+			"MU",
+			"EWIEGA46WW/moc_otnewtreedlg.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otpathprefpane.h",
+			"MU",
+			"EWIEGA46WW/moc_otpathprefpane.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otpicdisplay.h",
+			"MU",
+			"EWIEGA46WW/moc_otpicdisplay.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otpicsummary.h",
+			"MU",
+			"EWIEGA46WW/moc_otpicsummary.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otpicturelistwidget.h",
+			"MU",
+			"EWIEGA46WW/moc_otpicturelistwidget.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otpicturetable.h",
+			"MU",
+			"EWIEGA46WW/moc_otpicturetable.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otpicupdateevent.h",
+			"MU",
+			"EWIEGA46WW/moc_otpicupdateevent.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otpicview.h",
+			"MU",
+			"EWIEGA46WW/moc_otpicview.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otpixlabelnodistort.h",
+			"MU",
+			"EWIEGA46WW/moc_otpixlabelnodistort.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otpotevent.h",
+			"MU",
+			"EWIEGA46WW/moc_otpotevent.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otpothevent.h",
+			"MU",
+			"EWIEGA46WW/moc_otpothevent.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otpothistorytopwidget.h",
+			"MU",
+			"EWIEGA46WW/moc_otpothistorytopwidget.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otpothistoryview.h",
+			"MU",
+			"EWIEGA46WW/moc_otpothistoryview.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otpotsummary.h",
+			"MU",
+			"EWIEGA46WW/moc_otpotsummary.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otpottable.h",
+			"MU",
+			"EWIEGA46WW/moc_otpottable.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otpotview.h",
+			"MU",
+			"EWIEGA46WW/moc_otpotview.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otprefdlg.h",
+			"MU",
+			"EWIEGA46WW/moc_otprefdlg.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otprefwizard.h",
+			"MU",
+			"EWIEGA46WW/moc_otprefwizard.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otresizerobject.h",
+			"MU",
+			"EWIEGA46WW/moc_otresizerobject.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otresizingpref.h",
+			"MU",
+			"EWIEGA46WW/moc_otresizingpref.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otresizingthread.h",
+			"MU",
+			"EWIEGA46WW/moc_otresizingthread.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otresizingwizard.h",
+			"MU",
+			"EWIEGA46WW/moc_otresizingwizard.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otscalepicwidget.h",
+			"MU",
+			"EWIEGA46WW/moc_otscalepicwidget.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otsetupwidget.h",
+			"MU",
+			"EWIEGA46WW/moc_otsetupwidget.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otsheetlist.h",
+			"MU",
+			"EWIEGA46WW/moc_otsheetlist.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otsheetwidget.h",
+			"MU",
+			"EWIEGA46WW/moc_otsheetwidget.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otstyletable.h",
+			"MU",
+			"EWIEGA46WW/moc_otstyletable.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/ottableview.h",
+			"MU",
+			"EWIEGA46WW/moc_ottableview.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/ottreeevent.h",
+			"MU",
+			"EWIEGA46WW/moc_ottreeevent.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/ottreehistorybotttomwidget.h",
+			"MU",
+			"EWIEGA46WW/moc_ottreehistorybotttomwidget.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/ottreehistorytopwidget.h",
+			"MU",
+			"EWIEGA46WW/moc_ottreehistorytopwidget.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/ottreehistoryview.h",
+			"MU",
+			"EWIEGA46WW/moc_ottreehistoryview.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/ottreesummary.h",
+			"MU",
+			"EWIEGA46WW/moc_ottreesummary.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/ottreetable.h",
+			"MU",
+			"EWIEGA46WW/moc_ottreetable.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/ottreeview.h",
+			"MU",
+			"EWIEGA46WW/moc_ottreeview.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otupdatepothistoryevent.h",
+			"MU",
+			"EWIEGA46WW/moc_otupdatepothistoryevent.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otupdatetreehistoryevent.h",
+			"MU",
+			"EWIEGA46WW/moc_otupdatetreehistoryevent.cpp",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otutils.h",
+			"MU",
+			"EWIEGA46WW/moc_otutils.cpp",
+			null
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "/home/alain/devel/ot2-qt6/src/ot2_autogen/include",
+	"MOC_COMPILATION_FILE" : "/home/alain/devel/ot2-qt6/src/ot2_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : 
+	[
+		"QT_CORE_LIB",
+		"QT_GUI_LIB",
+		"QT_NO_DEBUG",
+		"QT_PRINTSUPPORT_LIB",
+		"QT_SQL_LIB",
+		"QT_WIDGETS_LIB",
+		"QT_XML_LIB"
+	],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"/home/alain/devel/ot2-qt6/src",
+		"/home/alain/Qt/6.11.1/gcc_64/include/QtCore",
+		"/home/alain/Qt/6.11.1/gcc_64/include",
+		"/home/alain/Qt/6.11.1/gcc_64/mkspecs/linux-g++",
+		"/home/alain/Qt/6.11.1/gcc_64/include/QtGui",
+		"/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets",
+		"/home/alain/Qt/6.11.1/gcc_64/include/QtSql",
+		"/home/alain/Qt/6.11.1/gcc_64/include/QtXml",
+		"/home/alain/Qt/6.11.1/gcc_64/include/QtPrintSupport",
+		"/usr/include",
+		"/usr/include/c++/14",
+		"/usr/include/x86_64-linux-gnu/c++/14",
+		"/usr/include/c++/14/backward",
+		"/usr/lib/gcc/x86_64-linux-gnu/14/include",
+		"/usr/local/include",
+		"/usr/include/x86_64-linux-gnu"
+	],
+	"MOC_MACRO_NAMES" : 
+	[
+		"Q_OBJECT",
+		"Q_GADGET",
+		"Q_NAMESPACE",
+		"Q_NAMESPACE_EXPORT",
+		"Q_GADGET_EXPORT",
+		"Q_ENUM_NS"
+	],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : false,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"/usr/bin/c++",
+		"-std=gnu++17",
+		"-dM",
+		"-E",
+		"-c",
+		"/usr/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "/home/alain/devel/ot2-qt6/src/ot2_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 6,
+	"PARSE_CACHE_FILE" : "/home/alain/devel/ot2-qt6/src/CMakeFiles/ot2_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "/home/alain/Qt/6.11.1/gcc_64/libexec/moc",
+	"QT_UIC_EXECUTABLE" : "/home/alain/Qt/6.11.1/gcc_64/libexec/uic",
+	"QT_VERSION_MAJOR" : 6,
+	"QT_VERSION_MINOR" : 11,
+	"SETTINGS_FILE" : "/home/alain/devel/ot2-qt6/src/CMakeFiles/ot2_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[ "/home/alain/devel/ot2-qt6/src/ot2.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otabout.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otabstractnavwidget.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otabstracttableview.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otapplication.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otcheckbox.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otchoosedefaultpic.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otdbprefpane.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otecwizardpage1.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otecwizardpage2.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/oteditpicdlg.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/oteventdisplay.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/oteventdisplayview.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/oteventnavwidget.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/oteventsummary.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/oteventtable.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/oteventview.cpp", "MU", null ],
+		[
+			"/home/alain/devel/ot2-qt6/src/otexportcollectionwizard.cpp",
+			"MU",
+			null
+		],
+		[ "/home/alain/devel/ot2-qt6/src/otfullsizepicview.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/othomewidget.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/othtmlexportdlg.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/oticwizardpage1.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/oticwizardpage2.cpp", "MU", null ],
+		[
+			"/home/alain/devel/ot2-qt6/src/otimportcollectionwizard.cpp",
+			"MU",
+			null
+		],
+		[ "/home/alain/devel/ot2-qt6/src/otindexedaction.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otindexedlistitem.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otlinenavwidget.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otlistview.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otlistviewitem.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otloadimagethread.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otmainwindow.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otmanual.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otmiscprefpane.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otnavwidget.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otneweventdlg.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otnewpicbox.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otnewpicdlg.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otnewpotdlg.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otnewspeciesdlg.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otnewtreedlg.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otpathprefpane.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otpicdisplay.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otpicsummary.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otpicturelistwidget.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otpicturetable.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otpicupdateevent.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otpicview.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otpixlabelnodistort.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otpotevent.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otpothevent.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otpothistorytopwidget.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otpothistoryview.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otpotsummary.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otpottable.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otpotview.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otprefdlg.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otprefwizard.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otresizerobject.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otresizingpref.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otresizingthread.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otresizingwizard.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otscalepicwidget.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otsetupwidget.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otsheetlist.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otsheetwidget.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otstyletable.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/ottableview.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/ottreeevent.cpp", "MU", null ],
+		[
+			"/home/alain/devel/ot2-qt6/src/ottreehistorybotttomwidget.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/ottreehistorytopwidget.cpp",
+			"MU",
+			null
+		],
+		[ "/home/alain/devel/ot2-qt6/src/ottreehistoryview.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/ottreesummary.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/ottreetable.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/ottreeview.cpp", "MU", null ],
+		[
+			"/home/alain/devel/ot2-qt6/src/otupdatepothistoryevent.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/alain/devel/ot2-qt6/src/otupdatetreehistoryevent.cpp",
+			"MU",
+			null
+		],
+		[ "/home/alain/devel/ot2-qt6/src/otutils.cpp", "MU", null ]
+	],
+	"UIC_OPTIONS" : [],
+	"UIC_SEARCH_PATHS" : [ "/home/alain/devel/ot2-qt6/src" ],
+	"UIC_SKIP" : [],
+	"UIC_UI_FILES" : [],
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}
