@@ -95,6 +95,7 @@ src/preinstall:
 
 # Recursive "clean" directory target.
 src/clean: src/CMakeFiles/ot2.dir/clean
+src/clean: src/CMakeFiles/ot2_qmlimportscan.dir/clean
 src/clean: src/CMakeFiles/ot2_autogen_timestamp_deps.dir/clean
 src/clean: src/CMakeFiles/ot2_autogen.dir/clean
 .PHONY : src/clean
@@ -103,6 +104,7 @@ src/clean: src/CMakeFiles/ot2_autogen.dir/clean
 # Target rules for target src/CMakeFiles/ot2.dir
 
 # All Build rule for target.
+src/CMakeFiles/ot2.dir/all: src/CMakeFiles/ot2_qmlimportscan.dir/all
 src/CMakeFiles/ot2.dir/all: src/CMakeFiles/ot2_autogen_timestamp_deps.dir/all
 src/CMakeFiles/ot2.dir/all: src/CMakeFiles/ot2_autogen.dir/all
 	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/ot2.dir/build.make src/CMakeFiles/ot2.dir/depend
@@ -112,7 +114,7 @@ src/CMakeFiles/ot2.dir/all: src/CMakeFiles/ot2_autogen.dir/all
 
 # Build rule for subdir invocation for target.
 src/CMakeFiles/ot2.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/alain/devel/ot2-qt6/CMakeFiles 83
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/alain/devel/ot2-qt6/CMakeFiles 84
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/CMakeFiles/ot2.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/alain/devel/ot2-qt6/CMakeFiles 0
 .PHONY : src/CMakeFiles/ot2.dir/rule
@@ -122,6 +124,7 @@ ot2: src/CMakeFiles/ot2.dir/rule
 .PHONY : ot2
 
 # codegen rule for target.
+src/CMakeFiles/ot2.dir/codegen: src/CMakeFiles/ot2_qmlimportscan.dir/all
 src/CMakeFiles/ot2.dir/codegen: src/CMakeFiles/ot2_autogen_timestamp_deps.dir/all
 src/CMakeFiles/ot2.dir/codegen: src/CMakeFiles/ot2_autogen.dir/all
 	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/ot2.dir/build.make src/CMakeFiles/ot2.dir/codegen
@@ -134,10 +137,42 @@ src/CMakeFiles/ot2.dir/clean:
 .PHONY : src/CMakeFiles/ot2.dir/clean
 
 #=============================================================================
+# Target rules for target src/CMakeFiles/ot2_qmlimportscan.dir
+
+# All Build rule for target.
+src/CMakeFiles/ot2_qmlimportscan.dir/all:
+	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/ot2_qmlimportscan.dir/build.make src/CMakeFiles/ot2_qmlimportscan.dir/depend
+	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/ot2_qmlimportscan.dir/build.make src/CMakeFiles/ot2_qmlimportscan.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=84 "Built target ot2_qmlimportscan"
+.PHONY : src/CMakeFiles/ot2_qmlimportscan.dir/all
+
+# Build rule for subdir invocation for target.
+src/CMakeFiles/ot2_qmlimportscan.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/alain/devel/ot2-qt6/CMakeFiles 1
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/CMakeFiles/ot2_qmlimportscan.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/alain/devel/ot2-qt6/CMakeFiles 0
+.PHONY : src/CMakeFiles/ot2_qmlimportscan.dir/rule
+
+# Convenience name for target.
+ot2_qmlimportscan: src/CMakeFiles/ot2_qmlimportscan.dir/rule
+.PHONY : ot2_qmlimportscan
+
+# codegen rule for target.
+src/CMakeFiles/ot2_qmlimportscan.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/ot2_qmlimportscan.dir/build.make src/CMakeFiles/ot2_qmlimportscan.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=84 "Finished codegen for target ot2_qmlimportscan"
+.PHONY : src/CMakeFiles/ot2_qmlimportscan.dir/codegen
+
+# clean rule for target.
+src/CMakeFiles/ot2_qmlimportscan.dir/clean:
+	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/ot2_qmlimportscan.dir/build.make src/CMakeFiles/ot2_qmlimportscan.dir/clean
+.PHONY : src/CMakeFiles/ot2_qmlimportscan.dir/clean
+
+#=============================================================================
 # Target rules for target src/CMakeFiles/ot2_autogen_timestamp_deps.dir
 
 # All Build rule for target.
-src/CMakeFiles/ot2_autogen_timestamp_deps.dir/all:
+src/CMakeFiles/ot2_autogen_timestamp_deps.dir/all: src/CMakeFiles/ot2_qmlimportscan.dir/all
 	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/ot2_autogen_timestamp_deps.dir/build.make src/CMakeFiles/ot2_autogen_timestamp_deps.dir/depend
 	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/ot2_autogen_timestamp_deps.dir/build.make src/CMakeFiles/ot2_autogen_timestamp_deps.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num= "Built target ot2_autogen_timestamp_deps"
@@ -145,7 +180,7 @@ src/CMakeFiles/ot2_autogen_timestamp_deps.dir/all:
 
 # Build rule for subdir invocation for target.
 src/CMakeFiles/ot2_autogen_timestamp_deps.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/alain/devel/ot2-qt6/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/alain/devel/ot2-qt6/CMakeFiles 1
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/CMakeFiles/ot2_autogen_timestamp_deps.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/alain/devel/ot2-qt6/CMakeFiles 0
 .PHONY : src/CMakeFiles/ot2_autogen_timestamp_deps.dir/rule
@@ -177,7 +212,7 @@ src/CMakeFiles/ot2_autogen.dir/all: src/CMakeFiles/ot2_autogen_timestamp_deps.di
 
 # Build rule for subdir invocation for target.
 src/CMakeFiles/ot2_autogen.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/alain/devel/ot2-qt6/CMakeFiles 1
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/alain/devel/ot2-qt6/CMakeFiles 2
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 src/CMakeFiles/ot2_autogen.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/alain/devel/ot2-qt6/CMakeFiles 0
 .PHONY : src/CMakeFiles/ot2_autogen.dir/rule

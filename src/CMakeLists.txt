@@ -119,6 +119,8 @@ target_link_libraries(ot2 PRIVATE
     Qt6::Widgets
     Qt6::Sql
     Qt6::Xml
+    Qt6::WebEngineWidgets
+    Qt6::WebChannel
 )
 
 # ── MySQL (Linux uniquement, optionnel) ───────────────────────────────────────

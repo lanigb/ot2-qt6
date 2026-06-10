@@ -62,6 +62,8 @@ set(__QT_DEPLOY_QT_DEBUG_POSTFIX "")
 set(__qt_deploy_support_files
     "/home/alain/devel/ot2-qt6/.qt/QtDeployTargets.cmake"
     "/home/alain/Qt/6.11.1/gcc_64/lib/cmake/Qt6Core/Qt6CoreDeploySupport.cmake"
+    "/home/alain/Qt/6.11.1/gcc_64/lib/cmake/Qt6Qml/Qt6QmlDeploySupport.cmake"
+    "/home/alain/Qt/6.11.1/gcc_64/lib/cmake/Qt6WebEngineCore/Qt6WebEngineCoreDeploySupport.cmake"
 )
 foreach(__qt_deploy_support_file IN LISTS __qt_deploy_support_files)
     include("${__qt_deploy_support_file}")

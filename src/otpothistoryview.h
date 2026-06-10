@@ -1,70 +1,80 @@
 /***************************************************************************
- *   Copyright (C) 2005 by A.Bertrand                                      *
- *   alainbe@free.fr                                                       *
- *                                                                         *
- *   This program is free software; you can redistribute it and/or modify  *
- *   it under the terms of the GNU General Public License as published by  *
- *   the Free Software Foundation; either version 2 of the License, or     *
- *   (at your option) any later version.                                   *
- *                                                                         *
- *   This program is distributed in the hope that it will be useful,       *
- *   but WITHOUT ANY WARRANTY; without even the implied warranty of        *
- *   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the         *
- *   GNU General Public License for more details.                          *
- *                                                                         *
- *   You should have received a copy of the GNU General Public License     *
- *   along with this program; if not, write to the                         *
- *   Free Software Foundation, Inc.,                                       *
- *   59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.             *
+ *   Copyright (C) 2005 by A.Bertrand  alainbe@free.fr                    *
+ *   Qt6 refactor : OTPotHistoryView now uses QWebEngineView               *
+ *   GPL v2 or later                                                       *
  ***************************************************************************/
 #ifndef OTPOTHISTORYVIEW_H
 #define OTPOTHISTORYVIEW_H
 
-#include <otlistview.h>
+#include <QWidget>
+#include <QVBoxLayout>
+#include <QHBoxLayout>
+#include <QComboBox>
+#include <QWebEngineView>
+#include <QWebChannel>
+#include <QSqlQuery>
 
-/**
-   Display the history of a pot.
+#include "otutils.h"
 
-   @author A.Bertrand <alainbe@free.fr>
-*/
-
-class OTPotHistoryView : public OTListView
+class OTPotHistoryBridge : public QObject
 {
     Q_OBJECT
 public:
-    OTPotHistoryView(int recordId, QWidget *parent = nullptr);
-
-    ~OTPotHistoryView();
-    virtual void buildNavWidget();
-    virtual bool canPrint();
-    /** im dir is the directory of images, how is an enum
-     * to precise how to manage the build*/
-    virtual QString loadForHtml(QString imDir, QPrinter* pr, int colNum=1 );
-    int getRecordId();
-protected:
-    virtual void resizeEvent( QResizeEvent * event );
-    virtual OTListViewItem* buildTopWidget();
-    virtual QString getSelectClause();
-    virtual QString getWhereClause();
-    virtual QString getOrderClause();
-    virtual QString getQuerySentence();
-
-    virtual QString getSelectClause1();
-    virtual QString getSelectClause2();
-    virtual QString getWhereClause1();
-    virtual QString getWhereClause2();
-    /** init specifically the navWidget with the good values*/
-    virtual void initNavWidget();
-    /** returns the number of records of the count query s*/
-    int countResults( QString s );
-    /** countTotalRecords recomputes the total number of records
-        retrieved with unlimited query */
-    virtual int countTotalRecords();
-    /** buildRecordWidget creates a widget for the current sql record */
-    /* the widget should have background as its parent */
-    /* this virtual must be implemented in the sub classes */
-    virtual QWidget *buildRecordWidget(const QSqlQuery &q);
-    int m_RecordId;
+    explicit OTPotHistoryBridge(QObject* parent = nullptr) : QObject(parent) {}
+signals:
+    void picFullSizeRequested(int picId);
+    void openTreeHistoryRequested(int treeId);
+    void editPotRequested();
+    void newPictureRequested();
+public slots:
+    void picFullSize      (int picId)  { emit picFullSizeRequested(picId); }
+    void openTreeHistory  (int treeId) { emit openTreeHistoryRequested(treeId); }
+    void editPot          ()           { emit editPotRequested(); }
+    void newPicture       ()           { emit newPictureRequested(); }
 };
 
-#endif
+class OTPotHistoryView : public QWidget
+{
+    Q_OBJECT
+public:
+    OTPotHistoryView(int recordId, QWidget* parent = nullptr);
+    ~OTPotHistoryView() override;
+
+    bool canPrint()    { return true; }
+    int  getRecordId() { return m_RecordId; }
+    void buildNavWidget() {}   // conservé pour compatibilité otmainwindow
+
+public slots:
+    void loadPage();
+    void dbChangedSlot(bool status);
+
+signals:
+    void picFullSizeNewTabSig (int picId);
+    void treeHistoryNewTabSig (int treeId);
+
+private slots:
+    void onPicFullSize      (int picId);
+    void onOpenTreeHistory  (int treeId);
+    void onEditPot          ();
+    void onNewPicture       ();
+
+private:
+    QString buildHtml();
+    QString htmlHeader();
+    QString htmlFooter();
+    QString buildPotInfoSection();
+    QString buildTimelineSection();
+
+    QString getWhereClause1(); // potevents
+    QString getWhereClause2(); // photos
+
+    int             m_RecordId;
+    int             m_FilterIndex;
+
+    QComboBox*          m_FilterBox;
+    QWebEngineView*     m_WebView;
+    QWebChannel*        m_Channel;
+    OTPotHistoryBridge* m_Bridge;
+};
+
+#endif // OTPOTHISTORYVIEW_H

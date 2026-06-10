@@ -720,6 +720,39 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otpothistorytopwidget.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpothistoryview.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otpothistoryview.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/QWebEngineView \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/qwebengineview.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QPageLayout \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/qtwebenginewidgetsglobal.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginepage.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qtwebenginecoreglobal.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qtwebenginecore-config.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineclientcertificateselection.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetwork-config.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qsslcertificate.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetworkglobal.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetworkexports.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcryptographichash.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qssl.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QFlags \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginedownloadrequest.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginequotarequest.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineframe.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QString \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QUrl \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QWeakPointer \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginepermission.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/QWebChannel \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qwebchannel.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QJsonValue \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsonvalue.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcborvalue.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcborcommon.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/quuid.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsondocument.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsonparseerror.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qwebchannelglobal.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qtwebchannelexports.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpotsummary.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otpotsummary.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpottable.cpp \
@@ -762,7 +795,6 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QContextMenuEvent \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_ottreehistoryview.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../ottreehistoryview.h \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otlistview.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_ottreesummary.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../ottreesummary.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_ottreetable.cpp \

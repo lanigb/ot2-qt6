@@ -1,4 +1,6 @@
 # Hashes of file build rules.
+d64241d06ae09c68c75fea10ee7142bb src/.qt/qml_imports/ot2_build.cmake
 dd278ef8915bfa0fbbcf1f7b6ddd618f src/CMakeFiles/ot2_autogen
+dd278ef8915bfa0fbbcf1f7b6ddd618f src/CMakeFiles/ot2_qmlimportscan
 9c8a8598714a0ecdf14d6a7d6b759607 src/ot2_autogen/EWIEGA46WW/qrc_ot2.cpp
 234181b83abaff02fe9d209a1db14fd4 src/ot2_autogen/timestamp

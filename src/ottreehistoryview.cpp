@@ -1,292 +1,384 @@
 /***************************************************************************
- *   Copyright (C) 2005 by A.Bertrand                                      *
- *   alainbe@free.fr                                                       *
- *                                                                         *
- *   This program is free software; you can redistribute it and/or modify  *
- *   it under the terms of the GNU General Public License as published by  *
- *   the Free Software Foundation; either version 2 of the License, or     *
- *   (at your option) any later version.                                   *
- *                                                                         *
- *   This program is distributed in the hope that it will be useful,       *
- *   but WITHOUT ANY WARRANTY; without even the implied warranty of        *
- *   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the         *
- *   GNU General Public License for more details.                          *
- *                                                                         *
- *   You should have received a copy of the GNU General Public License     *
- *   along with this program; if not, write to the                         *
- *   Free Software Foundation, Inc.,                                       *
- *   59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.             *
+ *   Copyright (C) 2005 by A.Bertrand  alainbe@free.fr                    *
+ *   Qt6 refactor : OTTreeHistoryView — full HTML, no pagination           *
  ***************************************************************************/
-
 #include <QDebug>
-#include <QPushButton>
+#include <QSqlError>
+#include <QDate>
+#include <QVBoxLayout>
+#include <QHBoxLayout>
+#include <QLabel>
 
 #include "ottreehistoryview.h"
-#include "otabstractnavwidget.h"
-#include "otlinenavwidget.h"
-#include "otpicdisplay.h"
-#include "oteventdisplay.h"
-#include "ottreehistorytopwidget.h"
-#include "ottreehistorybotttomwidget.h"
+#include "otutils.h"
+#include "otnewtreedlg.h"
+#include "otnewpicdlg.h"
+#include "otneweventdlg.h"
 
 OTTreeHistoryView::OTTreeHistoryView(int treeId, QWidget* parent)
- : OTListView(parent)
+    : QWidget(parent)
+    , m_RecordId(treeId)
+    , m_FilterIndex(0)
 {
-    m_RecordId=treeId;
-    m_NewButton->hide();
-    OTUtils::buildTreeAncestors(m_TreeAncestors,m_RecordId);
-    //m_NavWidget->alignWidgets();
+    OTUtils::buildTreeAncestors(m_TreeAncestors, m_RecordId);
+
+    // ── Panneau filtre ───────────────────────────────────────────────────
+    m_FilterBox = new QComboBox(this);
+    m_FilterBox->addItem(tr("All"),      0);
+    m_FilterBox->addItem(tr("Events"),   1);
+    m_FilterBox->addItem(tr("Pictures"), 2);
+
+    QHBoxLayout* topLayout = new QHBoxLayout;
+    topLayout->addWidget(new QLabel(tr("Show:"), this));
+    topLayout->addWidget(m_FilterBox);
+    topLayout->addStretch();
+
+    // ── WebEngineView ────────────────────────────────────────────────────
+    m_WebView = new QWebEngineView(this);
+    m_Channel = new QWebChannel(this);
+    m_Bridge  = new OTTreeHistoryBridge(this);
+    m_Channel->registerObject("bridge", m_Bridge);
+    m_WebView->page()->setWebChannel(m_Channel);
+
+    // ── Layout ───────────────────────────────────────────────────────────
+    QVBoxLayout* mainLayout = new QVBoxLayout(this);
+    mainLayout->setContentsMargins(0, 0, 0, 0);
+    mainLayout->setSpacing(0);
+    mainLayout->addLayout(topLayout);
+    mainLayout->addWidget(m_WebView, 1);
+    setLayout(mainLayout);
+
+    // ── Connexions ───────────────────────────────────────────────────────
+    connect(m_FilterBox, QOverload<int>::of(&QComboBox::currentIndexChanged),
+            this, [this](int idx){ m_FilterIndex = idx; loadPage(); });
+    connect(m_Bridge, &OTTreeHistoryBridge::picFullSizeRequested,
+            this, &OTTreeHistoryView::onPicFullSize);
+    connect(m_Bridge, &OTTreeHistoryBridge::editTreeRequested,
+            this, &OTTreeHistoryView::onEditTree);
+    connect(m_Bridge, &OTTreeHistoryBridge::newEventRequested,
+            this, &OTTreeHistoryView::onNewEvent);
+    connect(m_Bridge, &OTTreeHistoryBridge::newPictureRequested,
+            this, &OTTreeHistoryView::onNewPicture);
+
+    loadPage();
 }
 
+OTTreeHistoryView::~OTTreeHistoryView() {}
 
-OTTreeHistoryView::~OTTreeHistoryView()
+void OTTreeHistoryView::dbChangedSlot(bool) { loadPage(); }
+
+void OTTreeHistoryView::loadPage()
 {
-    qWarning( "deleted" );
+    m_WebView->setHtml(buildHtml(), QUrl("qrc:/"));
 }
 
-void OTTreeHistoryView::resizeEvent( QResizeEvent * event )
-{
-    m_NavWidget->setGeometry( QRect( 0, 1, width()-9, 55 ) );
-    //m_NavWidget->layoutWidget-> setGeometry(m_NavWidget->size() );
-    m_ScrollArea->setGeometry( QRect( 0, 56, width()-9, height() -56 ));
-    QWidget::resizeEvent( event );
-
-}
-
-void OTTreeHistoryView::buildNavWidget()
-{
-    m_NavWidget=new OTLineNavWidget( this );
-    m_NavWidget->setGeometry( 0, 0, width(), 237 );
-    connect( m_NavWidget,  SIGNAL( modified() ), this, SLOT( loadPage() ) );
-    initNavWidget();
-}
-
-OTListViewItem* OTTreeHistoryView::buildTopWidget()
-{
-     OTTreeHistoryTopWidget* truc=  new OTTreeHistoryTopWidget(0, m_RecordId );
-     //qWarning("treehistory top widget built");
-     return truc;
-
-}
-
-QString OTTreeHistoryView::getSelectClause()
-{
-    QString result;
-    int myCase;
-    if ( m_NavWidget!=0 ) {
-        myCase=m_NavWidget->getWhatBox()->currentIndex();
-    } else {
-        myCase=kFilterHistoryAll;
-    }
-  switch ( myCase) {
-    case kFilterHistoryAll:
-    default:
-        result = getSelectClause1()+ " UNION ALL " +getSelectClause2();
-        break;
-    case kFilterHistoryEvents:
-        result = getSelectClause1();
-        break;
-    case kFilterHistoryPictures:
-        result =getSelectClause2();
-        break;
-    }
-    return result;
-}
-
-
-QString OTTreeHistoryView::getOrderClause()
-{
-    QString s =" ORDER BY thedate ";
-    return s;
-}
-
-QString OTTreeHistoryView::getSelectClause1()
-{
-    return "SELECT eventId AS id, 1 AS type, done_date AS thedate " + getWhereClause1();
-}
-
-QString OTTreeHistoryView::getSelectClause2() {
-    return "SELECT photoId AS id, 2 AS type, date AS thedate "+ getWhereClause2();
-}
-
-
+// ── SQL helpers ──────────────────────────────────────────────────────────────
 QString OTTreeHistoryView::getWhereClause1()
 {
-    QString result, start, end, treeId,orStr;
-    result=" FROM ttd_events WHERE ";
-    orStr=" ";
-    QList<OTTreePeriod>::iterator i;
-    for(i=m_TreeAncestors.begin();i<m_TreeAncestors.end();i++){
-        result+=orStr+"(";
-        start=(*i).start.toString(Qt::ISODate);
-        end=(*i).end.toString(Qt::ISODate);
-        treeId.setNum((*i).treeId);
-        result+="ttd_events.treeId="+treeId+" AND ttd_events.done_date!=\"0000-00-00\" AND ttd_events.done_date<=\""+end+"\" AND ttd_events.done_date >=\""+start+"\")" ;
-        orStr=" OR ";
+    QString result, orStr = " ";
+    result = " FROM ttd_events WHERE ";
+    for (const OTTreePeriod& p : m_TreeAncestors) {
+        QString start  = p.start.toString(Qt::ISODate);
+        QString end    = p.end.toString(Qt::ISODate);
+        QString treeId = QString::number(p.treeId);
+        result += orStr + "("
+            "ttd_events.treeId=" + treeId +
+            " AND ttd_events.done_date!=\"0000-00-00\""
+            " AND ttd_events.done_date<=\"" + end + "\""
+            " AND ttd_events.done_date>=\"" + start + "\")";
+        orStr = " OR ";
     }
     return result;
 }
 
 QString OTTreeHistoryView::getWhereClause2()
 {
-    QString result, start, end, treeId,orStr;
-    result=" FROM ttd_photos WHERE ";
-    QList<OTTreePeriod>::iterator i;
-    orStr=" ";
-    for(i=m_TreeAncestors.begin();i<m_TreeAncestors.end();i++){
-        result+=orStr+"(";
-        start=(*i).start.toString(Qt::ISODate);
-        end=(*i).end.toString(Qt::ISODate);
-        treeId.setNum((*i).treeId);
-        result+="( ttd_photos.kind=1 AND ttd_photos.refId="+treeId+" AND ttd_photos.date<=\""+end+"\" AND ttd_photos.date >=\""+start+"\") )" ;
-        orStr=" OR ";
+    QString result, orStr = " ";
+    result = " FROM ttd_photos WHERE ";
+    for (const OTTreePeriod& p : m_TreeAncestors) {
+        QString start  = p.start.toString(Qt::ISODate);
+        QString end    = p.end.toString(Qt::ISODate);
+        QString treeId = QString::number(p.treeId);
+        result += orStr + "(ttd_photos.kind=1 AND ttd_photos.refId=" + treeId +
+                  " AND ttd_photos.date<=\"" + end + "\""
+                  " AND ttd_photos.date>=\"" + start + "\")";
+        orStr = " OR ";
     }
-    //qWarning() << "join1 " << result;
     return result;
 }
 
-void OTTreeHistoryView::initNavWidget()
+// ── Génération HTML ──────────────────────────────────────────────────────────
+QString OTTreeHistoryView::htmlHeader()
 {
-    m_NavWidget->getSortBox()->hide ();
-    QComboBox* box=m_NavWidget->getWhatBox();
-    box->clear();
-    box->insertItem(( int )kFilterHistoryAll, tr( "all" ) );
-    box->insertItem(( int ) kFilterHistoryEvents, tr( "events" ) );
-    box->insertItem(( int )kFilterHistoryPictures, tr( "pictures" ) );
-    //qWarning( "build nav widget" );
+    return R"(<!DOCTYPE html>
+<html><head>
+<meta charset="utf-8">
+<script src="qrc:///qtwebchannel/qwebchannel.js"></script>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, sans-serif; font-size: 13px;
+         background: #f5f4f0; color: #222; padding: 10px; }
 
+  /* ── Fiche arbre ── */
+  .tree-header {
+    display: flex; gap: 16px; background: white;
+    border: 1px solid #ddd; border-radius: 8px;
+    padding: 14px; margin-bottom: 16px; align-items: flex-start;
+  }
+  .tree-header img {
+    width: 120px; height: 120px; object-fit: cover;
+    border-radius: 6px; flex-shrink: 0;
+  }
+  .tree-header .no-img {
+    width: 120px; height: 120px; background: #eee;
+    border-radius: 6px; display: flex; align-items: center;
+    justify-content: center; font-size: 40px; color: #aaa; flex-shrink: 0;
+  }
+  .tree-header .meta { flex: 1; }
+  .tree-header h2 { font-size: 16px; margin-bottom: 6px; }
+  .tree-header .field { font-size: 12px; color: #555; margin-bottom: 3px; }
+  .tree-header .actions { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+  .btn {
+    background: #f0eaf8; border: 1px solid #c8b0e8; color: #5B3A8B;
+    border-radius: 5px; padding: 5px 12px; font-size: 12px;
+    cursor: pointer; font-weight: 600;
+  }
+  .btn:hover { background: #e0d0f4; }
 
+  /* ── Timeline ── */
+  .timeline { position: relative; padding-left: 30px; }
+  .timeline::before {
+    content: ""; position: absolute; left: 10px; top: 0; bottom: 0;
+    width: 2px; background: #d0c8e0;
+  }
+  .tl-item {
+    position: relative; margin-bottom: 14px;
+    background: white; border: 1px solid #e0d8cc;
+    border-radius: 8px; padding: 10px 12px;
+  }
+  .tl-item::before {
+    content: ""; position: absolute; left: -24px; top: 14px;
+    width: 10px; height: 10px; border-radius: 50%;
+    border: 2px solid white;
+  }
+  .tl-item.event::before { background: #7B5CB8; }
+  .tl-item.pic::before   { background: #5a9; }
+  .tl-item .date  { font-size: 11px; color: #888; margin-bottom: 4px; }
+  .tl-item .title { font-weight: 600; font-size: 13px; margin-bottom: 4px; }
+  .tl-item .notes { font-size: 12px; color: #555; margin-top: 4px; }
+  .tl-item img {
+    max-width: 160px; max-height: 120px; object-fit: cover;
+    border-radius: 5px; margin-top: 6px; cursor: pointer;
+  }
+  .empty { color: #999; font-style: italic; padding: 20px; }
+</style>
+</head>
+<body>
+<script>
+var bridge = null;
+new QWebChannel(qt.webChannelTransport, function(ch) {
+    bridge = ch.objects.bridge;
+});
+</script>
+)";
 }
 
-int OTTreeHistoryView::countTotalRecords()
+QString OTTreeHistoryView::htmlFooter()
 {
+    return "</body></html>";
+}
+
+QString OTTreeHistoryView::buildTreeInfoSection()
+{
+    QString treeIdStr = QString::number(m_RecordId);
+    QString sql = "SELECT * FROM ttd_trees WHERE treeId='" + treeIdStr + "'";
     QSqlQuery q;
-    QString s;
-    int n=0;
-    int myCase;
-    if ( m_NavWidget!=0 ) {
-        myCase=m_NavWidget->getWhatBox()->currentIndex();
+    if (!q.exec(sql) || !q.next())
+        return "<p class='empty'>Tree not found.</p>";
+
+    QString name       = q.value(2).toString().toHtmlEscaped();
+    int     speciesId  = q.value(3).toInt();
+    QString style, origin, speciesName;
+    OTUtils::getStyle(q.value(5).toInt(), style);
+    OTUtils::getOrigin(q.value(6).toInt(), origin);
+    OTUtils::getSpeciesFullName(speciesId, speciesName);
+
+    QString age;
+    int nage = QDate::currentDate().year() - q.value(9).toDate().year();
+    nage    += q.value(10).toInt();
+    age      = QString::number(nage) + " " + tr("years");
+
+    QString date = q.value(9).toDate().toString(
+        QLocale().dateFormat(QLocale::ShortFormat));
+
+    // Image principale
+    QString imgHtml;
+    QString fileName;
+    OTUtils::getLastTreePic(m_RecordId, fileName);
+    if (!fileName.isEmpty()) {
+        QString path = "file://" + OTUtils::thumbDir + "/thu_" + fileName;
+        imgHtml = QString("<img src=\"%1\" alt=\"\">").arg(path);
     } else {
-        myCase=kFilterHistoryAll;
+        imgHtml = "<div class=\"no-img\">🌳</div>";
     }
-    switch(myCase) {
-    case kFilterHistoryAll:
+
+    // Champs optionnels
+    QString fields;
+    auto addField = [&](const QString& label, const QString& val) {
+        if (!val.isEmpty())
+            fields += "<div class='field'><b>" + label + "</b> " +
+                      val.toHtmlEscaped() + "</div>";
+    };
+    addField(tr("Species:"),   speciesName);
+    addField(tr("Style:"),     style);
+    addField(tr("Origin:"),    origin);
+    addField(tr("Since:"),     date);
+    addField(tr("Age:"),       age);
+    addField(tr("Donator:"),   q.value(8).toString());
+    addField(tr("Place:"),     q.value(7).toString());
+    if (q.value(11).toInt() > 0)
+        addField(tr("Price:"), q.value(11).toString());
+    addField(tr("Notes:"),     q.value(13).toString());
+
+    return "<div class='tree-header'>"
+           + imgHtml +
+           "<div class='meta'>"
+           "<h2>" + name + "</h2>"
+           + fields +
+           "<div class='actions'>"
+           "<button class='btn' onclick='if(bridge)bridge.editTree()'>"
+           + tr("Edit") + "</button>"
+           "<button class='btn' onclick='if(bridge)bridge.newEvent()'>"
+           + tr("Add event") + "</button>"
+           "<button class='btn' onclick='if(bridge)bridge.newPicture()'>"
+           + tr("Add picture") + "</button>"
+           "</div>"
+           "</div>"
+           "</div>";
+}
+
+QString OTTreeHistoryView::buildTimelineSection()
+{
+    // Construire la requête selon le filtre
+    QString sql;
+    switch (m_FilterIndex) {
     default:
-        //mySQL 4.0.x  doesn't support nested statements needed to count the number of
-        //result in just one statement. In order to avoid requesting a 4.1 server, we will
-        //count the number of result by adding the number of events and the number of pics
-        n =countResults( "SELECT COUNT(*) "+ getWhereClause1());
-        n+=countResults( "SELECT COUNT(*) "+ getWhereClause2());
+    case 0: // all
+        sql = "SELECT eventId AS id, 1 AS type, done_date AS thedate "
+              + getWhereClause1()
+              + " UNION ALL "
+              + "SELECT photoId AS id, 2 AS type, date AS thedate "
+              + getWhereClause2();
         break;
-    case kFilterHistoryEvents:
-        n =countResults( "SELECT COUNT(*) "+ getWhereClause1() ) ;
+    case 1: // events only
+        sql = "SELECT eventId AS id, 1 AS type, done_date AS thedate "
+              + getWhereClause1();
         break;
-    case kFilterHistoryPictures:
-        n =countResults( "SELECT COUNT(*) "+ getWhereClause2() ) ;
+    case 2: // pics only
+        sql = "SELECT photoId AS id, 2 AS type, date AS thedate "
+              + getWhereClause2();
         break;
     }
-    //qWarning( "count total record" );
-    s.setNum( n );
-    //qWarning() << s;
-    setTotalRecords(n);
-    return n;
-}
+    sql += " ORDER BY thedate ASC";
 
-QString OTTreeHistoryView::getQuerySentence()
-{
-    QString s;
-    s = getOrderClause();
-    if ( m_NavWidget!=0 ) {
-        if(!m_NavWidget->orderAsc() && !s.isEmpty()) {
-            s+=" DESC";
-        }
-    }
-    s = getSelectClause()+" "+s+" "+getLimitClause();
-    qWarning() << s;
-    return s;
-}
-
-int OTTreeHistoryView::countResults( QString s )
-{
     QSqlQuery q;
-    int n=0;
-    if(q.exec(s) && q.next()) {
-        //q.size()>0 && q.next()) {
-        n=q.value(0).toInt();
-        //qWarning() << s;
-        //qWarning( "count total results tree history " );
-        s.setNum( n );
-        //qWarning() << s;
-    } else {
-        qWarning( "no exec" );
+    QString html = "<div class='timeline'>";
+    bool any = false;
+
+    if (!q.exec(sql)) {
+        qWarning() << "OTTreeHistoryView SQL:" << q.lastError().text();
+        return "<p class='empty'>Query error.</p>";
     }
-    return n;
-}
 
-QWidget * OTTreeHistoryView::buildRecordWidget(const QSqlQuery &q)
-{
+    while (q.next()) {
+        any = true;
+        int     id   = q.value(0).toInt();
+        int     type = q.value(1).toInt();
+        QString date = q.value(2).toDate().toString(
+            QLocale().dateFormat(QLocale::ShortFormat));
 
-
-    QWidget *theRow;
-    //qWarning() << "OTTreeHistory::buildRecordWidget num " << q.value(0).toString(+" picId "+q.value(1).toString()+" eventId "+q.value(2).toString());
-    if (q.value(1).toInt()==2) {
-        //create pic display
-        theRow = new OTPicDisplay(0, q.value(0).toInt());
-        theRow->setMinimumHeight(OTUtils::picDisplayMaxHeight);
-        if ( parent() ) {
-            connect( theRow,
-             SIGNAL( picFullSizeSig(int ) ),
-             parentWidget()->parentWidget()->parentWidget()->parentWidget() ,
-              SLOT(picFullSizeNewTab( int )  ) );
-        }
-
-    } else {
-        //create event display
-        theRow = new OTEventDisplay(0, q.value(0).toInt());
-    }
-    return theRow;
-}
-
-bool OTTreeHistoryView::canPrint()
-{
-    return true;
-}
-
-QString OTTreeHistoryView::getWhereClause()
-{
-    return "";
-}
-
-OTListViewItem* OTTreeHistoryView::returnBottomWidget()
-{
-    qWarning( "return bottom" );
-    return new OTTreeHistoryBotttomWidget( 0, m_RecordId );
-
-}
-
-OTListViewItem* OTTreeHistoryView::buildBottomWidget()
-{
-    OTListViewItem* result=0;
-    if ( m_NavWidget) {
-        int myCase=m_NavWidget->getWhatBox()->currentIndex();
-        if ( myCase==kFilterHistoryAll || myCase==kFilterHistoryEvents ) {
-            QString s;
-            s.setNum(  m_NavWidget->startBoxValue()+m_NavWidget->range() );
-            qWarning() << "Must Build "+s;
-            if ( m_NavWidget->startBoxValue()+m_NavWidget->range()==totalResult ) {
-                result= returnBottomWidget();
+        if (type == 2) {
+            // ── Photo ──
+            QSqlQuery pq;
+            pq.exec("SELECT title, file_name, notes FROM ttd_photos "
+                    "WHERE photoId='" + QString::number(id) + "'");
+            QString title, fname, notes;
+            if (pq.next()) {
+                title = pq.value(0).toString().toHtmlEscaped();
+                fname = pq.value(1).toString();
+                notes = pq.value(2).toString().toHtmlEscaped();
             }
+            QString imgHtml;
+            if (!fname.isEmpty()) {
+                QString path = "file://" + OTUtils::thumbDir + "/thu_" + fname;
+                imgHtml = QString(
+                    "<img src='%1' alt='' onclick='if(bridge)bridge.picFullSize(%2)'"
+                    " title='%3'>")
+                    .arg(path).arg(id).arg(tr("Open full size"));
+            }
+            html += "<div class='tl-item pic'>"
+                    "<div class='date'>📷 " + date + "</div>"
+                    "<div class='title'>" + title + "</div>"
+                    + imgHtml +
+                    (notes.isEmpty() ? "" : "<div class='notes'>" + notes + "</div>") +
+                    "</div>";
+        } else {
+            // ── Événement ──
+            QSqlQuery eq;
+            eq.exec("SELECT event_kind, planned_date, done_date, notes "
+                    "FROM ttd_events WHERE eventId='" + QString::number(id) + "'");
+            QString kindName, plannedDate, notes;
+            if (eq.next()) {
+                OTUtils::getEventTypeName(eq.value(0).toInt(), kindName);
+                plannedDate = eq.value(1).toDate().toString(
+                    QLocale().dateFormat(QLocale::ShortFormat));
+                notes = eq.value(3).toString().toHtmlEscaped();
+            }
+            html += "<div class='tl-item event'>"
+                    "<div class='date'>📅 " + tr("Done:") + " " + date
+                    + (plannedDate.isEmpty() ? "" : " | " + tr("Planned:") + " " + plannedDate)
+                    + "</div>"
+                    "<div class='title'>" + kindName.toHtmlEscaped() + "</div>"
+                    + (notes.isEmpty() ? "" : "<div class='notes'>" + notes + "</div>") +
+                    "</div>";
         }
     }
-    return result;
+
+    if (!any)
+        html += "<p class='empty'>" + tr("No records.") + "</p>";
+
+    html += "</div>"; // timeline
+    return html;
 }
 
-int OTTreeHistoryView::getRecordId()
+QString OTTreeHistoryView::buildHtml()
 {
-    return m_RecordId;
+    return htmlHeader()
+           + buildTreeInfoSection()
+           + buildTimelineSection()
+           + htmlFooter();
 }
 
-void OTTreeHistoryView::updateTopWidget(){
-  OTTreeHistoryTopWidget* w=dynamic_cast<OTTreeHistoryTopWidget*>(m_TopWidget);
-  w->fillValues();
+// ── Slots actions ────────────────────────────────────────────────────────────
+void OTTreeHistoryView::onPicFullSize(int picId)
+{
+    emit picFullSizeNewTabSig(picId);
+}
+
+void OTTreeHistoryView::onEditTree()
+{
+    OTNewTreeDlg dlg(m_RecordId, OTNewTreeDlg::EditTree);
+    if (dlg.execAndProceed()) loadPage();
+}
+
+void OTTreeHistoryView::onNewEvent()
+{
+    OTNewEventDlg dlg(0, m_RecordId, this);
+    if (dlg.execAndProceed()) loadPage();
+}
+
+void OTTreeHistoryView::onNewPicture()
+{
+    OTNewPicDlg dlg(kTreePicType, m_RecordId, this);
+    if (dlg.execAndProceed()) loadPage();
 }

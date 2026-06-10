@@ -4,6 +4,8 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QEvent \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QFile \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QFileInfo \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QFlags \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QJsonValue \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QList \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMap \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMultiMap \
@@ -18,7 +20,9 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QThread \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QTimer \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QTranslator \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QUrl \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QVariant \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QWeakPointer \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/q17memory.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/q20bit.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/q20functional.h \
@@ -47,6 +51,8 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbytearraylist.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbytearrayview.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcalendar.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcborcommon.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcborvalue.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qchar.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcheckedint_impl.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcompare.h \
@@ -62,6 +68,7 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcoreapplication.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcoreapplication_platform.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcoreevent.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcryptographichash.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdarwinhelpers.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdatastream.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdatetime.h \
@@ -90,6 +97,9 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qitemselectionmodel.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qiterable.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qiterator.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsondocument.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsonparseerror.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsonvalue.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qlatin1stringview.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qline.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qlist.h \
@@ -170,6 +180,7 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtypes.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qurl.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qutf8stringview.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/quuid.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qvariant.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qvarlengtharray.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qversiontagging.h \
@@ -179,6 +190,7 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QActionGroup \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QContextMenuEvent \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QImage \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QPageLayout \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QPixmap \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QResizeEvent \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QTransform \
@@ -230,6 +242,11 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qvector2d.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qvectornd.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qwindowdefs.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qssl.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qsslcertificate.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetwork-config.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetworkexports.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetworkglobal.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtPrintSupport/QPrinter \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtPrintSupport/qprinter.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtPrintSupport/qtprintsupport-config.h \
@@ -242,6 +259,21 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtSql/qtsql-config.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtSql/qtsqlexports.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtSql/qtsqlglobal.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/QWebChannel \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qtwebchannelexports.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qwebchannel.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qwebchannelglobal.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qtwebenginecore-config.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qtwebenginecoreglobal.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineclientcertificateselection.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginedownloadrequest.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineframe.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginepage.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginepermission.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginequotarequest.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/QWebEngineView \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/qtwebenginewidgetsglobal.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/qwebengineview.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QApplication \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QCheckBox \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QComboBox \
@@ -317,6 +349,7 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtwidgetsglobal.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qwidget.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qwizard.h \
+	/home/alain/devel/ot2-qt6/src/.qt/qml_imports/ot2_conf.cmake \
 	/home/alain/devel/ot2-qt6/src/CMakeLists.txt \
 	/home/alain/devel/ot2-qt6/src/ot2.cpp \
 	/home/alain/devel/ot2-qt6/src/ot2.qrc \

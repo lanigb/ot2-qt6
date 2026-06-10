@@ -15,6 +15,8 @@ find_package(Qt6 REQUIRED COMPONENTS
     Widgets
     Sql
     Xml
+    WebEngineWidgets
+    WebChannel
 )
 
 # Répertoire des fichiers .ui (pour AUTOUIC)

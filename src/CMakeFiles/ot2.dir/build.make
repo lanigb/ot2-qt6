@@ -1383,11 +1383,19 @@ src/ot2: src/CMakeFiles/ot2.dir/build.make
 src/ot2: src/CMakeFiles/ot2.dir/compiler_depend.ts
 src/ot2: /home/alain/Qt/6.11.1/gcc_64/lib/libQt6Sql.so.6.11.1
 src/ot2: /home/alain/Qt/6.11.1/gcc_64/lib/libQt6Xml.so.6.11.1
+src/ot2: /home/alain/Qt/6.11.1/gcc_64/lib/libQt6WebEngineWidgets.so.6.11.1
+src/ot2: /home/alain/Qt/6.11.1/gcc_64/lib/libQt6WebEngineCore.so.6.11.1
+src/ot2: /home/alain/Qt/6.11.1/gcc_64/lib/libQt6WebChannel.so.6.11.1
+src/ot2: /home/alain/Qt/6.11.1/gcc_64/lib/libQt6Positioning.so.6.11.1
 src/ot2: /home/alain/Qt/6.11.1/gcc_64/lib/libQt6PrintSupport.so.6.11.1
 src/ot2: /home/alain/Qt/6.11.1/gcc_64/lib/libQt6Widgets.so.6.11.1
+src/ot2: /home/alain/Qt/6.11.1/gcc_64/lib/libQt6Quick.so.6.11.1
+src/ot2: /home/alain/Qt/6.11.1/gcc_64/lib/libQt6OpenGL.so.6.11.1
 src/ot2: /home/alain/Qt/6.11.1/gcc_64/lib/libQt6Gui.so.6.11.1
 src/ot2: /usr/lib/x86_64-linux-gnu/libGLX.so
 src/ot2: /usr/lib/x86_64-linux-gnu/libOpenGL.so
+src/ot2: /home/alain/Qt/6.11.1/gcc_64/lib/libQt6Qml.so.6.11.1
+src/ot2: /home/alain/Qt/6.11.1/gcc_64/lib/libQt6Network.so.6.11.1
 src/ot2: /home/alain/Qt/6.11.1/gcc_64/lib/libQt6Core.so.6.11.1
 src/ot2: src/CMakeFiles/ot2.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_82) "Linking CXX executable ot2"

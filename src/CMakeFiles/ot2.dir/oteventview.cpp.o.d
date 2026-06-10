@@ -1,9 +1,8 @@
 src/CMakeFiles/ot2.dir/oteventview.cpp.o: \
  /home/alain/devel/ot2-qt6/src/oteventview.cpp /usr/include/stdc-predef.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QComboBox \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qcombobox.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtwidgetsglobal.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qtguiglobal.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDebug \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdebug.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcompare.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qglobal.h \
  /usr/include/c++/14/type_traits \
  /usr/include/x86_64-linux-gnu/c++/14/bits/c++config.h \
@@ -168,15 +167,6 @@ src/CMakeFiles/ot2.dir/oteventview.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtresource.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qttranslation.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qversiontagging.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qtgui-config.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qtguiexports.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtwidgets-config.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtwidgetsexports.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qwidget.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qwindowdefs.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qobjectdefs.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qnamespace.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcompare.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qstdlibdetection.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcomparehelpers.h \
  /usr/include/c++/14/functional /usr/include/c++/14/bits/stl_function.h \
@@ -203,13 +193,25 @@ src/CMakeFiles/ot2.dir/oteventview.cpp.o: \
  /usr/include/c++/14/bits/stl_bvector.h \
  /usr/include/c++/14/bits/vector.tcc /usr/include/c++/14/array \
  /usr/include/c++/14/compare \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qfloat16.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qhashfunctions.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qstring.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qchar.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qstringview.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbytearray.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qrefcount.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qnamespace.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtmetamacros.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qobjectdefs_impl.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qfunctionaltools_impl.h \
- /usr/include/c++/14/memory \
- /usr/include/c++/14/bits/stl_raw_storage_iter.h \
- /usr/include/c++/14/bits/align.h /usr/include/c++/14/bits/unique_ptr.h \
- /usr/include/c++/14/bits/shared_ptr.h /usr/include/c++/14/iosfwd \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qarraydata.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qpair.h \
+ /usr/include/string.h /usr/include/strings.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qarraydatapointer.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qarraydataops.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcontainertools_impl.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qxptype_traits.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/q23type_traits.h \
+ /usr/include/c++/14/cstring /usr/include/c++/14/iterator \
+ /usr/include/c++/14/bits/stream_iterator.h /usr/include/c++/14/iosfwd \
  /usr/include/c++/14/bits/stringfwd.h /usr/include/c++/14/bits/postypes.h \
  /usr/include/c++/14/cwchar /usr/include/wchar.h \
  /usr/lib/gcc/x86_64-linux-gnu/14/include/stdarg.h \
@@ -218,8 +220,12 @@ src/CMakeFiles/ot2.dir/oteventview.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h \
  /usr/include/x86_64-linux-gnu/bits/types/__FILE.h \
  /usr/include/x86_64-linux-gnu/bits/types/FILE.h \
- /usr/include/c++/14/bits/shared_ptr_base.h \
- /usr/include/c++/14/bits/allocated_ptr.h \
+ /usr/include/c++/14/bits/streambuf_iterator.h \
+ /usr/include/c++/14/streambuf /usr/include/c++/14/bits/localefwd.h \
+ /usr/include/x86_64-linux-gnu/c++/14/bits/c++locale.h \
+ /usr/include/c++/14/clocale /usr/include/locale.h \
+ /usr/include/x86_64-linux-gnu/bits/locale.h /usr/include/c++/14/cctype \
+ /usr/include/ctype.h /usr/include/c++/14/bits/ios_base.h \
  /usr/include/c++/14/ext/atomicity.h \
  /usr/include/x86_64-linux-gnu/c++/14/bits/gthr.h \
  /usr/include/x86_64-linux-gnu/c++/14/bits/gthr-default.h \
@@ -244,32 +250,6 @@ src/CMakeFiles/ot2.dir/oteventview.cpp.o: \
  /usr/include/x86_64-linux-gnu/bits/pthread_stack_min-dynamic.h \
  /usr/include/x86_64-linux-gnu/c++/14/bits/atomic_word.h \
  /usr/include/x86_64-linux-gnu/sys/single_threaded.h \
- /usr/include/c++/14/ext/concurrence.h \
- /usr/include/c++/14/bits/shared_ptr_atomic.h \
- /usr/include/c++/14/backward/auto_ptr.h \
- /usr/include/c++/14/pstl/glue_memory_defs.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qobject.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qstring.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qchar.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qstringview.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbytearray.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qrefcount.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qarraydata.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qpair.h \
- /usr/include/string.h /usr/include/strings.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qarraydatapointer.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qarraydataops.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcontainertools_impl.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qxptype_traits.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/q23type_traits.h \
- /usr/include/c++/14/cstring /usr/include/c++/14/iterator \
- /usr/include/c++/14/bits/stream_iterator.h \
- /usr/include/c++/14/bits/streambuf_iterator.h \
- /usr/include/c++/14/streambuf /usr/include/c++/14/bits/localefwd.h \
- /usr/include/x86_64-linux-gnu/c++/14/bits/c++locale.h \
- /usr/include/c++/14/clocale /usr/include/locale.h \
- /usr/include/x86_64-linux-gnu/bits/locale.h /usr/include/c++/14/cctype \
- /usr/include/ctype.h /usr/include/c++/14/bits/ios_base.h \
  /usr/include/c++/14/bits/locale_classes.h /usr/include/c++/14/string \
  /usr/include/c++/14/bits/char_traits.h \
  /usr/include/c++/14/bits/ostream_insert.h \
@@ -293,6 +273,16 @@ src/CMakeFiles/ot2.dir/oteventview.cpp.o: \
  /usr/include/c++/14/system_error \
  /usr/include/x86_64-linux-gnu/c++/14/bits/error_constants.h \
  /usr/include/c++/14/stdexcept /usr/include/c++/14/bits/streambuf.tcc \
+ /usr/include/c++/14/memory \
+ /usr/include/c++/14/bits/stl_raw_storage_iter.h \
+ /usr/include/c++/14/bits/align.h /usr/include/c++/14/bits/unique_ptr.h \
+ /usr/include/c++/14/bits/shared_ptr.h \
+ /usr/include/c++/14/bits/shared_ptr_base.h \
+ /usr/include/c++/14/bits/allocated_ptr.h \
+ /usr/include/c++/14/ext/concurrence.h \
+ /usr/include/c++/14/bits/shared_ptr_atomic.h \
+ /usr/include/c++/14/backward/auto_ptr.h \
+ /usr/include/c++/14/pstl/glue_memory_defs.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/q20functional.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/q20memory.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/q17memory.h \
@@ -308,23 +298,33 @@ src/CMakeFiles/ot2.dir/oteventview.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qstringbuilder.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qstringconverter.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qstringconverter_base.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qlist.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qhashfunctions.h \
  /usr/include/c++/14/numeric /usr/include/c++/14/bits/stl_numeric.h \
  /usr/include/c++/14/pstl/glue_numeric_defs.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qiterator.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbytearraylist.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qstringlist.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmath.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qalgorithms.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/q20bit.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qstringmatcher.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qscopedpointer.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtformat_impl.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtextstream.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qiodevicebase.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcontiguouscache.h \
+ /usr/include/c++/14/climits \
+ /usr/lib/gcc/x86_64-linux-gnu/14/include/limits.h \
+ /usr/lib/gcc/x86_64-linux-gnu/14/include/syslimits.h \
+ /usr/include/limits.h /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
+ /usr/include/x86_64-linux-gnu/bits/local_lim.h \
+ /usr/include/linux/limits.h \
+ /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
+ /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
+ /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qsharedpointer.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qshareddata.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qsharedpointer_impl.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmetatype.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdatastream.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qiodevicebase.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qfloat16.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmath.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtformat_impl.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qobjectdefs.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qobjectdefs_impl.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qfunctionaltools_impl.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qscopedpointer.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qiterable.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtaggedpointer.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmetacontainer.h \
@@ -333,11 +333,37 @@ src/CMakeFiles/ot2.dir/oteventview.cpp.o: \
  /usr/include/c++/14/list /usr/include/c++/14/bits/stl_list.h \
  /usr/include/c++/14/bits/list.tcc /usr/include/c++/14/map \
  /usr/include/c++/14/bits/stl_tree.h /usr/include/c++/14/bits/stl_map.h \
- /usr/include/c++/14/bits/stl_multimap.h \
+ /usr/include/c++/14/bits/stl_multimap.h /usr/include/c++/14/chrono \
+ /usr/include/c++/14/bits/chrono.h /usr/include/c++/14/ratio \
+ /usr/include/c++/14/ctime /usr/include/c++/14/set \
+ /usr/include/c++/14/bits/stl_set.h \
+ /usr/include/c++/14/bits/stl_multiset.h \
+ /usr/include/c++/14/unordered_set \
+ /usr/include/c++/14/bits/unordered_set.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qlist.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qiterator.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbytearraylist.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qstringlist.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qstringmatcher.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmap.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qshareddata_impl.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qset.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qhash.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qvarlengtharray.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qalloc.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QComboBox \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qcombobox.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtwidgetsglobal.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qtguiglobal.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qtgui-config.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qtguiexports.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtwidgets-config.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtwidgetsexports.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qwidget.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qwindowdefs.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qobject.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qobject_impl.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbindingstorage.h \
- /usr/include/c++/14/chrono /usr/include/c++/14/bits/chrono.h \
- /usr/include/c++/14/ratio /usr/include/c++/14/ctime \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmargins.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcheckedint_impl.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/q23utility.h \
@@ -353,15 +379,6 @@ src/CMakeFiles/ot2.dir/oteventview.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qcolor.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qrgb.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qrgba64.h \
- /usr/lib/gcc/x86_64-linux-gnu/14/include/limits.h \
- /usr/lib/gcc/x86_64-linux-gnu/14/include/syslimits.h \
- /usr/include/limits.h /usr/include/x86_64-linux-gnu/bits/posix1_lim.h \
- /usr/include/x86_64-linux-gnu/bits/local_lim.h \
- /usr/include/linux/limits.h \
- /usr/include/x86_64-linux-gnu/bits/posix2_lim.h \
- /usr/include/x86_64-linux-gnu/bits/xopen_lim.h \
- /usr/include/x86_64-linux-gnu/bits/uio_lim.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qshareddata.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qimage.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpixelformat.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qtransform.h \
@@ -372,22 +389,6 @@ src/CMakeFiles/ot2.dir/oteventview.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/q20iterator.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qline.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qvariant.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdebug.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtextstream.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcontiguouscache.h \
- /usr/include/c++/14/climits \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qsharedpointer.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qsharedpointer_impl.h \
- /usr/include/c++/14/set /usr/include/c++/14/bits/stl_set.h \
- /usr/include/c++/14/bits/stl_multiset.h \
- /usr/include/c++/14/unordered_set \
- /usr/include/c++/14/bits/unordered_set.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmap.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qshareddata_impl.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qset.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qhash.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qvarlengtharray.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qalloc.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpalette.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qbrush.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qfont.h \

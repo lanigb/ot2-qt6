@@ -5,6 +5,7 @@
 /home/alain/devel/ot2-qt6/CMakeFiles/install/local.dir
 /home/alain/devel/ot2-qt6/CMakeFiles/install/strip.dir
 /home/alain/devel/ot2-qt6/src/CMakeFiles/ot2.dir
+/home/alain/devel/ot2-qt6/src/CMakeFiles/ot2_qmlimportscan.dir
 /home/alain/devel/ot2-qt6/src/CMakeFiles/edit_cache.dir
 /home/alain/devel/ot2-qt6/src/CMakeFiles/rebuild_cache.dir
 /home/alain/devel/ot2-qt6/src/CMakeFiles/list_install_components.dir

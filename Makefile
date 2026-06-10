@@ -175,6 +175,19 @@ ot2/fast:
 .PHONY : ot2/fast
 
 #=============================================================================
+# Target rules for targets named ot2_qmlimportscan
+
+# Build rule for target.
+ot2_qmlimportscan: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ot2_qmlimportscan
+.PHONY : ot2_qmlimportscan
+
+# fast build rule for target.
+ot2_qmlimportscan/fast:
+	$(MAKE) $(MAKESILENT) -f src/CMakeFiles/ot2_qmlimportscan.dir/build.make src/CMakeFiles/ot2_qmlimportscan.dir/build
+.PHONY : ot2_qmlimportscan/fast
+
+#=============================================================================
 # Target rules for targets named ot2_autogen_timestamp_deps
 
 # Build rule for target.
@@ -214,6 +227,7 @@ help:
 	@echo "... rebuild_cache"
 	@echo "... ot2_autogen"
 	@echo "... ot2_autogen_timestamp_deps"
+	@echo "... ot2_qmlimportscan"
 	@echo "... ot2"
 .PHONY : help
 
