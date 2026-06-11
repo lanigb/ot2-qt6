@@ -1,6 +1,7 @@
 ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDate \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDateTime \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDir \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QEvent \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QFile \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QFileInfo \
@@ -16,6 +17,7 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QSizeF \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QString \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QStringList \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QTemporaryFile \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QTextStream \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QThread \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QTimer \
@@ -160,6 +162,7 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtcoreglobal.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtdeprecationdefinitions.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtdeprecationmarkers.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtemporaryfile.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtenvironmentvariables.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtextstream.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtformat_impl.h \

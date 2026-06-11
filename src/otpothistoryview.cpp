@@ -66,7 +66,18 @@ void OTPotHistoryView::dbChangedSlot(bool) { loadPage(); }
 
 void OTPotHistoryView::loadPage()
 {
-    m_WebView->setHtml(buildHtml(), QUrl("qrc:/"));
+    // �crire dans un fichier temporaire pour autoriser l'acc�s aux fichiers locaux
+    delete m_TempFile;
+    m_TempFile = new QTemporaryFile(
+        QDir::tempPath() + "/ot2_XXXXXX.html", this);
+    m_TempFile->setAutoRemove(true);
+    if (m_TempFile->open()) {
+        QTextStream out(m_TempFile);
+        out << buildHtml();
+        m_TempFile->flush();
+        m_TempFile->close();
+        m_WebView->load(QUrl::fromLocalFile(m_TempFile->fileName()));
+    }
 }
 
 // ── SQL helpers ──────────────────────────────────────────────────────────────
@@ -86,74 +97,38 @@ QString OTPotHistoryView::getWhereClause2()
 // ── HTML ─────────────────────────────────────────────────────────────────────
 QString OTPotHistoryView::htmlHeader()
 {
-    return R"(<!DOCTYPE html>
-<html><head>
+    return QString(R"DELIM(<!DOCTYPE html>
+<html lang="fr"><head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" crossorigin="anonymous">
 <script src="qrc:///qtwebchannel/qwebchannel.js"></script>
 <style>
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { font-family: system-ui, sans-serif; font-size: 13px;
-         background: #f5f4f0; color: #222; padding: 10px; }
-  .pot-header {
-    display: flex; gap: 16px; background: white;
-    border: 1px solid #ddd; border-radius: 8px;
-    padding: 14px; margin-bottom: 16px; align-items: flex-start;
-  }
-  .pot-header img {
-    width: 120px; height: 120px; object-fit: cover;
-    border-radius: 6px; flex-shrink: 0;
-  }
-  .pot-header .no-img {
-    width: 120px; height: 120px; background: #eee; border-radius: 6px;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 40px; color: #aaa; flex-shrink: 0;
-  }
-  .pot-header .meta { flex: 1; }
-  .pot-header h2 { font-size: 16px; margin-bottom: 6px; }
-  .pot-header .field { font-size: 12px; color: #555; margin-bottom: 3px; }
-  .pot-header .actions { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
-  .btn {
-    background: #eaf4ea; border: 1px solid #a0c8a0; color: #2a6e2a;
-    border-radius: 5px; padding: 5px 12px; font-size: 12px;
-    cursor: pointer; font-weight: 600;
-  }
-  .btn:hover { background: #d0ead0; }
-  .timeline { position: relative; padding-left: 30px; }
-  .timeline::before {
-    content: ""; position: absolute; left: 10px; top: 0; bottom: 0;
-    width: 2px; background: #c8d8c8;
-  }
-  .tl-item {
-    position: relative; margin-bottom: 14px;
-    background: white; border: 1px solid #e0d8cc;
-    border-radius: 8px; padding: 10px 12px;
-  }
-  .tl-item::before {
-    content: ""; position: absolute; left: -24px; top: 14px;
-    width: 10px; height: 10px; border-radius: 50%;
-    border: 2px solid white;
-  }
-  .tl-item.potevent::before { background: #5a8a5a; }
-  .tl-item.pic::before      { background: #5a9; }
-  .tl-item .date  { font-size: 11px; color: #888; margin-bottom: 4px; }
-  .tl-item .title { font-weight: 600; font-size: 13px; margin-bottom: 4px; }
-  .tl-item .sub   { font-size: 12px; color: #555; margin-top: 3px; }
-  .tl-item img {
-    max-width: 160px; max-height: 120px; object-fit: cover;
-    border-radius: 5px; margin-top: 6px; cursor: pointer;
-  }
-  .tree-link { color: #5B3A8B; cursor: pointer; text-decoration: underline; }
-  .empty { color: #999; font-style: italic; padding: 20px; }
-</style>
-</head>
-<body>
+body{background:#f2f0eb;padding:12px;font-size:13px;}
+.header-card{background:white;border-radius:10px;border:1px solid #ddd;padding:16px;margin-bottom:18px;box-shadow:0 1px 4px rgba(0,0,0,.07);}
+.header-card img.main-pic{width:100%;max-height:420px;object-fit:contain;border-radius:8px;display:block;}
+.header-card .no-img{width:100%;height:180px;background:#ede8e0;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:48px;color:#bbb;}
+.header-card h2{font-size:17px;font-weight:700;margin-bottom:8px;}
+.field{font-size:12px;color:#555;margin-bottom:4px;}
+.field b{color:#333;}
+.btn-ot{background:#eaf4ea;border:1px solid #a0c8a0;color:#2a6e2a;border-radius:6px;padding:5px 14px;font-size:12px;font-weight:600;cursor:pointer;}
+.btn-ot:hover{background:#d0ead0;}
+.tl-line{border-left:3px solid #a8d8a8;padding-left:16px;}
+.tl-item{background:white;border:1px solid #e8e4de;border-radius:8px;padding:10px 12px;margin-bottom:12px;box-shadow:0 1px 3px rgba(0,0,0,.04);}
+.tl-date{font-size:11px;color:#999;font-weight:500;margin-bottom:4px;}
+.tl-title{font-weight:600;font-size:13px;color:#222;margin-bottom:4px;}
+.tl-notes{font-size:12px;color:#666;margin-top:4px;}
+.tl-img{width:100%;max-height:33vh;object-fit:contain;border-radius:6px;cursor:pointer;border:1px solid #ddd;display:block;margin-top:8px;transition:transform .15s,box-shadow .15s;}
+.tl-img:hover{transform:scale(1.02);box-shadow:0 3px 10px rgba(0,0,0,.2);}
+.tree-link{color:#5B3A8B;cursor:pointer;text-decoration:underline;}
+.empty{color:#aaa;font-style:italic;padding:20px 0;text-align:center;}
+</style></head><body>
 <script>
-var bridge = null;
-new QWebChannel(qt.webChannelTransport, function(ch) {
-    bridge = ch.objects.bridge;
-});
+document.addEventListener('contextmenu',function(e){e.preventDefault();});
+var bridge=null;
+new QWebChannel(qt.webChannelTransport,function(ch){bridge=ch.objects.bridge;});
 </script>
-)";
+)DELIM");
 }
 
 QString OTPotHistoryView::htmlFooter()
@@ -178,8 +153,8 @@ QString OTPotHistoryView::buildPotInfoSection()
     QString fileName;
     OTUtils::getLastPotPic(m_RecordId, fileName);
     if (!fileName.isEmpty()) {
-        QString path = "file://" + OTUtils::thumbDir + "/thu_" + fileName;
-        imgHtml = QString("<img src='%1' alt=''>").arg(path);
+        QString path = "file://" + OTUtils::imDir + "/" + fileName;
+        imgHtml = QString("<img class='main-pic' src='%1' alt=''>").arg(path);
     } else {
         imgHtml = "<div class='no-img'>🪴</div>";
     }
@@ -205,7 +180,7 @@ QString OTPotHistoryView::buildPotInfoSection()
         fields += "<div class='field'>✓ " + tr("Drainage holes") + "</div>";
     addField(tr("Notes:"),   q.value(14).toString());
 
-    return "<div class='pot-header'>"
+    return "<div class='header-card'>"
            + imgHtml +
            "<div class='meta'>"
            "<h2>" + name + "</h2>"
@@ -272,17 +247,17 @@ QString OTPotHistoryView::buildTimelineSection()
             }
             QString imgHtml;
             if (!fname.isEmpty()) {
-                QString path = "file://" + OTUtils::thumbDir + "/thu_" + fname;
+                QString path = "file://" + OTUtils::imDir + "/" + fname;
                 imgHtml = QString(
-                    "<img src='%1' alt='' onclick='if(bridge)bridge.picFullSize(%2)'"
+                    "<img class='tl-img' src='%1' alt='' onclick='if(bridge)bridge.picFullSize(%2)'"
                     " title='%3'>")
                     .arg(path).arg(id).arg(tr("Open full size"));
             }
             html += "<div class='tl-item pic'>"
-                    "<div class='date'>📷 " + date + "</div>"
-                    "<div class='title'>" + title + "</div>"
+                    "<div class='tl-date'>📷 " + date + "</div>"
+                    "<div class='tl-title'>" + title + "</div>"
                     + imgHtml +
-                    (notes.isEmpty() ? "" : "<div class='sub'>" + notes + "</div>") +
+                    (notes.isEmpty() ? "" : "<div class='tl-notes'>" + notes + "</div>") +
                     "</div>";
         } else {
             // ── Pot event ──
@@ -313,9 +288,9 @@ QString OTPotHistoryView::buildTimelineSection()
             else
                 period = tr("Since") + " " + startDate;
 
-            QString content = "<div class='date'>🪴 " + period + "</div>";
+            QString content = "<div class='tl-date'>🪴 " + period + "</div>";
             if (!treeLink.isEmpty())
-                content += "<div class='sub'>" + tr("Tree:") + " " + treeLink + "</div>";
+                content += "<div class='tl-notes'>" + tr("Tree:") + " " + treeLink + "</div>";
 
             html += "<div class='tl-item potevent'>" + content + "</div>";
         }

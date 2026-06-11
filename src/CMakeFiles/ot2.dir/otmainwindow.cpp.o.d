@@ -632,6 +632,8 @@ src/CMakeFiles/ot2.dir/otmainwindow.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsonparseerror.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qwebchannelglobal.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qtwebchannelexports.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QTemporaryFile \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtemporaryfile.h \
  /home/alain/devel/ot2-qt6/src/otpothistoryview.h \
  /home/alain/devel/ot2-qt6/src/otfullsizepicview.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QGridLayout \

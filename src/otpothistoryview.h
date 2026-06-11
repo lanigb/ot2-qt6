@@ -13,6 +13,9 @@
 #include <QWebEngineView>
 #include <QWebChannel>
 #include <QSqlQuery>
+#include <QTemporaryFile>
+#include <QDir>
+#include <QTextStream>
 
 #include "otutils.h"
 
@@ -72,6 +75,7 @@ private:
     int             m_FilterIndex;
 
     QComboBox*          m_FilterBox;
+    QTemporaryFile*     m_TempFile = nullptr;
     QWebEngineView*     m_WebView;
     QWebChannel*        m_Channel;
     OTPotHistoryBridge* m_Bridge;

@@ -2,6 +2,7 @@
   /home/alain/devel/ot2-qt6/src/ot2_autogen/moc_predefs.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDate \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDateTime \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDir \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QFlags \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QJsonValue \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QList \
@@ -9,6 +10,8 @@
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QRect \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QSizeF \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QString \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QTemporaryFile \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QTextStream \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QUrl \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QWeakPointer \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/q17memory.h \
@@ -56,8 +59,13 @@
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdatastream.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdatetime.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdebug.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdir.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdirlisting.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qendian.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qexceptionhandling.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qfile.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qfiledevice.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qfileinfo.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qflags.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qfloat16.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qforeach.h \
@@ -68,6 +76,7 @@
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qglobalstatic.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qhash.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qhashfunctions.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qiodevice.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qiodevicebase.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qiterable.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qiterator.h \
@@ -132,9 +141,11 @@
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtcoreglobal.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtdeprecationdefinitions.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtdeprecationmarkers.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtemporaryfile.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtenvironmentvariables.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtextstream.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtformat_impl.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtimezone.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtmetamacros.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtnoop.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtpreprocessorsupport.h \
@@ -364,6 +375,7 @@
   /usr/include/c++/14/ext/numeric_traits.h \
   /usr/include/c++/14/ext/string_conversions.h \
   /usr/include/c++/14/ext/type_traits.h \
+  /usr/include/c++/14/filesystem \
   /usr/include/c++/14/functional \
   /usr/include/c++/14/initializer_list \
   /usr/include/c++/14/iosfwd \

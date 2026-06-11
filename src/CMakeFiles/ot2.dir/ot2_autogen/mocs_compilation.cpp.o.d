@@ -753,6 +753,9 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsonparseerror.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qwebchannelglobal.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qtwebchannelexports.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QTemporaryFile \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtemporaryfile.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDir \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpotsummary.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otpotsummary.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpottable.cpp \

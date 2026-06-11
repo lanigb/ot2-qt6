@@ -13,6 +13,9 @@
 #include <QWebEngineView>
 #include <QWebChannel>
 #include <QSqlQuery>
+#include <QTemporaryFile>
+#include <QDir>
+#include <QTextStream>
 #include <QList>
 
 #include "otutils.h"
@@ -74,6 +77,7 @@ private:
     QList<OTTreePeriod> m_TreeAncestors;
 
     QComboBox*       m_FilterBox;
+    QTemporaryFile*  m_TempFile = nullptr;
     QWebEngineView*  m_WebView;
     QWebChannel*     m_Channel;
     OTTreeHistoryBridge* m_Bridge;

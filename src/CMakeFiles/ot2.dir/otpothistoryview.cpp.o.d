@@ -479,6 +479,37 @@ src/CMakeFiles/ot2.dir/otpothistoryview.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtSql/qsqlquery.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtSql/qsqldatabase.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmetaobject.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QTemporaryFile \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtemporaryfile.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qfile.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qfiledevice.h \
+ /usr/include/c++/14/filesystem /usr/include/c++/14/bits/fs_fwd.h \
+ /usr/include/c++/14/bits/fs_path.h /usr/include/c++/14/locale \
+ /usr/include/c++/14/bits/locale_facets.h /usr/include/c++/14/cwctype \
+ /usr/include/wctype.h /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
+ /usr/include/x86_64-linux-gnu/c++/14/bits/ctype_base.h \
+ /usr/include/x86_64-linux-gnu/c++/14/bits/ctype_inline.h \
+ /usr/include/c++/14/bits/locale_facets.tcc \
+ /usr/include/c++/14/bits/locale_facets_nonio.h \
+ /usr/include/x86_64-linux-gnu/c++/14/bits/time_members.h \
+ /usr/include/x86_64-linux-gnu/c++/14/bits/messages_members.h \
+ /usr/include/libintl.h /usr/include/c++/14/bits/codecvt.h \
+ /usr/include/c++/14/bits/locale_facets_nonio.tcc \
+ /usr/include/c++/14/bits/locale_conv.h /usr/include/c++/14/iomanip \
+ /usr/include/c++/14/bits/quoted_string.h /usr/include/c++/14/sstream \
+ /usr/include/c++/14/istream /usr/include/c++/14/ios \
+ /usr/include/c++/14/bits/basic_ios.h \
+ /usr/include/c++/14/bits/basic_ios.tcc /usr/include/c++/14/ostream \
+ /usr/include/c++/14/bits/ostream.tcc \
+ /usr/include/c++/14/bits/istream.tcc \
+ /usr/include/c++/14/bits/sstream.tcc /usr/include/c++/14/codecvt \
+ /usr/include/c++/14/bits/fs_dir.h /usr/include/c++/14/bits/fs_ops.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDir \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdir.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdirlisting.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qfileinfo.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtimezone.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QTextStream \
  /home/alain/devel/ot2-qt6/src/otutils.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QImage \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QObject \
@@ -510,7 +541,6 @@ src/CMakeFiles/ot2.dir/otpothistoryview.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QComboBox \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QDateEdit \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qdatetimeedit.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtimezone.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QDialog \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qdialog.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QGridLayout \

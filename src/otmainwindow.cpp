@@ -840,72 +840,72 @@ void OTMainWindow::exportPicturesForHtml(int picSize,QList<int> treeList,QString
 
 void OTMainWindow::createHtmlFiles(QList<int> treeList,QString siteRoot,QString imgFile,bool useStyleSheet )
 {
-//  QProgressDialog progress(tr( "Creating HTML files..." ),
-//			   tr( "Abort Process" ), 0,treeList.size()+1, this);
-//  progress.setValue(0);
-//  qApp->processEvents();
-//  QString rcFile=":/header.htm";
-//  QFile file(rcFile);
-//  file.open(QIODevice::ReadOnly | QIODevice::Text);
-//  QString head=QString::fromUtf8( file.readAll() );
-//  QString title;
-//  QString s=head;
-//  file.close();
-//  s+="<title>"+tr("Index of bonsai collection" )+"</title> \n ";
-//  if ( useStyleSheet ) {
-//    s+="<style type=\"text/css\" media=\"all\">@import \"./style.css\";</style>\n";
-//
-//  }
-//
-//  s+=" </head>\n";
-//  if (imgFile.isEmpty()){
-//    s+="<body>";
-//  } else {
-//  s+="<body "+  imgFile+"\"> ";
-//  }
-//
-//  s+=m_TreeView->loadForHtml( siteRoot+tr( "/thumbnails" ), 0, 4 );
-//  s+="<div style=\"text-align: right;\"><small><small><small><small><small></small></small></small><a href=\"http://otetsudaiqt.sourceforge.net\">made with OT2 </a></small></small></div>";
-//
-//  s+="</body></html>";
-//  QFile data(siteRoot+"/index.htm");
-//  if (data.open(QFile::WriteOnly | QFile::Truncate)) {
-//    data.write(s.toUtf8() );
-//  }
-//
-//  for ( int i=0;i<treeList.size();i++ ) {
-//    s=head;
-//    progress.setValue(i+1);
-//    qApp->processEvents();
-//    OTUtils::getTreeName(  treeList[i], title );
-//    s+="<title>"+title+"</title> \n";
-//    if ( useStyleSheet ) {
-//      s+="<style type=\"text/css\" media=\"all\">@import \"./style.css\";</style>\n";
-//
-//    }
-//
-//    s+="</head>";
-//    s+="<body "+imgFile+">";
-//    OTTreeHistoryView* view = new OTTreeHistoryView( treeList[i], 0 );
-//    s+=view->loadForHtml( siteRoot+tr( "/images" ) );
-//
-//    s+="<div style=\"text-align: right;\"><small><small><small><small><small></small></small></small><a href=\"http://otetsudaiqt.sourceforge.net\">made with OT2 </a></small></small></div>";
-//    s+="</body></html>";
-//    delete view;
-//    if (progress.wasCanceled()) {
-//      throw userCancel();
-//    }
-//    QFile page( siteRoot+"/"+title+".htm" );
-//    if (page.open(QFile::WriteOnly | QFile::Truncate)) {
-//      page.write(s.toUtf8() );
-//    }else {
-//      QString adv;
-//      qWarning() << "file_name " << (siteRoot+"/"+title+".htm");
-//      OTUtils::getTreeName(  treeList[i],adv );
-//      qWarning() << " tree problem " << adv << s;
-//      throw fileException();
-//    }
-//  }
+  /*QProgressDialog progress(tr( "Creating HTML files..." ),
+			   tr( "Abort Process" ), 0,treeList.size()+1, this);
+  progress.setValue(0);
+  qApp->processEvents();
+  QString rcFile=":/header.htm";
+  QFile file(rcFile);
+  file.open(QIODevice::ReadOnly | QIODevice::Text);
+  QString head=QString::fromUtf8( file.readAll() );
+  QString title;
+  QString s=head;
+  file.close();
+  s+="<title>"+tr("Index of bonsai collection" )+"</title> \n ";
+  if ( useStyleSheet ) {
+    s+="<style type=\"text/css\" media=\"all\">@import \"./style.css\";</style>\n";
+
+  }
+
+  s+=" </head>\n";
+  if (imgFile.isEmpty()){
+    s+="<body>";
+  } else {
+  s+="<body "+  imgFile+"\"> ";
+  }
+
+  s+=m_TreeView->loadForHtml( siteRoot+tr( "/thumbnails" ), 0, 4 );
+  s+="<div style=\"text-align: right;\"><small><small><small><small><small></small></small></small><a href=\"http://otetsudaiqt.sourceforge.net\">made with OT2 </a></small></small></div>";
+
+  s+="</body></html>";
+  QFile data(siteRoot+"/index.htm");
+  if (data.open(QFile::WriteOnly | QFile::Truncate)) {
+    data.write(s.toUtf8() );
+  }
+
+  for ( int i=0;i<treeList.size();i++ ) {
+    s=head;
+    progress.setValue(i+1);
+    qApp->processEvents();
+    OTUtils::getTreeName(  treeList[i], title );
+    s+="<title>"+title+"</title> \n";
+    if ( useStyleSheet ) {
+      s+="<style type=\"text/css\" media=\"all\">@import \"./style.css\";</style>\n";
+
+    }
+
+    s+="</head>";
+    s+="<body "+imgFile+">";
+    OTTreeHistoryView* view = new OTTreeHistoryView( treeList[i], 0 );
+    s+=view->loadForHtml( siteRoot+tr( "/images" ) );
+
+    s+="<div style=\"text-align: right;\"><small><small><small><small><small></small></small></small><a href=\"http://otetsudaiqt.sourceforge.net\">made with OT2 </a></small></small></div>";
+    s+="</body></html>";
+    delete view;
+    if (progress.wasCanceled()) {
+      throw userCancel();
+    }
+    QFile page( siteRoot+"/"+title+".htm" );
+    if (page.open(QFile::WriteOnly | QFile::Truncate)) {
+      page.write(s.toUtf8() );
+    }else {
+      QString adv;
+      qWarning() << "file_name " << (siteRoot+"/"+title+".htm");
+      OTUtils::getTreeName(  treeList[i],adv );
+      qWarning() << " tree problem " << adv << s;
+      throw fileException();
+    }
+  }*/
 }
 
 void OTMainWindow::slotSeeAbout()
