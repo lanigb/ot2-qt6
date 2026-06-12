@@ -8,10 +8,11 @@ set(OT2_SOURCES
     otprefwizard.cpp
     otpathprefpane.cpp
     otnavwidget.cpp
-    otlistview.cpp
     otprefdlg.cpp
     otlistviewitem.cpp
     ottreesummary.cpp
+    othtmllistview.cpp
+    otsimplenavwidget.cpp
     ottreeview.cpp
     otnewtreedlg.cpp
     otnewpicdlg.cpp

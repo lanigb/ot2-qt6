@@ -497,8 +497,6 @@ src/CMakeFiles/ot2.dir/otscalepicwidget.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtabwidget.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QActionGroup \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qactiongroup.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QSplitter \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qsplitter.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabWidget \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QList \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMap \

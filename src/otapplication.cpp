@@ -30,7 +30,6 @@
 #include "otmainwindow.h"
 #include "otutils.h"
 #include "otexceptions.h"
-#include "otlistview.h"
 
 
 OTApplication::OTApplication(int argc, char *argv[]) : QApplication(argc, argv) {
@@ -162,39 +161,39 @@ void OTApplication::writeSettings() {
 
   // tree view prefs
   settings->beginGroup("/treeView");
-  settings->setValue("/treeNum", otetsudaiqt->m_TreeView->num());
+  /*settings->setValue("/treeNum", otetsudaiqt->m_TreeView->num());
   settings->setValue("/treeSort",otetsudaiqt->m_TreeView->sort() );
   settings->setValue("/treeType",otetsudaiqt->m_TreeView->type());
   settings->setValue("/treeStart",otetsudaiqt->m_TreeView->start());
-  settings->setValue("/treeAsc",otetsudaiqt->m_TreeView->asc());
+  settings->setValue("/treeAsc",otetsudaiqt->m_TreeView->asc());*/
   settings->endGroup();	// treeView
 
   //event view prefs
   settings->beginGroup("/eventView");
-  settings->setValue("/eventNum", otetsudaiqt->m_EventView->num());
+  /*settings->setValue("/eventNum", otetsudaiqt->m_EventView->num());
   settings->setValue("/eventSort",otetsudaiqt->m_EventView->sort());
   settings->setValue("/eventType",otetsudaiqt->m_EventView->type());
   settings->setValue("/eventStart",otetsudaiqt->m_EventView->start());
   settings->setValue("/eventAsc",otetsudaiqt->m_EventView->asc());
-  settings->setValue("/eventKind",otetsudaiqt->m_EventView->eventKind());
+  settings->setValue("/eventKind",otetsudaiqt->m_EventView->eventKind());*/
   settings->endGroup();	// eventView
 
   //pic view prefs
   settings->beginGroup("/picView");
-  settings->setValue("/picNum", otetsudaiqt->m_PicView->num());
+ /* settings->setValue("/picNum", otetsudaiqt->m_PicView->num());
   settings->setValue("/picSort",otetsudaiqt->m_PicView->sort());
   settings->setValue("/picType",otetsudaiqt->m_PicView->type());
   settings->setValue("/picStart",otetsudaiqt->m_PicView->start());
-  settings->setValue("/picAsc",otetsudaiqt->m_PicView->asc());
+  settings->setValue("/picAsc",otetsudaiqt->m_PicView->asc());*/
   settings->endGroup();	// picView
 
   //pot view prefs
   settings->beginGroup("/potView");
-  settings->setValue("/potNum", otetsudaiqt->m_PotView->num());
+ /* settings->setValue("/potNum", otetsudaiqt->m_PotView->num());
   settings->setValue("/potSort",otetsudaiqt->m_PotView->sort( ) );
   settings->setValue("/potType",otetsudaiqt->m_PotView->type());
   settings->setValue("/potStart",otetsudaiqt->m_PotView->start());
-  settings->setValue("/potAsc",otetsudaiqt->m_PotView->asc());
+  settings->setValue("/potAsc",otetsudaiqt->m_PotView->asc());*/
   settings->endGroup();	// potView
 
   // threading data

@@ -36,7 +36,6 @@
 #include "otexceptions.h"
 #include "otutils.h"
 #include "otmainwindow.h"
-#include "otlistview.h"
 
 OTECWizardPage2::OTECWizardPage2(QWidget *parent)
   : QWizardPage(parent)
@@ -186,39 +185,39 @@ void OTECWizardPage2::exportIniFileForRmMedia(QString siteRoot){
 
   // tree view prefs
   settings.beginGroup("/treeView");
-  settings.setValue("/treeNum", OTUtils::getMainWindow()->m_TreeView->num());
+  /*settings.setValue("/treeNum", OTUtils::getMainWindow()->m_TreeView->num());
   settings.setValue("/treeSort",OTUtils::getMainWindow()->m_TreeView->sort() );
   settings.setValue("/treeType",OTUtils::getMainWindow()->m_TreeView->type());
   settings.setValue("/treeStart",OTUtils::getMainWindow()->m_TreeView->start());
-  settings.setValue("/treeAsc",OTUtils::getMainWindow()->m_TreeView->asc());
+  settings.setValue("/treeAsc",OTUtils::getMainWindow()->m_TreeView->asc());*/
   settings.endGroup();	// treeView
 
   //event view prefs
   settings.beginGroup("/eventView");
-  settings.setValue("/eventNum", OTUtils::getMainWindow()->m_EventView->num());
+  /*settings.setValue("/eventNum", OTUtils::getMainWindow()->m_EventView->num());
   settings.setValue("/eventSort",OTUtils::getMainWindow()->m_EventView->sort());
   settings.setValue("/eventType",OTUtils::getMainWindow()->m_EventView->type());
   settings.setValue("/eventStart",OTUtils::getMainWindow()->m_EventView->start());
   settings.setValue("/eventAsc",OTUtils::getMainWindow()->m_EventView->asc());
-  settings.setValue("/eventKind",OTUtils::getMainWindow()->m_EventView->eventKind());
+  settings.setValue("/eventKind",OTUtils::getMainWindow()->m_EventView->eventKind());*/
   settings.endGroup();	// eventView
 
   //pic view prefs
   settings.beginGroup("/picView");
-  settings.setValue("/picNum", OTUtils::getMainWindow()->m_PicView->num());
+  /*settings.setValue("/picNum", OTUtils::getMainWindow()->m_PicView->num());
   settings.setValue("/picSort",OTUtils::getMainWindow()->m_PicView->sort());
   settings.setValue("/picType",OTUtils::getMainWindow()->m_PicView->type());
   settings.setValue("/picStart",OTUtils::getMainWindow()->m_PicView->start());
-  settings.setValue("/picAsc",OTUtils::getMainWindow()->m_PicView->asc());
+  settings.setValue("/picAsc",OTUtils::getMainWindow()->m_PicView->asc());*/
   settings.endGroup();	// picView
 
   //pot view prefs
   settings.beginGroup("/potView");
-  settings.setValue("/potNum", OTUtils::getMainWindow()->m_PotView->num());
+ /* settings.setValue("/potNum", OTUtils::getMainWindow()->m_PotView->num());
   settings.setValue("/potSort",OTUtils::getMainWindow()->m_PotView->sort( ) );
   settings.setValue("/potType",OTUtils::getMainWindow()->m_PotView->type());
   settings.setValue("/potStart",OTUtils::getMainWindow()->m_PotView->start());
-  settings.setValue("/potAsc",OTUtils::getMainWindow()->m_PotView->asc());
+  settings.setValue("/potAsc",OTUtils::getMainWindow()->m_PotView->asc());*/
   settings.endGroup();	// potView
 
   // threading data

@@ -71,8 +71,7 @@ template <> constexpr inline auto OTMainWindow::qt_create_metaobjectdata<qt_meta
         "newPotSlot",
         "runWizardSlot",
         "fileMenuShowSlot",
-        "leftTabChangedSlot",
-        "rightTabChangedSlot",
+        "tabChangedSlot",
         "setCurrentTabName",
         "newName",
         "newSheetSlot",
@@ -155,31 +154,27 @@ template <> constexpr inline auto OTMainWindow::qt_create_metaobjectdata<qt_meta
         QtMocHelpers::SlotData<void()>(31, 2, QMC::AccessPublic, QMetaType::Void),
         // Slot 'fileMenuShowSlot'
         QtMocHelpers::SlotData<void()>(32, 2, QMC::AccessPublic, QMetaType::Void),
-        // Slot 'leftTabChangedSlot'
+        // Slot 'tabChangedSlot'
         QtMocHelpers::SlotData<void(int)>(33, 2, QMC::AccessPublic, QMetaType::Void, {{
             { QMetaType::Int, 2 },
         }}),
-        // Slot 'rightTabChangedSlot'
-        QtMocHelpers::SlotData<void(int)>(34, 2, QMC::AccessPublic, QMetaType::Void, {{
-            { QMetaType::Int, 2 },
-        }}),
         // Slot 'setCurrentTabName'
-        QtMocHelpers::SlotData<void(QString)>(35, 2, QMC::AccessPublic, QMetaType::Void, {{
-            { QMetaType::QString, 36 },
+        QtMocHelpers::SlotData<void(QString)>(34, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::QString, 35 },
         }}),
         // Slot 'newSheetSlot'
-        QtMocHelpers::SlotData<void()>(37, 2, QMC::AccessPublic, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(36, 2, QMC::AccessPublic, QMetaType::Void),
         // Slot 'openSheetSlot'
-        QtMocHelpers::SlotData<void(int)>(38, 2, QMC::AccessPublic, QMetaType::Void, {{
-            { QMetaType::Int, 39 },
+        QtMocHelpers::SlotData<void(int)>(37, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Int, 38 },
         }}),
         // Slot 'setSheetMap'
-        QtMocHelpers::SlotData<void(int, OTSheetWidget *)>(40, 2, QMC::AccessPublic, QMetaType::Void, {{
-            { QMetaType::Int, 39 }, { 0x80000000 | 41, 26 },
+        QtMocHelpers::SlotData<void(int, OTSheetWidget *)>(39, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Int, 38 }, { 0x80000000 | 40, 26 },
         }}),
         // Slot 'potViewUpdateAfterPicUpdate'
-        QtMocHelpers::SlotData<void(int)>(42, 2, QMC::AccessPublic, QMetaType::Void, {{
-            { QMetaType::Int, 43 },
+        QtMocHelpers::SlotData<void(int)>(41, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::Int, 42 },
         }}),
     };
     QtMocHelpers::UintData qt_properties {
@@ -233,13 +228,12 @@ void OTMainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id
         case 26: _t->newPotSlot(); break;
         case 27: _t->runWizardSlot(); break;
         case 28: _t->fileMenuShowSlot(); break;
-        case 29: _t->leftTabChangedSlot((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
-        case 30: _t->rightTabChangedSlot((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
-        case 31: _t->setCurrentTabName((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1]))); break;
-        case 32: _t->newSheetSlot(); break;
-        case 33: _t->openSheetSlot((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
-        case 34: _t->setSheetMap((*reinterpret_cast<std::add_pointer_t<int>>(_a[1])),(*reinterpret_cast<std::add_pointer_t<OTSheetWidget*>>(_a[2]))); break;
-        case 35: _t->potViewUpdateAfterPicUpdate((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 29: _t->tabChangedSlot((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 30: _t->setCurrentTabName((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1]))); break;
+        case 31: _t->newSheetSlot(); break;
+        case 32: _t->openSheetSlot((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 33: _t->setSheetMap((*reinterpret_cast<std::add_pointer_t<int>>(_a[1])),(*reinterpret_cast<std::add_pointer_t<OTSheetWidget*>>(_a[2]))); break;
+        case 34: _t->potViewUpdateAfterPicUpdate((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
         default: ;
         }
     }
@@ -276,14 +270,14 @@ int OTMainWindow::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 36)
+        if (_id < 35)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 36;
+        _id -= 35;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 36)
+        if (_id < 35)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 36;
+        _id -= 35;
     }
     return _id;
 }

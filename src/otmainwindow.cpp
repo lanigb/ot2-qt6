@@ -47,7 +47,11 @@
 #include "otdbprefpane.h"
 #include "otapplication.h"
 #include "otprefwizard.h"
-#include "otlistview.h"
+#include "othtmllistview.h"
+#include "ottreeview.h"
+#include "otpicview.h"
+#include "otpotview.h"
+#include "oteventview.h"
 #include "otnavwidget.h"
 #include "otprefdlg.h"
 #include "ottreeview.h"
@@ -89,43 +93,35 @@ OTMainWindow::OTMainWindow(QWidget *parent, Qt::WindowFlags flags)
 
   initActions();
   initMenuBar();
-  splitter= new QSplitter( this );
-  leftTabWidget=new QTabWidget( this );
-  leftTabWidget->setMinimumWidth( 310 );
-  connect( leftTabWidget, SIGNAL( currentChanged ( int )),
-	   this,  SLOT(leftTabChangedSlot(int) ) );
-  rightTabWidget=new QTabWidget( this );
-  connect( rightTabWidget, SIGNAL( currentChanged ( int )),
-	   this,  SLOT(rightTabChangedSlot(int) ) );
-  m_CloseButton= new QToolButton(rightTabWidget );
-  m_CloseButton->setIcon( QIcon(":/close_tab.png" ) );
-  rightTabWidget->setCornerWidget(m_CloseButton );
-  connect( m_CloseButton,  SIGNAL( clicked( bool ) ), this, SLOT( closeCurrentTab( bool ) ) );
-  m_TreeView= new OTTreeView( 0);
+  m_TabWidget = new QTabWidget( this );
+  m_TabWidget->setDocumentMode( true );
+  m_CloseButton = new QToolButton( m_TabWidget );
+  m_CloseButton->setIcon( QIcon(":/close_tab.png") );
+  m_CloseButton->hide();
+  m_TabWidget->setCornerWidget( m_CloseButton );
+  connect( m_CloseButton, SIGNAL( clicked(bool) ), this, SLOT( closeCurrentTab(bool) ) );
+  connect( m_TabWidget, SIGNAL( currentChanged(int) ),
+           this, SLOT( tabChangedSlot(int) ) );
+  setCentralWidget( m_TabWidget );
+
+  m_TreeView  = new OTTreeView( 0 );
   m_TreeView->buildNavWidget();
-  m_EventView=new OTEventView( 0 );
+  m_EventView = new OTEventView( 0 );
   m_EventView->buildNavWidget();
-  m_PicView=new OTPicView( 0 );
+  m_PicView   = new OTPicView( 0 );
   m_PicView->buildNavWidget();
-  m_PotView= new OTPotView( 0 );
+  m_PotView   = new OTPotView( 0 );
   m_PotView->buildNavWidget();
   m_SheetView = new OTSheetList( 0 );
   m_SheetView->makeConnections(this);
-  //tabWidget->addChild( treeView ) );
-  splitter->addWidget( leftTabWidget );
 
-  splitter->addWidget( rightTabWidget );
-  int leftTabWidth= 320 ;
-  QList<int> list;
-  list.append( leftTabWidth );
-  list.append( width()-10  );
-  splitter->setSizes( list );
-  //     //splitter->setStretchFactor( 1, 2 );
-  leftTabWidget->addTab( m_TreeView, tr( "Trees" ) );
-  leftTabWidget->addTab( m_EventView, tr( "Events" ) );
-  leftTabWidget->addTab( m_PicView, tr( "Pictures" ) );
-  leftTabWidget->addTab( m_PotView, tr( "Pots" ) );
-  leftTabWidget->addTab( m_SheetView, tr( "Botanical sheets" ) );
+  m_TabWidget->addTab( m_TreeView,  tr("Trees") );
+  m_TabWidget->addTab( m_EventView, tr("Events") );
+  m_TabWidget->addTab( m_PicView,   tr("Pictures") );
+  m_TabWidget->addTab( m_PotView,   tr("Pots") );
+  m_TabWidget->addTab( m_SheetView, tr("Botanical sheets") );
+  // Les 5 onglets fixes ne peuvent pas être fermés
+  m_NFixedTabs = 5;
   m_TreeView->setFocus( Qt::OtherFocusReason );
 
 
@@ -382,8 +378,7 @@ void   OTMainWindow::checkPrefs(){
 }
 
 void OTMainWindow::resizeEvent ( QResizeEvent * event ){
-  splitter->setGeometry( 0, 30, width(), height()-30);
-  QWidget::resizeEvent(event);
+  QMainWindow::resizeEvent(event);
 }
 
 void OTMainWindow::slotManageThumbnails()
@@ -421,9 +416,9 @@ void OTMainWindow::treeHistoryNewTab( int recordId )
   //qWarning( "new tab created" );
   QString msg;
   OTUtils::getTreeName( recordId, msg );
-  rightTabWidget->addTab( hView, msg );
+  m_TabWidget->addTab( hView, msg );
   hView->loadPage();
-  rightTabWidget->setCurrentWidget( hView );
+  m_TabWidget->setCurrentWidget( hView );
   updateCloseTabButton();
 
 }
@@ -442,19 +437,17 @@ void OTMainWindow::potHistoryNewTab( int recordId )
   m_PotViewList.insert( recordId, hView );
   QString msg;
   OTUtils::getPotName( recordId, msg );
-  rightTabWidget->addTab( hView, msg );
+  m_TabWidget->addTab( hView, msg );
   hView->loadPage();
-  rightTabWidget->setCurrentWidget( hView );
+  m_TabWidget->setCurrentWidget( hView );
   updateCloseTabButton();
 }
 
 void OTMainWindow::updateCloseTabButton()
 {
-  QString msg;
-  msg.setNum( rightTabWidget->count() );
-  //qWarning() << "tab num" + msg;
-  if ( rightTabWidget->count()>0 ) {
-    m_CloseButton->show() ;
+  // Afficher le bouton fermer seulement quand des onglets dynamiques existent
+  if ( m_TabWidget->count() > m_NFixedTabs ) {
+    m_CloseButton->show();
   } else {
     m_CloseButton->hide();
   }
@@ -462,7 +455,9 @@ void OTMainWindow::updateCloseTabButton()
 
 void OTMainWindow::closeCurrentTab(bool )
 {
-  closeView( rightTabWidget->currentWidget());
+  int idx = m_TabWidget->currentIndex();
+  if ( idx < m_NFixedTabs ) return;  // ne pas fermer les onglets fixes
+  closeView( m_TabWidget->currentWidget() );
 }
 
 /* close the tab with the widget w after checking its type
@@ -495,8 +490,8 @@ void  OTMainWindow::closeView(QWidget* w){
     }
   }
 
-  delete w;//rightTabWidget->currentWidget();
-  //rightTabWidget->removeTab( rightTabWidget->currentIndex() );
+  delete w;//m_TabWidget->currentWidget();
+  //m_TabWidget->removeTab( m_TabWidget->currentIndex() );
   updateCloseTabButton();
 
 }
@@ -511,8 +506,8 @@ void OTMainWindow::picFullSizeNewTab( int recordId )
   if ( q.exec( s ) ) {
 
     q.next();
-    rightTabWidget->addTab( hView, q.value( 6 ).toString()  );
-    rightTabWidget->setCurrentWidget( hView );
+    m_TabWidget->addTab( hView, q.value( 6 ).toString() );
+    m_TabWidget->setCurrentWidget( hView );
     m_PicViewList.insert( recordId, hView );
     updateCloseTabButton();
   }
@@ -578,12 +573,12 @@ void OTMainWindow::fileMenuShowSlot()
   //enable print menu or not
   QWidget* w,  *me;
   OTSheetWidget* sw=0;
-  OTListView* lw=0;
+  OTHtmlListView* lw=0;
   me= this ;
   w=QApplication::focusWidget();
   if ( w!=0 ) {
     do {
-      lw= dynamic_cast<OTListView*>( w );
+      lw= dynamic_cast<OTHtmlListView*>( w );
       if ( lw !=0 ) {
 	//qWarning( "list view has focus" );
 	break;
@@ -610,18 +605,18 @@ void OTMainWindow::fileMenuShowSlot()
   }
 
   // enable close tab or not
-  closeTab->setEnabled( rightTabWidget->count()>0 );
+  closeTab->setEnabled( m_TabWidget->count() > m_NFixedTabs );
 }
 void OTMainWindow::slotFilePrint()
 {
   QWidget* w,  *me;
-  OTListView* lw=0;
+  OTHtmlListView* lw=0;
   OTSheetWidget* sw=0;
   me= this ;
   w=QApplication::focusWidget();
   if ( w!=0 ) {
     do {
-      lw= dynamic_cast<OTListView*>( w );
+      lw= dynamic_cast<OTHtmlListView*>( w );
       if ( lw !=0 ) {
 	//qWarning( "list view has focus" );
 	break;
@@ -640,25 +635,16 @@ void OTMainWindow::slotFilePrint()
   }
 
   if ( lw!=0 ) {
-    lw->doPrint() ;
+    //lw->doPrint() ;
   } else if (sw!=0){
-    sw->doPrint();
+    //sw->doPrint();
   }
 }
 
-void OTMainWindow::rightTabChangedSlot(int index)
+void OTMainWindow::tabChangedSlot( int index )
 {
-  QWidget* w= rightTabWidget->currentWidget();
-  if ( w!=0 ) {
-    w->setFocus( Qt::OtherFocusReason );
-  }
-}
-
-void OTMainWindow::leftTabChangedSlot( int index ) {
-  QWidget* w= leftTabWidget->currentWidget();
-  if ( w!=0 ) {
-    w->setFocus( Qt::OtherFocusReason );
-  }
+  QWidget* w = m_TabWidget->widget(index);
+  if ( w ) w->setFocus( Qt::OtherFocusReason );
 }
 
 void OTMainWindow::slotExportToHtml()
@@ -923,8 +909,8 @@ void OTMainWindow::slotSeeManual()
 
 void OTMainWindow::setCurrentTabName(QString newName )
 {
-  int index= rightTabWidget->currentIndex();
-  rightTabWidget->setTabText(index, newName );
+  int index = m_TabWidget->currentIndex();
+  m_TabWidget->setTabText(index, newName );
 }
 
 void OTMainWindow::closeCurrentTab()
@@ -983,11 +969,11 @@ void OTMainWindow::openSheetSlot( int sheetId )
       s=tr( "unknown species" ) ;
       qWarning( "species name not found" );
     }
-    rightTabWidget->addTab( hView,s );
+    m_TabWidget->addTab( hView,s );
 
     hView->init();
   }
-  rightTabWidget->setCurrentWidget( hView );
+  m_TabWidget->setCurrentWidget( hView );
   updateCloseTabButton();
 }
 
@@ -995,8 +981,8 @@ void OTMainWindow::newSheetSlot()
 {
   qWarning( "new sheet slot" );
   OTSheetWidget* hView= new OTSheetWidget;
-  rightTabWidget->addTab( hView, tr( "New botanical sheet" ) );
-  rightTabWidget->setCurrentWidget( hView );
+  m_TabWidget->addTab( hView, tr( "New botanical sheet" ) );
+  m_TabWidget->setCurrentWidget( hView );
   connect( hView, SIGNAL( setSheetMap( int,  OTSheetWidget* ) ), this, SLOT( setSheetMap( int, OTSheetWidget* ) ) );
   hView->init();
   updateCloseTabButton();
@@ -1019,14 +1005,14 @@ void OTMainWindow::updateEventTypes()
 
 void OTMainWindow::updateTreeTypes()
 {
-  QComboBox* box= m_TreeView->m_NavWidget->getWhatBox();
-  OTUtils::insertTreeType( box );
+  //QComboBox* box= m_TreeView->m_NavWidget->getWhatBox();
+  //OTUtils::insertTreeType( box );
 }
 
 void OTMainWindow::updatePictureTypes()
 {
-  QComboBox* box= m_PicView->m_NavWidget->getWhatBox();
-  OTUtils::insertPhotoTypeChoice( box );
+ // QComboBox* box= m_PicView->m_NavWidget->getWhatBox();
+  //OTUtils::insertPhotoTypeChoice( box );
 }
 
 void OTMainWindow::customEvent( QEvent * event )
@@ -1080,7 +1066,7 @@ void OTMainWindow::handlePicEvent (OTPicEvent* e)
       for (int i = 0; i < hViewList.size(); ++i){
 	hViewList.at(i)->loadPage();       }       
       //check whether somesummaries should be reloaded      
-      m_TreeView->checkItems(e->targetId());       
+      m_TreeView->loadPage();       
       //check whether some pot view history should be reloaded      
       potViewUpdateAfterPicUpdate(e->targetId());
     }       break;  
@@ -1091,7 +1077,7 @@ void OTMainWindow::handlePicEvent (OTPicEvent* e)
 	for (int i = 0; i <pViewList.size(); ++i){ 
 	  pViewList.at(i)->loadPage(); 	}
 	//check whether some summaries should be reloaded
-	m_PotView->checkItems(e->targetId());
+	m_PotView->loadPage();
       }
       break;
     default:
@@ -1127,7 +1113,7 @@ void OTMainWindow::handlePicEvent (OTPicEvent* e)
 	  hViewList.at(i)->loadPage();
 	}
 	//check whether some summaries should be reloaded
-	m_TreeView->checkItems(e->targetId());
+	m_TreeView->loadPage();
 	//check whether some pot view history should be reloaded
 	potViewUpdateAfterPicUpdate(e->targetId());
       }
@@ -1140,7 +1126,7 @@ void OTMainWindow::handlePicEvent (OTPicEvent* e)
 	    pViewList.at(i)->loadPage();
 	  }
 	}//check whether some summaries should be reloaded
-	m_PotView->checkItems(e->targetId());
+	m_PotView->loadPage();
 	break;
       default:
 	qWarning("default");
@@ -1155,7 +1141,7 @@ void OTMainWindow::handlePicEvent (OTPicEvent* e)
     OTPicAddEvent* aEvent= dynamic_cast<OTPicAddEvent*>(e);    
     if (aEvent){
       incStep=aEvent->picNum();
-      m_PicView->incNav(incStep);
+      m_PicView->loadPage();
       m_PicView->loadPage();
 
       switch (e->picType()){
@@ -1173,7 +1159,7 @@ void OTMainWindow::handlePicEvent (OTPicEvent* e)
 	  hViewList.at(i)->loadPage();
 	}
 	//check whether some summaries should be reloaded
-	m_TreeView->checkItems(e->targetId());	
+	m_TreeView->loadPage();	
 	//check whether some pot view history should be reloaded
 	potViewUpdateAfterPicUpdate(e->targetId());
       }
@@ -1188,7 +1174,7 @@ void OTMainWindow::handlePicEvent (OTPicEvent* e)
 	  }
 	  //check whether some summaries should be reloaded
 	  qWarning("potview...checking items");
-	  m_PotView->checkItems(e->targetId());
+	  m_PotView->loadPage();
 	}
 	break;
       default:
@@ -1239,7 +1225,7 @@ void OTMainWindow::handleTreeHistoryEvent(OTUpdateTreeHistoryEvent* e)
     {
       //add one or several events
       OTAddTreeEventEvent* aEvent=dynamic_cast<OTAddTreeEventEvent*>(e);
-      m_EventView->incNav(aEvent->eventNum());
+      m_EventView->loadPage();
       for (int j=0; j <aEvent->eventNum();j++)
 	{
 	  //
@@ -1261,7 +1247,7 @@ void OTMainWindow::handlePotEvent(OTPotHEvent* e)
   if (e->type()==1031){
     qWarning("adding pot event");
     // add event nothing much to do
-    m_PotView->incNav(1);
+    m_PotView->loadPage();
     m_PotView->loadPage();
   } else if (e->type() == 1032){
     qWarning("updating pot event");
@@ -1272,7 +1258,7 @@ void OTMainWindow::handlePotEvent(OTPotHEvent* e)
       pViewList.at(i)->loadPage();
       qWarning("found out one");
     }
-    m_PotView->checkItems(e->potId());
+    m_PotView->loadPage();
   } else if( e->type() == 1033){
     qWarning("deleting pot event");
     //delete event
@@ -1308,7 +1294,7 @@ void OTMainWindow::handleTreeEvent(OTTreeEvent* e)
 {
   if (e->type()==1021){
     //add event. Nothing much to do
-    m_TreeView->incNav(1);
+    m_TreeView->loadPage();
     m_TreeView->loadPage();
   } else if (e->type() == 1022) {
     //basic data of a tree has changed
@@ -1319,8 +1305,8 @@ void OTMainWindow::handleTreeEvent(OTTreeEvent* e)
     OTUtils::getTreeName(e->treeId(),newName);
     for (int i = 0; i < hViewList.size(); ++i){
       // set tab title to new value
-      int index= rightTabWidget->indexOf(hViewList.at(i));
-      rightTabWidget->setTabText(index,newName);
+      int index= m_TabWidget->indexOf(hViewList.at(i));
+      m_TabWidget->setTabText(index,newName);
       // call fillValues for each top widget
       //hViewList.at(i)->updateTopWidget();
     }
@@ -1365,8 +1351,8 @@ void OTMainWindow::eventDisplayViewNewTab(int recordId)
   OTEventDisplayView* eView= new OTEventDisplayView(recordId, 0 );
   eView->fillValues();
   s.setNum( recordId );
-  rightTabWidget->addTab( eView, tr("Event : ")+s  );
-  rightTabWidget->setCurrentWidget( eView );
+  m_TabWidget->addTab( eView, tr("Event : ")+s );
+  m_TabWidget->setCurrentWidget( eView );
   m_EventDisplayViewList.insert( recordId, eView );
   updateCloseTabButton();
 }

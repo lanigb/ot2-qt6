@@ -7,6 +7,7 @@
 *****************************************************************************/
 
 #include "../../otpicview.h"
+#include <QtGui/qtextcursor.h>
 #include <QtCore/qmetatype.h>
 
 #include <QtCore/qtmochelpers.h>
@@ -40,12 +41,28 @@ template <> constexpr inline auto OTPicView::qt_create_metaobjectdata<qt_meta_ta
     QtMocHelpers::StringRefStorage qt_stringData {
         "OTPicView",
         "newRecordSlot",
-        ""
+        "",
+        "onOpenTab",
+        "id",
+        "onEdit",
+        "onDelete"
     };
 
     QtMocHelpers::UintData qt_methods {
         // Slot 'newRecordSlot'
         QtMocHelpers::SlotData<void()>(1, 2, QMC::AccessPublic, QMetaType::Void),
+        // Slot 'onOpenTab'
+        QtMocHelpers::SlotData<void(int)>(3, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { QMetaType::Int, 4 },
+        }}),
+        // Slot 'onEdit'
+        QtMocHelpers::SlotData<void(int)>(5, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { QMetaType::Int, 4 },
+        }}),
+        // Slot 'onDelete'
+        QtMocHelpers::SlotData<void(int)>(6, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { QMetaType::Int, 4 },
+        }}),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -55,7 +72,7 @@ template <> constexpr inline auto OTPicView::qt_create_metaobjectdata<qt_meta_ta
             qt_methods, qt_properties, qt_enums);
 }
 Q_CONSTINIT const QMetaObject OTPicView::staticMetaObject = { {
-    QMetaObject::SuperData::link<OTListView::staticMetaObject>(),
+    QMetaObject::SuperData::link<OTHtmlListView::staticMetaObject>(),
     qt_staticMetaObjectStaticContent<qt_meta_tag_ZN9OTPicViewE_t>.stringdata,
     qt_staticMetaObjectStaticContent<qt_meta_tag_ZN9OTPicViewE_t>.data,
     qt_static_metacall,
@@ -70,10 +87,12 @@ void OTPicView::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, v
     if (_c == QMetaObject::InvokeMetaMethod) {
         switch (_id) {
         case 0: _t->newRecordSlot(); break;
+        case 1: _t->onOpenTab((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 2: _t->onEdit((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 3: _t->onDelete((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
         default: ;
         }
     }
-    (void)_a;
 }
 
 const QMetaObject *OTPicView::metaObject() const
@@ -86,23 +105,23 @@ void *OTPicView::qt_metacast(const char *_clname)
     if (!_clname) return nullptr;
     if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN9OTPicViewE_t>.strings))
         return static_cast<void*>(this);
-    return OTListView::qt_metacast(_clname);
+    return OTHtmlListView::qt_metacast(_clname);
 }
 
 int OTPicView::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
 {
-    _id = OTListView::qt_metacall(_c, _id, _a);
+    _id = OTHtmlListView::qt_metacall(_c, _id, _a);
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 1)
+        if (_id < 4)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 1;
+        _id -= 4;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 1)
+        if (_id < 4)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 1;
+        _id -= 4;
     }
     return _id;
 }

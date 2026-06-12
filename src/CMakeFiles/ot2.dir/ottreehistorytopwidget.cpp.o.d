@@ -546,6 +546,9 @@ src/CMakeFiles/ot2.dir/ottreehistorytopwidget.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractitemview.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qitemselectionmodel.h \
  /home/alain/devel/ot2-qt6/src/otlistview.h \
+ /home/alain/devel/ot2-qt6/src/otflowlayout.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QStyle \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QWidgetItem \
  /home/alain/devel/ot2-qt6/src/otapplication.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QApplication \
  /home/alain/devel/ot2-qt6/src/otmainwindow.h \
@@ -555,8 +558,6 @@ src/CMakeFiles/ot2.dir/ottreehistorytopwidget.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qmainwindow.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QActionGroup \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qactiongroup.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QSplitter \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qsplitter.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabWidget \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMap \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMultiMap \

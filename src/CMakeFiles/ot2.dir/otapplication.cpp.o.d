@@ -482,30 +482,8 @@ src/CMakeFiles/ot2.dir/otapplication.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QAction \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QMenu \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qmenu.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QSplitter \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qsplitter.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qframe.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabWidget \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMap \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMultiMap \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QEvent \
- /home/alain/devel/ot2-qt6/src/otexceptions.h \
- /home/alain/devel/ot2-qt6/src/otlistview.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QWidget \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QScrollArea \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qscrollarea.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractscrollarea.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QVBoxLayout \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qboxlayout.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qlayout.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qlayoutitem.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qgridlayout.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtPrintSupport/QPrinter \
- /home/alain/Qt/6.11.1/gcc_64/include/QtPrintSupport/qprinter.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtPrintSupport/qtprintsupportglobal.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtPrintSupport/qtprintsupport-config.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtPrintSupport/qtprintsupportexports.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpagedpaintdevice.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpagelayout.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpagesize.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpageranges.h
+ /home/alain/devel/ot2-qt6/src/otexceptions.h

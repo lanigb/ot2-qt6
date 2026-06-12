@@ -443,6 +443,12 @@ src/CMakeFiles/ot2.dir/otlistview.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmetaobject.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QScrollArea \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qscrollarea.h \
+ /home/alain/devel/ot2-qt6/src/otflowlayout.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QLayout \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QRect \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QStyle \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qstyle.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QWidgetItem \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QList \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/include/ui_navwidget.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QVariant \
@@ -470,7 +476,6 @@ src/CMakeFiles/ot2.dir/otlistview.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qregularexpression.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qslider.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractslider.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qstyle.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtabbar.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtabwidget.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qrubberband.h \
@@ -500,7 +505,6 @@ src/CMakeFiles/ot2.dir/otlistview.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdatetime.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcalendar.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDate \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QRect \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QString \
  /home/alain/Qt/6.11.1/gcc_64/include/QtSql/QSqlDatabase \
  /home/alain/devel/ot2-qt6/src/otapplication.h \
@@ -514,8 +518,6 @@ src/CMakeFiles/ot2.dir/otlistview.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qactiongroup.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QMenu \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qmenu.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QSplitter \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qsplitter.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabWidget \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMap \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMultiMap \

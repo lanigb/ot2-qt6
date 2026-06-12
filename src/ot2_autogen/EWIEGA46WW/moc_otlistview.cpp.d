@@ -1,6 +1,7 @@
 /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otlistview.cpp: /home/alain/devel/ot2-qt6/src/otlistview.h \
   /home/alain/devel/ot2-qt6/src/ot2_autogen/moc_predefs.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QList \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QRect \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/q17memory.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/q20bit.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/q20functional.h \
@@ -170,9 +171,12 @@
   /home/alain/Qt/6.11.1/gcc_64/include/QtSql/qtsql-config.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtSql/qtsqlexports.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtSql/qtsqlglobal.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QLayout \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QScrollArea \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QStyle \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QVBoxLayout \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QWidget \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QWidgetItem \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractscrollarea.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qboxlayout.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qframe.h \
@@ -181,10 +185,12 @@
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qlayoutitem.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qscrollarea.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qsizepolicy.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qstyle.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtwidgets-config.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtwidgetsexports.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtwidgetsglobal.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qwidget.h \
+  /home/alain/devel/ot2-qt6/src/otflowlayout.h \
   /usr/include/alloca.h \
   /usr/include/asm-generic/bitsperlong.h \
   /usr/include/asm-generic/errno-base.h \

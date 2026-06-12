@@ -478,9 +478,6 @@ src/CMakeFiles/ot2.dir/otmainwindow.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qactiongroup.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QAction \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QMenu \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QSplitter \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qsplitter.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qframe.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabWidget \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMap \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMultiMap \
@@ -504,6 +501,7 @@ src/CMakeFiles/ot2.dir/otmainwindow.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qguiapplication_platform.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QGroupBox \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qgroupbox.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qframe.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QHBoxLayout \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qboxlayout.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qlayout.h \
@@ -528,80 +526,13 @@ src/CMakeFiles/ot2.dir/otmainwindow.cpp.o: \
  /home/alain/devel/ot2-qt6/src/otprefwizard.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QDialog \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QVBoxLayout \
- /home/alain/devel/ot2-qt6/src/otlistview.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QScrollArea \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qscrollarea.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractscrollarea.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtPrintSupport/QPrinter \
- /home/alain/Qt/6.11.1/gcc_64/include/QtPrintSupport/qprinter.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtPrintSupport/qtprintsupportglobal.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtPrintSupport/qtprintsupport-config.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtPrintSupport/qtprintsupportexports.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpagedpaintdevice.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpagelayout.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpagesize.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpageranges.h \
- /home/alain/devel/ot2-qt6/src/otnavwidget.h \
- /home/alain/devel/ot2-qt6/src/otabstractnavwidget.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QComboBox \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qcombobox.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractitemdelegate.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qstyleoption.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractspinbox.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qvalidator.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qregularexpression.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qslider.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractslider.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qstyle.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtabbar.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qrubberband.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qabstractitemmodel.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QSpinBox \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qspinbox.h \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/include/ui_navwidget.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QIcon \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QComboBox \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QGridLayout \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QSpinBox \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QToolButton \
- /home/alain/devel/ot2-qt6/src/otprefdlg.h \
- /home/alain/devel/ot2-qt6/src/ottreeview.h \
- /home/alain/devel/ot2-qt6/src/otlistview.h \
- /home/alain/devel/ot2-qt6/src/otnewtreedlg.h \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/include/ui_newtreedlg.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QDateEdit \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qdatetimeedit.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QDialog \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QSpacerItem \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTextEdit \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtextedit.h \
- /home/alain/devel/ot2-qt6/src/otpixlabelnodistort.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QLabel \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QPixmap \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QSize \
- /home/alain/devel/ot2-qt6/src/oteventview.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QResizeEvent \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qevent.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qeventpoint.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qvector2d.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qvectornd.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpointingdevice.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qinputdevice.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qscreen.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QList \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QObject \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QRect \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QSize \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QSizeF \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QTransform \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qscreen_platform.h \
- /home/alain/devel/ot2-qt6/src/otpicview.h \
- /home/alain/devel/ot2-qt6/src/otpotview.h \
- /home/alain/devel/ot2-qt6/src/ottreehistoryview.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QHBoxLayout \
+ /home/alain/devel/ot2-qt6/src/othtmllistview.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/QWebEngineView \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/qwebengineview.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QPageLayout \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpagelayout.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpagesize.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpageranges.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/qtwebenginewidgetsglobal.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginepage.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qtwebenginecoreglobal.h \
@@ -617,16 +548,20 @@ src/CMakeFiles/ot2.dir/otmainwindow.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginedownloadrequest.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginequotarequest.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineframe.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QList \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QSizeF \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QString \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QUrl \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QWeakPointer \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginepermission.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/QWebChannel \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qwebchannel.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QObject \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QJsonValue \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsonvalue.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcborvalue.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcborcommon.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qregularexpression.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/quuid.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsondocument.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsonparseerror.h \
@@ -634,11 +569,54 @@ src/CMakeFiles/ot2.dir/otmainwindow.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qtwebchannelexports.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QTemporaryFile \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtemporaryfile.h \
+ /home/alain/devel/ot2-qt6/src/otsimplenavwidget.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QHBoxLayout \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QComboBox \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qcombobox.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractitemdelegate.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qstyleoption.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractspinbox.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qvalidator.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qslider.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractslider.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qstyle.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtabbar.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qrubberband.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qabstractitemmodel.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QLabel \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QPushButton \
+ /home/alain/devel/ot2-qt6/src/ottreeview.h \
+ /home/alain/devel/ot2-qt6/src/otpicview.h \
+ /home/alain/devel/ot2-qt6/src/otpotview.h \
+ /home/alain/devel/ot2-qt6/src/oteventview.h \
+ /home/alain/devel/ot2-qt6/src/otnavwidget.h \
+ /home/alain/devel/ot2-qt6/src/otabstractnavwidget.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QSpinBox \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qspinbox.h \
+ /home/alain/devel/ot2-qt6/src/ot2_autogen/include/ui_navwidget.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QIcon \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QComboBox \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QGridLayout \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QSpinBox \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QToolButton \
+ /home/alain/devel/ot2-qt6/src/otprefdlg.h \
+ /home/alain/devel/ot2-qt6/src/otnewtreedlg.h \
+ /home/alain/devel/ot2-qt6/src/ot2_autogen/include/ui_newtreedlg.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QDateEdit \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qdatetimeedit.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QDialog \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QSpacerItem \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTextEdit \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtextedit.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractscrollarea.h \
+ /home/alain/devel/ot2-qt6/src/otpixlabelnodistort.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QPixmap \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QSize \
+ /home/alain/devel/ot2-qt6/src/ottreehistoryview.h \
  /home/alain/devel/ot2-qt6/src/otpothistoryview.h \
  /home/alain/devel/ot2-qt6/src/otfullsizepicview.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QGridLayout \
  /home/alain/devel/ot2-qt6/src/otnewspeciesdlg.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QPushButton \
  /home/alain/devel/ot2-qt6/src/otneweventdlg.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/include/ui_neweventdlg.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QListWidget \
@@ -656,6 +634,8 @@ src/CMakeFiles/ot2.dir/otmainwindow.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QRadioButton \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qradiobutton.h \
  /home/alain/devel/ot2-qt6/src/otpicturelistwidget.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QScrollArea \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qscrollarea.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QLayout \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QProgressBar \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qprogressbar.h \

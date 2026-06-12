@@ -195,7 +195,6 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QImage \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QPageLayout \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QPixmap \
-	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QResizeEvent \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QTransform \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qaction.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qactiongroup.h \
@@ -298,7 +297,6 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QRadioButton \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QScrollArea \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QSpinBox \
-	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QSplitter \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabWidget \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTableWidget \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTableWidgetItem \
@@ -339,7 +337,6 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qsizepolicy.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qslider.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qspinbox.h \
-	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qsplitter.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qstyle.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qstyleoption.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtabbar.h \
@@ -397,6 +394,8 @@ ot2_autogen/timestamp: \
 	/home/alain/devel/ot2-qt6/src/othomewidget.h \
 	/home/alain/devel/ot2-qt6/src/othtmlexportdlg.cpp \
 	/home/alain/devel/ot2-qt6/src/othtmlexportdlg.h \
+	/home/alain/devel/ot2-qt6/src/othtmllistview.cpp \
+	/home/alain/devel/ot2-qt6/src/othtmllistview.h \
 	/home/alain/devel/ot2-qt6/src/oticwizardpage1.cpp \
 	/home/alain/devel/ot2-qt6/src/oticwizardpage1.h \
 	/home/alain/devel/ot2-qt6/src/oticwizardpage2.cpp \
@@ -409,8 +408,6 @@ ot2_autogen/timestamp: \
 	/home/alain/devel/ot2-qt6/src/otindexedlistitem.h \
 	/home/alain/devel/ot2-qt6/src/otlinenavwidget.cpp \
 	/home/alain/devel/ot2-qt6/src/otlinenavwidget.h \
-	/home/alain/devel/ot2-qt6/src/otlistview.cpp \
-	/home/alain/devel/ot2-qt6/src/otlistview.h \
 	/home/alain/devel/ot2-qt6/src/otlistviewitem.cpp \
 	/home/alain/devel/ot2-qt6/src/otlistviewitem.h \
 	/home/alain/devel/ot2-qt6/src/otloadimagethread.cpp \
@@ -485,6 +482,8 @@ ot2_autogen/timestamp: \
 	/home/alain/devel/ot2-qt6/src/otsheetlist.h \
 	/home/alain/devel/ot2-qt6/src/otsheetwidget.cpp \
 	/home/alain/devel/ot2-qt6/src/otsheetwidget.h \
+	/home/alain/devel/ot2-qt6/src/otsimplenavwidget.cpp \
+	/home/alain/devel/ot2-qt6/src/otsimplenavwidget.h \
 	/home/alain/devel/ot2-qt6/src/otstyletable.cpp \
 	/home/alain/devel/ot2-qt6/src/otstyletable.h \
 	/home/alain/devel/ot2-qt6/src/ottableview.cpp \

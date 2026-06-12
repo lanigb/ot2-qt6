@@ -30,6 +30,7 @@
 #include <QTextDocument>
 
 #include "otlistview.h"
+#include "otflowlayout.h"
 
 #include "ui_navwidget.h"
 #include "otnavwidget.h"
@@ -155,7 +156,7 @@ void OTListView::loadPage()
       m_ScrollBg=0;
     }
     m_ScrollBg=new QWidget(0 );
-    m_Layout=new QVBoxLayout( m_ScrollBg );
+    m_Layout=new OTFlowLayout( m_ScrollBg, 8, 8, 8 );
     m_ItemList.clear();
     if ( !m_TopWidget ) {
       m_TopWidget =buildTopWidget();

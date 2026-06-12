@@ -25,6 +25,7 @@
 #include <QSqlQuery>
 #include <QScrollArea>
 #include <QVBoxLayout>
+#include "otflowlayout.h"
 #include <QList>
 #include <QPrinter>
 
@@ -147,7 +148,7 @@ protected:
 
 
   QScrollArea* m_ScrollArea;
-  QVBoxLayout* m_Layout;
+  OTFlowLayout* m_Layout;
   QWidget* m_ScrollBg;
   QPushButton* m_NewButton;
   OTListViewItem* m_TopWidget;

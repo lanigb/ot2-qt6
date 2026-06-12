@@ -7,6 +7,7 @@
 *****************************************************************************/
 
 #include "../../oteventview.h"
+#include <QtGui/qtextcursor.h>
 #include <QtCore/qmetatype.h>
 
 #include <QtCore/qtmochelpers.h>
@@ -41,14 +42,32 @@ template <> constexpr inline auto OTEventView::qt_create_metaobjectdata<qt_meta_
         "OTEventView",
         "newRecordSlot",
         "",
-        "buildNavWidget"
+        "onOpenTab",
+        "id",
+        "onEdit",
+        "onDelete",
+        "onCloseEvent"
     };
 
     QtMocHelpers::UintData qt_methods {
         // Slot 'newRecordSlot'
         QtMocHelpers::SlotData<void()>(1, 2, QMC::AccessPublic, QMetaType::Void),
-        // Slot 'buildNavWidget'
-        QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPublic, QMetaType::Void),
+        // Slot 'onOpenTab'
+        QtMocHelpers::SlotData<void(int)>(3, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { QMetaType::Int, 4 },
+        }}),
+        // Slot 'onEdit'
+        QtMocHelpers::SlotData<void(int)>(5, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { QMetaType::Int, 4 },
+        }}),
+        // Slot 'onDelete'
+        QtMocHelpers::SlotData<void(int)>(6, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { QMetaType::Int, 4 },
+        }}),
+        // Slot 'onCloseEvent'
+        QtMocHelpers::SlotData<void(int)>(7, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { QMetaType::Int, 4 },
+        }}),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -58,7 +77,7 @@ template <> constexpr inline auto OTEventView::qt_create_metaobjectdata<qt_meta_
             qt_methods, qt_properties, qt_enums);
 }
 Q_CONSTINIT const QMetaObject OTEventView::staticMetaObject = { {
-    QMetaObject::SuperData::link<OTListView::staticMetaObject>(),
+    QMetaObject::SuperData::link<OTHtmlListView::staticMetaObject>(),
     qt_staticMetaObjectStaticContent<qt_meta_tag_ZN11OTEventViewE_t>.stringdata,
     qt_staticMetaObjectStaticContent<qt_meta_tag_ZN11OTEventViewE_t>.data,
     qt_static_metacall,
@@ -73,11 +92,13 @@ void OTEventView::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id,
     if (_c == QMetaObject::InvokeMetaMethod) {
         switch (_id) {
         case 0: _t->newRecordSlot(); break;
-        case 1: _t->buildNavWidget(); break;
+        case 1: _t->onOpenTab((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 2: _t->onEdit((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 3: _t->onDelete((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 4: _t->onCloseEvent((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
         default: ;
         }
     }
-    (void)_a;
 }
 
 const QMetaObject *OTEventView::metaObject() const
@@ -90,23 +111,23 @@ void *OTEventView::qt_metacast(const char *_clname)
     if (!_clname) return nullptr;
     if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN11OTEventViewE_t>.strings))
         return static_cast<void*>(this);
-    return OTListView::qt_metacast(_clname);
+    return OTHtmlListView::qt_metacast(_clname);
 }
 
 int OTEventView::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
 {
-    _id = OTListView::qt_metacall(_c, _id, _a);
+    _id = OTHtmlListView::qt_metacall(_c, _id, _a);
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 2)
+        if (_id < 5)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 2;
+        _id -= 5;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 2)
+        if (_id < 5)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 2;
+        _id -= 5;
     }
     return _id;
 }

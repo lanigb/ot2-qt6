@@ -7,6 +7,7 @@
 *****************************************************************************/
 
 #include "../../ottreeview.h"
+#include <QtGui/qtextcursor.h>
 #include <QtCore/qmetatype.h>
 
 #include <QtCore/qtmochelpers.h>
@@ -40,12 +41,38 @@ template <> constexpr inline auto OTTreeView::qt_create_metaobjectdata<qt_meta_t
     QtMocHelpers::StringRefStorage qt_stringData {
         "OTTreeView",
         "newRecordSlot",
-        ""
+        "",
+        "onOpenTab",
+        "id",
+        "onEdit",
+        "onDelete",
+        "onAddPic",
+        "onAddEvent"
     };
 
     QtMocHelpers::UintData qt_methods {
         // Slot 'newRecordSlot'
         QtMocHelpers::SlotData<void()>(1, 2, QMC::AccessPublic, QMetaType::Void),
+        // Slot 'onOpenTab'
+        QtMocHelpers::SlotData<void(int)>(3, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { QMetaType::Int, 4 },
+        }}),
+        // Slot 'onEdit'
+        QtMocHelpers::SlotData<void(int)>(5, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { QMetaType::Int, 4 },
+        }}),
+        // Slot 'onDelete'
+        QtMocHelpers::SlotData<void(int)>(6, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { QMetaType::Int, 4 },
+        }}),
+        // Slot 'onAddPic'
+        QtMocHelpers::SlotData<void(int)>(7, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { QMetaType::Int, 4 },
+        }}),
+        // Slot 'onAddEvent'
+        QtMocHelpers::SlotData<void(int)>(8, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { QMetaType::Int, 4 },
+        }}),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -55,7 +82,7 @@ template <> constexpr inline auto OTTreeView::qt_create_metaobjectdata<qt_meta_t
             qt_methods, qt_properties, qt_enums);
 }
 Q_CONSTINIT const QMetaObject OTTreeView::staticMetaObject = { {
-    QMetaObject::SuperData::link<OTListView::staticMetaObject>(),
+    QMetaObject::SuperData::link<OTHtmlListView::staticMetaObject>(),
     qt_staticMetaObjectStaticContent<qt_meta_tag_ZN10OTTreeViewE_t>.stringdata,
     qt_staticMetaObjectStaticContent<qt_meta_tag_ZN10OTTreeViewE_t>.data,
     qt_static_metacall,
@@ -70,10 +97,14 @@ void OTTreeView::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, 
     if (_c == QMetaObject::InvokeMetaMethod) {
         switch (_id) {
         case 0: _t->newRecordSlot(); break;
+        case 1: _t->onOpenTab((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 2: _t->onEdit((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 3: _t->onDelete((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 4: _t->onAddPic((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
+        case 5: _t->onAddEvent((*reinterpret_cast<std::add_pointer_t<int>>(_a[1]))); break;
         default: ;
         }
     }
-    (void)_a;
 }
 
 const QMetaObject *OTTreeView::metaObject() const
@@ -86,23 +117,23 @@ void *OTTreeView::qt_metacast(const char *_clname)
     if (!_clname) return nullptr;
     if (!strcmp(_clname, qt_staticMetaObjectStaticContent<qt_meta_tag_ZN10OTTreeViewE_t>.strings))
         return static_cast<void*>(this);
-    return OTListView::qt_metacast(_clname);
+    return OTHtmlListView::qt_metacast(_clname);
 }
 
 int OTTreeView::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
 {
-    _id = OTListView::qt_metacall(_c, _id, _a);
+    _id = OTHtmlListView::qt_metacall(_c, _id, _a);
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 1)
+        if (_id < 6)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 1;
+        _id -= 6;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 1)
+        if (_id < 6)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 1;
+        _id -= 6;
     }
     return _id;
 }

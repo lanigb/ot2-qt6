@@ -137,6 +137,12 @@
 			null
 		],
 		[
+			"/home/alain/devel/ot2-qt6/src/othtmllistview.h",
+			"MU",
+			"EWIEGA46WW/moc_othtmllistview.cpp",
+			null
+		],
+		[
 			"/home/alain/devel/ot2-qt6/src/oticwizardpage1.h",
 			"MU",
 			"EWIEGA46WW/moc_oticwizardpage1.cpp",
@@ -170,12 +176,6 @@
 			"/home/alain/devel/ot2-qt6/src/otlinenavwidget.h",
 			"MU",
 			"EWIEGA46WW/moc_otlinenavwidget.cpp",
-			null
-		],
-		[
-			"/home/alain/devel/ot2-qt6/src/otlistview.h",
-			"MU",
-			"EWIEGA46WW/moc_otlistview.cpp",
 			null
 		],
 		[
@@ -401,6 +401,12 @@
 			null
 		],
 		[
+			"/home/alain/devel/ot2-qt6/src/otsimplenavwidget.h",
+			"MU",
+			"EWIEGA46WW/moc_otsimplenavwidget.cpp",
+			null
+		],
+		[
 			"/home/alain/devel/ot2-qt6/src/otstyletable.h",
 			"MU",
 			"EWIEGA46WW/moc_otstyletable.cpp",
@@ -588,6 +594,7 @@
 		[ "/home/alain/devel/ot2-qt6/src/otfullsizepicview.cpp", "MU", null ],
 		[ "/home/alain/devel/ot2-qt6/src/othomewidget.cpp", "MU", null ],
 		[ "/home/alain/devel/ot2-qt6/src/othtmlexportdlg.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/othtmllistview.cpp", "MU", null ],
 		[ "/home/alain/devel/ot2-qt6/src/oticwizardpage1.cpp", "MU", null ],
 		[ "/home/alain/devel/ot2-qt6/src/oticwizardpage2.cpp", "MU", null ],
 		[
@@ -598,7 +605,6 @@
 		[ "/home/alain/devel/ot2-qt6/src/otindexedaction.cpp", "MU", null ],
 		[ "/home/alain/devel/ot2-qt6/src/otindexedlistitem.cpp", "MU", null ],
 		[ "/home/alain/devel/ot2-qt6/src/otlinenavwidget.cpp", "MU", null ],
-		[ "/home/alain/devel/ot2-qt6/src/otlistview.cpp", "MU", null ],
 		[ "/home/alain/devel/ot2-qt6/src/otlistviewitem.cpp", "MU", null ],
 		[ "/home/alain/devel/ot2-qt6/src/otloadimagethread.cpp", "MU", null ],
 		[ "/home/alain/devel/ot2-qt6/src/otmainwindow.cpp", "MU", null ],
@@ -636,6 +642,7 @@
 		[ "/home/alain/devel/ot2-qt6/src/otsetupwidget.cpp", "MU", null ],
 		[ "/home/alain/devel/ot2-qt6/src/otsheetlist.cpp", "MU", null ],
 		[ "/home/alain/devel/ot2-qt6/src/otsheetwidget.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otsimplenavwidget.cpp", "MU", null ],
 		[ "/home/alain/devel/ot2-qt6/src/otstyletable.cpp", "MU", null ],
 		[ "/home/alain/devel/ot2-qt6/src/ottableview.cpp", "MU", null ],
 		[ "/home/alain/devel/ot2-qt6/src/ottreeevent.cpp", "MU", null ],

@@ -27,7 +27,6 @@
 #include <QActionGroup>
 #include <QAction>
 #include <QMenu>
-#include <QSplitter>
 #include <QTabWidget>
 #include <QList>
 #include <QMap>
@@ -43,7 +42,11 @@
 
 class OTTreeHistoryView;
 class QToolButton;
-class OTListView;
+class OTHtmlListView;
+class OTTreeView;
+class OTPicView;
+class OTPotView;
+class OTEventView;
 class OTApplication;
 class OTSheetList;
 class OTSheetWidget;
@@ -128,8 +131,7 @@ public slots:
   void newPotSlot();
   void runWizardSlot();
   void fileMenuShowSlot();
-  void leftTabChangedSlot(int);
-  void rightTabChangedSlot(int);
+  void tabChangedSlot(int);
   void setCurrentTabName(QString newName );
 
   void newSheetSlot();
@@ -162,9 +164,8 @@ protected:
 
  
   void customEvent ( QEvent * event ) ;
-  QSplitter* splitter;
-  QTabWidget* leftTabWidget;
-  QTabWidget* rightTabWidget;
+  QTabWidget* m_TabWidget;
+  int m_NFixedTabs;  ///< nombre d'onglets fixes non fermables
 
 private:
   /**checks whether the app should launch the config wizard*/
@@ -246,10 +247,10 @@ private:
 #endif
   QToolButton *m_CloseButton;
   bool m_ConnectSettingsSeemOk;
-  OTListView* m_TreeView;
-  OTListView* m_EventView;
-  OTListView* m_PicView;
-  OTListView* m_PotView;
+  OTTreeView*      m_TreeView;
+  OTEventView*     m_EventView;
+  OTPicView*       m_PicView;
+  OTPotView*       m_PotView;
   OTSheetList* m_SheetView;
 
 };

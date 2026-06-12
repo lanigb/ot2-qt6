@@ -1,182 +1,188 @@
-/***************************************************************************
- *   Copyright (C) 2005 by A.Bertrand                                      *
- *   alainbe@free.fr                                                       *
- *                                                                         *
- *   This program is free software; you can redistribute it and/or modify  *
- *   it under the terms of the GNU General Public License as published by  *
- *   the Free Software Foundation; either version 2 of the License, or     *
- *   (at your option) any later version.                                   *
- *                                                                         *
- *   This program is distributed in the hope that it will be useful,       *
- *   but WITHOUT ANY WARRANTY; without even the implied warranty of        *
- *   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the         *
- *   GNU General Public License for more details.                          *
- *                                                                         *
- *   You should have received a copy of the GNU General Public License     *
- *   along with this program; if not, write to the                         *
- *   Free Software Foundation, Inc.,                                       *
- *   59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.             *
- ***************************************************************************/
-
 #include <QDebug>
-#include <QComboBox>
+#include <QSqlQuery>
+#include <QSqlError>
 #include <QDate>
+#include <QHBoxLayout>
 #include <QPushButton>
+#include <QMessageBox>
+#include <QCoreApplication>
 #include "oteventview.h"
 #include "otutils.h"
-#include "oteventnavwidget.h"
-#include "oteventsummary.h"
+#include "otmainwindow.h"
+#include "otsimplenavwidget.h"
 #include "otneweventdlg.h"
-#include "otapplication.h"
-#include "oteventnavwidget.h"
+#include "otupdatetreehistoryevent.h"
 
-
-OTEventView::OTEventView(QWidget *parent)
-  : OTListView(parent)
+OTEventView::OTEventView(QWidget* parent) : OTHtmlListView(parent)
 {
-  m_NewButton->setText( tr( "Add an event") );
+    setupNavWidget();
+    connect(m_Bridge, &OTListBridge::openTabRequested,   this, &OTEventView::onOpenTab);
+    connect(m_Bridge, &OTListBridge::editRequested,      this, &OTEventView::onEdit);
+    connect(m_Bridge, &OTListBridge::deleteRequested,    this, &OTEventView::onDelete);
+    connect(m_Bridge, &OTListBridge::closeEventRequested,this, &OTEventView::onCloseEvent);
 }
+OTEventView::~OTEventView() {}
 
-
-OTEventView::~OTEventView()
+void OTEventView::setupNavWidget()
 {
+    m_NavWidget = new OTSimpleNavWidget(this);
+    m_NavWidget->getWhatBox()->blockSignals(true);
+    m_NavWidget->getWhatBox()->insertItem((int)kAllEvents,      tr("all events"));
+    m_NavWidget->getWhatBox()->insertItem((int)kTodoEvents,     tr("to do events"));
+    m_NavWidget->getWhatBox()->insertItem((int)kDoneEvents,     tr("done events"));
+    m_NavWidget->getWhatBox()->insertItem((int)kImminentEvents, tr("imminent events"));
+    m_NavWidget->getWhatBox()->blockSignals(false);
+    m_NavWidget->getSortBox()->blockSignals(true);
+    m_NavWidget->getSortBox()->insertItem((int)kSortEventByTreeName,    tr("name"));
+    m_NavWidget->getSortBox()->insertItem((int)kSortEventBySpeciesLName,tr("species (latin name)"));
+    m_NavWidget->getSortBox()->insertItem((int)kSortEventBySpeciesCName,tr("species (common name)"));
+    m_NavWidget->getSortBox()->insertItem((int)kSortEventByDate,        tr("date"));
+    m_NavWidget->getSortBox()->blockSignals(false);
+    m_NavWidget->fillValues(OTUtils::eventType, OTUtils::eventSort,
+                            OTUtils::eventNum,  OTUtils::eventStart, OTUtils::eventAsc);
+    m_NewButton = new QPushButton(tr("Add an event"), this);
+    QVBoxLayout* lay = qobject_cast<QVBoxLayout*>(layout());
+    QHBoxLayout* top = new QHBoxLayout;
+    top->addWidget(m_NavWidget, 1);
+    top->addWidget(m_NewButton);
+    lay->insertLayout(0, top);
+    connect(m_NavWidget, SIGNAL(modified()), this, SLOT(loadPage()));
+    connect(m_NewButton, &QPushButton::clicked, this, &OTEventView::newRecordSlot);
 }
 
-
-QString OTEventView::getSelectClause() {
-  return "SELECT ttd_events.eventId";
-}
-
-QString OTEventView::getFromClause() {
-  QString result;
-  result = "FROM ttd_events";
-  switch(m_NavWidget->getSortBox()->currentIndex() ) {
-  case kSortEventByTreeName:
-  default:
-    result+= " LEFT JOIN ttd_trees ON ttd_events.treeId=ttd_trees.treeId";
-    break;
-  case kSortEventBySpeciesLName:
-  case kSortEventBySpeciesCName:
-    result+= " LEFT JOIN ttd_trees ON ttd_events.treeId=ttd_trees.treeId";
-    result+= " LEFT JOIN ttd_species ON ttd_trees.species=ttd_species.speciesId";
-    break;
-  case kSortEventByDate:
-    break;
-  }
-  return result;
-}
-
-QString OTEventView::getWhereClause() {
-  QString result;
-  switch ( m_NavWidget->getWhatBox()->currentIndex() ) {
-  case kAllEvents:
-  default:
-    result = "WHERE 1";
-    break;
-  case kTodoEvents  :
-    result = "WHERE ttd_events.done_date='0000-00-00'";
-    break;
-  case kDoneEvents:
-    result = "WHERE ttd_events.done_date!='0000-00-00'";
-    break;
-  case kImminentEvents:
-    QDate date=QDate::currentDate();
-    date=date.addMonths( 1 );
-    result= "WHERE (ttd_events.done_date='0000-00-00'AND ttd_events.planned_date <='"
-      +date.toString(Qt::ISODate )+"')";
-  }
-  OTEventNavWidget* nav= dynamic_cast<OTEventNavWidget*>(m_NavWidget);
-  int kind=nav->eventKind();
-  if (kind > 0){
-    QString kindStr;
-    kindStr.setNum(kind);
-    result +=" AND ttd_events.event_kind ="+kindStr;
-  }
-  return result;
-}
-
-QString OTEventView::getOrderClause() {
-  QString result;
-  switch(m_NavWidget->getSortBox()->currentIndex()) {
-  case kSortEventByTreeName:
-  default:
-    result = "ORDER BY ttd_trees.name";
-    break;
-  case kSortEventBySpeciesLName:
-    result = "ORDER BY ttd_species.genus,ttd_species.species,ttd_species.variety";
-    break;
-  case kSortEventBySpeciesCName:
-    result = "ORDER BY ttd_species."+OTUtils::lang;
-    break;
-  case kSortEventByDate:
-    if (m_NavWidget->getWhatBox()->currentIndex()!=kDoneEvents)
-      result = "ORDER BY ttd_events.planned_date";
-    else
-      result = "ORDER BY ttd_events.done_date";
-    break;
-  }
-  return result;
-}
-
-void OTEventView::initNavWidget()
+QString OTEventView::getQuerySentence()
 {
-  //OTUtils::insertTreeType( m_NavWidget->getWhatBox() );
-  m_NavWidget->getWhatBox()->clear();
-  m_NavWidget->getWhatBox()->insertItem((int) kAllEvents, tr( "all events" ) );
-  m_NavWidget->getWhatBox()->insertItem((int)kTodoEvents,tr( "to do events" ) );
-  m_NavWidget->getWhatBox()->insertItem((int)kDoneEvents, tr( "done events" ) );
-  m_NavWidget->getWhatBox()->insertItem((int )kImminentEvents, tr( "imminent events" ) );
+    int si = m_NavWidget->getSortBox()->currentIndex();
+    int fi = m_NavWidget->getWhatBox()->currentIndex();
 
-  m_NavWidget->getSortBox()->clear();
-  m_NavWidget->getSortBox()->insertItem((int) kSortTreeByName, tr( "name" ) );
-  m_NavWidget->getSortBox()->insertItem((int) kSortTreeBySpeciesLName, tr( "species (latin name)" ) );
-  m_NavWidget->getSortBox()->insertItem((int) kSortTreeBySpeciesCName, tr( "species (common name)" ) );
-  m_NavWidget->getSortBox()->insertItem((int) kSortTreeByDate, tr( "date" ) );
-  m_NavWidget->fillValues( OTUtils::eventType, OTUtils::eventSort,
-			   OTUtils::eventNum, OTUtils::eventStart,
-			   OTUtils::eventAsc);
+    QString from = "FROM ttd_events";
+    switch (si) {
+    default:
+    case kSortEventByTreeName:
+        from += " LEFT JOIN ttd_trees ON ttd_events.treeId=ttd_trees.treeId"; break;
+    case kSortEventBySpeciesLName:
+    case kSortEventBySpeciesCName:
+        from += " LEFT JOIN ttd_trees ON ttd_events.treeId=ttd_trees.treeId"
+                " LEFT JOIN ttd_species ON ttd_trees.species=ttd_species.speciesId"; break;
+    case kSortEventByDate: break;
+    }
+
+    QString where;
+    switch (fi) {
+    default:
+    case kAllEvents:      where = "WHERE 1"; break;
+    case kTodoEvents:     where = "WHERE ttd_events.done_date='0000-00-00'"; break;
+    case kDoneEvents:     where = "WHERE ttd_events.done_date!='0000-00-00'"; break;
+    case kImminentEvents: {
+        QDate d = QDate::currentDate().addMonths(1);
+        where = "WHERE (ttd_events.done_date='0000-00-00'"
+                " AND ttd_events.planned_date<='" + d.toString(Qt::ISODate) + "')"; break;
+    }
+    }
+
+    int kind = 0;  // eventKind filter removed with OTNavWidget
+    if (kind > 0) { QString k; k.setNum(kind); where += " AND ttd_events.event_kind=" + k; }
+
+    QString order;
+    switch (si) {
+    default:
+    case kSortEventByTreeName:    order = "ORDER BY ttd_trees.name"; break;
+    case kSortEventBySpeciesLName:order = "ORDER BY ttd_species.genus,ttd_species.species,ttd_species.variety"; break;
+    case kSortEventBySpeciesCName:order = "ORDER BY ttd_species." + OTUtils::lang; break;
+    case kSortEventByDate:
+        order = (fi == kDoneEvents) ? "ORDER BY ttd_events.done_date"
+                                    : "ORDER BY ttd_events.planned_date"; break;
+    }
+    //if (!m_NavWidget->asc()) order += " DESC";
+    return "SELECT ttd_events.eventId " + from + " " + where + " " + order;
 }
 
-QWidget * OTEventView::buildRecordWidget(const QSqlQuery &q) {
-  int id= q.value( 0 ).toInt();
-  OTEventSummary* summ= new OTEventSummary(0, id);
-  connect( summ,  SIGNAL( reload() ), this, SLOT( loadPage() ) );
-  return summ;
-}
-
-void OTEventView::newRecordSlot()
+QString OTEventView::buildCardHtml(const QSqlQuery& q)
 {
-  OTNewEventDlg  myDlg;
-  (void) myDlg.execAndProceed();
+    int id = q.value(0).toInt();
+    QString kindName, treeName, plannedStr, doneStr, notes;
+    QSqlQuery d;
+    d.exec("SELECT event_kind,planned_date,done_date,notes,treeId FROM ttd_events"
+           " WHERE eventId='" + QString::number(id) + "'");
+    bool isDone = false;
+    if (d.next()) {
+        OTUtils::getEventTypeName(d.value(0).toInt(), kindName);
+        plannedStr = d.value(1).toDate().toString(QLocale().dateFormat(QLocale::ShortFormat));
+        QDate done = d.value(2).toDate();
+        isDone = done.isValid() && done.year() > 1;
+        if (isDone) doneStr = done.toString(QLocale().dateFormat(QLocale::ShortFormat));
+        notes = d.value(3).toString().toHtmlEscaped();
+        OTUtils::getTreeName(d.value(4).toInt(), treeName);
+    }
+
+    QString css = isDone ? "evt-item done" : "evt-item";
+    QString dateInfo = isDone
+        ? tr("Done: ") + doneStr
+        : tr("Planned: ") + plannedStr;
+
+    QString closeBtn;
+    if (!isDone)
+        closeBtn = QString("<button class='abtn' onclick='event.stopPropagation();"
+                           "if(bridge)bridge.closeEvt(%1)'>%2</button>")
+                   .arg(id).arg(tr("Close"));
+
+    return QString(
+        "<div class='%1'>"
+        "<strong>%2</strong> &mdash; <em>%3</em>"
+        "<div style='font-size:12px;color:#555;margin-top:3px'>%4</div>"
+        "<div style='font-size:11px;color:#888;margin-top:2px'>%5</div>"
+        "<div class='evt-actions'>"
+        "<button class='abtn' onclick='event.stopPropagation();if(bridge)bridge.openTab(%6)'>%7</button>"
+        "<button class='abtn' onclick='event.stopPropagation();if(bridge)bridge.edit(%6)'>%8</button>"
+        "%9"
+        "<button class='abtn danger' onclick='event.stopPropagation();if(bridge)bridge.del(%6)'>%10</button>"
+        "</div></div>")
+        .arg(css)
+        .arg(treeName.toHtmlEscaped())
+        .arg(kindName.toHtmlEscaped())
+        .arg(dateInfo)
+        .arg(notes)
+        .arg(id)
+        .arg(tr("Tree history"))
+        .arg(tr("Edit"))
+        .arg(closeBtn)
+        .arg(tr("Delete"));
 }
 
-bool OTEventView::canPrint()
-{
-  //qWarning( "event view" );
-  return true;
+void OTEventView::newRecordSlot() {
+    OTNewEventDlg dlg;
+    if (dlg.execAndProceed()) loadPage();
 }
-
-void OTEventView::buildNavWidget() {
-
-  m_NavWidget=new OTEventNavWidget( this );
-  m_NavWidget->setGeometry( 0, 0, width(), 260 );
-  connect( m_NavWidget,  SIGNAL( modified() ), this, SLOT( loadPage() ) );
-  m_NavWidget->show();
-
+void OTEventView::onOpenTab(int id) {
+    int treeId = OTUtils::getEventTarget(id);
+    if (treeId > 0) OTUtils::getMainWindow()->treeHistoryNewTab(treeId);
 }
-void  OTEventView::resizeEvent( QResizeEvent * event ){
-  m_NavWidget->setGeometry( QRect( 0, 1, width()-9, 174 ) );
-  m_NewButton->setGeometry( QRect( 0, 174, width()-9, 30));
-  m_ScrollArea->setGeometry( QRect( 0, 214, width()-9, height() -214 ));
+void OTEventView::onEdit(int id) {
+    OTNewEventDlg dlg(id);
+    if (dlg.execAndProceed()) loadPage();
 }
-
-QString OTEventView::getLimitClause() {
-    QString result="";
-    // if ( m_NavWidget!=0 ) {
-//         QString start,num;
-//         start.setNum(m_NavWidget->getStartBox()->value());
-//         num.setNum(m_NavWidget->range());
-//         result= "LIMIT "+start+","+num;
-//     }
-    return result;
+void OTEventView::onDelete(int id) {
+    int r = QMessageBox::warning(this, "", tr("Do you really want to suppress this event?"),
+                                 QMessageBox::Yes, QMessageBox::No);
+    if (r == QMessageBox::Yes) {
+        int targetId = OTUtils::getEventTarget(id);
+        QSqlQuery q;
+        q.exec(QString("DELETE FROM ttd_events WHERE eventId='%1'").arg(id));
+        OTDeleteTreeEventEvent* ev = new OTDeleteTreeEventEvent(id, targetId);
+        QCoreApplication::postEvent(OTUtils::getMainWindow(), ev);
+        loadPage();
+    }
+}
+void OTEventView::onCloseEvent(int id) {
+    QDate today = QDate::currentDate();
+    int r = QMessageBox::question(this, tr("Confirm"),
+        tr("Close this event with today's date (%1)?")
+            .arg(today.toString(QLocale().dateFormat(QLocale::ShortFormat))),
+        QMessageBox::Yes, QMessageBox::No);
+    if (r == QMessageBox::Yes) {
+        QSqlQuery q;
+        q.exec(QString("UPDATE ttd_events SET done_date='%1' WHERE eventId='%2'")
+               .arg(today.toString(Qt::ISODate)).arg(id));
+        loadPage();
+    }
 }

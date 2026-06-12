@@ -1,163 +1,122 @@
-/***************************************************************************
- *   Copyright (C) 2005 by A.Bertrand                                      *
- *   alainbe@free.fr                                                       *
- *                                                                         *
- *   This program is free software; you can redistribute it and/or modify  *
- *   it under the terms of the GNU General Public License as published by  *
- *   the Free Software Foundation; either version 2 of the License, or     *
- *   (at your option) any later version.                                   *
- *                                                                         *
- *   This program is distributed in the hope that it will be useful,       *
- *   but WITHOUT ANY WARRANTY; without even the implied warranty of        *
- *   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the         *
- *   GNU General Public License for more details.                          *
- *                                                                         *
- *   You should have received a copy of the GNU General Public License     *
- *   along with this program; if not, write to the                         *
- *   Free Software Foundation, Inc.,                                       *
- *   59 Temple Place - Suite 330, Boston, MA  02111-1307, USA.             *
- ***************************************************************************/
-
 #include <QDebug>
-#include <QComboBox>
+#include <QSqlQuery>
+#include <QSqlError>
+#include <QHBoxLayout>
 #include <QPushButton>
+#include <QFile>
+#include <QMessageBox>
 #include "otpicview.h"
 #include "otutils.h"
-#include "otnavwidget.h"
-#include "otpicsummary.h"
+#include "otmainwindow.h"
+#include "otsimplenavwidget.h"
 #include "otnewpicdlg.h"
-#include "otapplication.h"
+#include "oteditpicdlg.h"
 
-OTPicView::OTPicView(QWidget *parent)
-    : OTListView(parent)
+OTPicView::OTPicView(QWidget* parent) : OTHtmlListView(parent)
 {
-    m_NewButton->setText( tr( "Add a picture") );
+    setupNavWidget();
+    connect(m_Bridge, &OTListBridge::openTabRequested, this, &OTPicView::onOpenTab);
+    connect(m_Bridge, &OTListBridge::editRequested,    this, &OTPicView::onEdit);
+    connect(m_Bridge, &OTListBridge::deleteRequested,  this, &OTPicView::onDelete);
+}
+OTPicView::~OTPicView() {}
+
+void OTPicView::setupNavWidget()
+{
+    m_NavWidget = new OTSimpleNavWidget(this);
+    m_NavWidget->getWhatBox()->blockSignals(true);
+    OTUtils::insertPhotoTypeChoice(m_NavWidget->getWhatBox());
+    m_NavWidget->getWhatBox()->blockSignals(false);
+    m_NavWidget->getSortBox()->blockSignals(true);
+    m_NavWidget->getSortBox()->insertItem((int)kSortPicByTitle,   tr("title"));
+    m_NavWidget->getSortBox()->insertItem((int)kSortPicByFileName,tr("file name"));
+    m_NavWidget->getSortBox()->insertItem((int)kSortPicByRefName, tr("reference name"));
+    m_NavWidget->getSortBox()->insertItem((int)kSortPicByDate,    tr("date"));
+    m_NavWidget->getSortBox()->blockSignals(false);
+    m_NavWidget->fillValues(OTUtils::picType, OTUtils::picSort,
+                            OTUtils::picNum,  OTUtils::picStart, OTUtils::picAsc);
+    m_NewButton = new QPushButton(tr("Add a picture"), this);
+    QVBoxLayout* lay = qobject_cast<QVBoxLayout*>(layout());
+    QHBoxLayout* top = new QHBoxLayout;
+    top->addWidget(m_NavWidget, 1);
+    top->addWidget(m_NewButton);
+    lay->insertLayout(0, top);
+    connect(m_NavWidget, SIGNAL(modified()), this, SLOT(loadPage()));
+    connect(m_NewButton, &QPushButton::clicked, this, &OTPicView::newRecordSlot);
 }
 
-
-OTPicView::~OTPicView()
+QString OTPicView::getQuerySentence()
 {
-}
-
-
-QString OTPicView::getSelectClause() {
-    QString result;
-    result = "SELECT ttd_photos.photoId";
-    switch(m_NavWidget-> getSortBox()->currentIndex()) {
-    case kSortPicByTitle:
-    case kSortPicByFileName:
-    case kSortPicByDate:
-    default:
-        break;
-    case kSortPicByRefName:
-        int type=m_NavWidget-> getWhatBox()->currentIndex();
-        result+= ", CASE ttd_photos.kind ";
-        if(type==kAllPics || type==kTreePics)
-            result+= "WHEN 1 THEN ttd_trees.name ";
-        if(type==kAllPics || type==kPotPics)
-            result+= "WHEN 2 THEN ttd_pots.name ";
-        result+= "ELSE ttd_photos.title END AS thename";
-        break;
+    int si = m_NavWidget->getSortBox()->currentIndex();
+    int fi = m_NavWidget->getWhatBox()->currentIndex();
+    QString sel = "SELECT ttd_photos.photoId";
+    if (si == kSortPicByRefName) {
+        sel += ", CASE ttd_photos.kind ";
+        if (fi == kAllPics || fi == kTreePics) sel += "WHEN 1 THEN ttd_trees.name ";
+        if (fi == kAllPics || fi == kPotPics)  sel += "WHEN 2 THEN ttd_pots.name ";
+        sel += "ELSE ttd_photos.title END AS thename";
     }
-    return result;
-}
-
-QString OTPicView::getFromClause() {
-     QString result;
-     result = "FROM ttd_photos";
-     switch(m_NavWidget->getSortBox()->currentIndex() ) {
-     case kSortPicByTitle:
-     case kSortPicByFileName:
-     case kSortPicByDate:
-     default:
-         break;
-     case kSortPicByRefName:
-         int type=m_NavWidget->getWhatBox()->currentIndex();
-         if(type==kAllPics || type==kTreePics)
-             result+= " LEFT JOIN ttd_trees ON ttd_photos.kind=1 AND ttd_photos.refId=ttd_trees.treeId";
-         if(type==kAllPics || type==kPotPics)
-             result+= " LEFT JOIN ttd_pots ON ttd_photos.kind=2 AND ttd_photos.refId=ttd_pots.potId";
-         break;
-     }
-     return result;
-}
-
-QString OTPicView::getWhereClause() {
-    QString result, num;
-    int picType=m_NavWidget->getWhatBox()->currentIndex();
-        if(picType==kAllPics) {
-            result= "WHERE 1";
-	} else {
-            num.setNum(picType);
-            result= "WHERE ttd_photos.kind="+num;
-
-	}
-        return result;
-}
-
-QString OTPicView::getOrderClause() {
-    QString result;
-    switch(m_NavWidget->getSortBox()->currentIndex()) {
-     case kSortPicByTitle:
-        result = "ORDER BY ttd_photos.title";
-        break;
-    case kSortPicByFileName:
-        result = "ORDER BY ttd_photos.file_name";
-        break;
-    case kSortPicByRefName:
-        result = "ORDER BY thename";
-        break;
-    case kSortPicByDate:
-        result = "ORDER BY ttd_photos.date";
-        break;
-    default:
-        result = "ORDER BY ttd_photos.title";
+    QString from = " FROM ttd_photos";
+    if (si == kSortPicByRefName) {
+        if (fi == kAllPics || fi == kTreePics)
+            from += " LEFT JOIN ttd_trees ON ttd_photos.kind=1 AND ttd_photos.refId=ttd_trees.treeId";
+        if (fi == kAllPics || fi == kPotPics)
+            from += " LEFT JOIN ttd_pots ON ttd_photos.kind=2 AND ttd_photos.refId=ttd_pots.potId";
     }
-    return result;
+    QString where = (fi == kAllPics) ? " WHERE 1"
+        : QString(" WHERE ttd_photos.kind=%1").arg(fi);
+    QString order;
+    switch (si) {
+    case kSortPicByTitle:    order = " ORDER BY ttd_photos.title";     break;
+    case kSortPicByFileName: order = " ORDER BY ttd_photos.file_name"; break;
+    case kSortPicByRefName:  order = " ORDER BY thename";              break;
+    case kSortPicByDate:     order = " ORDER BY ttd_photos.date";      break;
+    default:                 order = " ORDER BY ttd_photos.title";
+    }
+    //if (!m_NavWidget->asc()) order += " DESC";
+    return sel + from + where + order;
 }
 
-void OTPicView::initNavWidget()
+QString OTPicView::buildCardHtml(const QSqlQuery& q)
 {
-    QComboBox* box= m_NavWidget->getWhatBox();
-    box->clear();
-//     m_NavWidget->getWhatBox()->clear();
-//     //
-//     m_NavWidget->getWhatBox()->insertItem((int) kAllPics, tr( "all pictures" ) );
-//     m_NavWidget->getWhatBox()->insertItem((int)kTreePics,tr( "tree pictures" ) );
-//     m_NavWidget->getWhatBox()->insertItem((int)kPotPics, tr( "pot pictures" ) );
-//     m_NavWidget->getWhatBox()->insertItem((int)kKokufuPicType, tr( "Kokufu" ) );
-    OTUtils::insertPhotoTypeChoice( box );
+    int id = q.value(0).toInt();
+    QString title, dateStr, fn;
+    QSqlQuery d;
+    d.exec("SELECT title,date,file_name FROM ttd_photos WHERE photoId='" + QString::number(id) + "'");
+    if (d.next()) {
+        title   = d.value(0).toString().toHtmlEscaped();
+        dateStr = d.value(1).toDate().toString(QLocale().dateFormat(QLocale::ShortFormat));
+        fn      = d.value(2).toString();
+    }
+    QString imgHtml;
+    if (!fn.isEmpty())
+        imgHtml = "<img src='file://" + OTUtils::thumbDir + "/thu_" + fn + "' alt=''>";
+    else
+        imgHtml = "<div class='no-img'>&#128444;</div>";
 
-    m_NavWidget->getSortBox()->clear();
-    m_NavWidget->getSortBox()->insertItem((int) kSortPicByTitle, tr( "title" ) );
-    m_NavWidget->getSortBox()->insertItem((int) kSortPicByFileName, tr( "file name" ) );
-    m_NavWidget->getSortBox()->insertItem((int) kSortPicByRefName, tr( "reference name" ) );
-    m_NavWidget->getSortBox()->insertItem((int) kSortPicByDate, tr( "date" ) );
-    m_NavWidget->fillValues( OTUtils::picType, OTUtils::picSort,
-                             OTUtils::picNum, OTUtils::picStart,
-                             OTUtils::picAsc);
+    return QString(
+        "<div class='card' ondblclick='if(bridge)bridge.openTab(%1)'>"
+        "%2"
+        "<div class='info'>"
+        "<div class='title'>%3</div>"
+        "<div class='sub'>%4</div>"
+        "</div>"
+        "<div class='actions'>"
+        "<button class='abtn' onclick='event.stopPropagation();if(bridge)bridge.openTab(%1)'>%5</button>"
+        "<button class='abtn' onclick='event.stopPropagation();if(bridge)bridge.edit(%1)'>%6</button>"
+        "<button class='abtn danger' onclick='event.stopPropagation();if(bridge)bridge.del(%1)'>%7</button>"
+        "</div></div>")
+        .arg(id).arg(imgHtml).arg(title).arg(dateStr)
+        .arg(tr("Full size")).arg(tr("Edit")).arg(tr("Delete"));
 }
 
-QWidget * OTPicView::buildRecordWidget(const QSqlQuery &q) {
-    int id= q.value( 0 ).toInt();
-    OTPicSummary* summ= new OTPicSummary(0, id,( TSortPic ) m_NavWidget->getSortBox()->currentIndex());
-    connect( summ,  SIGNAL( reload() ), this, SLOT( loadPage() ) );
-    connect( summ,
-             SIGNAL( picFullSizeSig(int ) ),
-             parentWidget()->parentWidget()->parentWidget()->parentWidget() ,
-              SLOT(picFullSizeNewTab( int )  ) );
-    return summ;
+void OTPicView::newRecordSlot() {
+    OTNewPicDlg dlg(kUnknownPicType, 0, 0);
+    if (dlg.execAndProceed()) loadPage();
 }
-
-void OTPicView::newRecordSlot()
-{
-     OTNewPicDlg  myDlg(kUnknownPicType, 0,0 );
-     (void)myDlg.execAndProceed();
+void OTPicView::onOpenTab(int id) { OTUtils::getMainWindow()->picFullSizeNewTab(id); }
+void OTPicView::onEdit(int id) {
+    OTEditPicDlg dlg(id);
+    if (dlg.execAndProceed()) loadPage();
 }
-
-bool OTPicView::canPrint()
-{
-    //qWarning( "pic view" );
-    return false;
-}
-
+void OTPicView::onDelete(int id) { Q_UNUSED(id); loadPage(); }

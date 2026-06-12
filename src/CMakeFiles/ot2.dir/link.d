@@ -11,10 +11,11 @@ ot2: \
   CMakeFiles/ot2.dir/otprefwizard.cpp.o \
   CMakeFiles/ot2.dir/otpathprefpane.cpp.o \
   CMakeFiles/ot2.dir/otnavwidget.cpp.o \
-  CMakeFiles/ot2.dir/otlistview.cpp.o \
   CMakeFiles/ot2.dir/otprefdlg.cpp.o \
   CMakeFiles/ot2.dir/otlistviewitem.cpp.o \
   CMakeFiles/ot2.dir/ottreesummary.cpp.o \
+  CMakeFiles/ot2.dir/othtmllistview.cpp.o \
+  CMakeFiles/ot2.dir/otsimplenavwidget.cpp.o \
   CMakeFiles/ot2.dir/ottreeview.cpp.o \
   CMakeFiles/ot2.dir/otnewtreedlg.cpp.o \
   CMakeFiles/ot2.dir/otnewpicdlg.cpp.o \
@@ -308,13 +309,15 @@ CMakeFiles/ot2.dir/otpathprefpane.cpp.o:
 
 CMakeFiles/ot2.dir/otnavwidget.cpp.o:
 
-CMakeFiles/ot2.dir/otlistview.cpp.o:
-
 CMakeFiles/ot2.dir/otprefdlg.cpp.o:
 
 CMakeFiles/ot2.dir/otlistviewitem.cpp.o:
 
 CMakeFiles/ot2.dir/ottreesummary.cpp.o:
+
+CMakeFiles/ot2.dir/othtmllistview.cpp.o:
+
+CMakeFiles/ot2.dir/otsimplenavwidget.cpp.o:
 
 CMakeFiles/ot2.dir/ottreeview.cpp.o:
 

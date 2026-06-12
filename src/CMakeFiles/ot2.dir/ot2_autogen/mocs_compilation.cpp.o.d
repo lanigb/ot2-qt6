@@ -602,22 +602,47 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otabstracttableview.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_oteventview.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../oteventview.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QResizeEvent \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qevent.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qeventpoint.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qvector2d.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qvectornd.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpointingdevice.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qinputdevice.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qscreen.h \
+ /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../othtmllistview.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/QWebEngineView \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/qwebengineview.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QPageLayout \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/qtwebenginewidgetsglobal.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginepage.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qtwebenginecoreglobal.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qtwebenginecore-config.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineclientcertificateselection.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetwork-config.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qsslcertificate.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetworkglobal.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetworkexports.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcryptographichash.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qssl.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QFlags \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginedownloadrequest.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginequotarequest.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineframe.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QList \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QObject \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QRect \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QSize \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QSizeF \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QTransform \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qscreen_platform.h \
- /home/alain/devel/ot2-qt6/src/otlistview.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QString \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QUrl \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QWeakPointer \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginepermission.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/QWebChannel \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qwebchannel.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QObject \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QJsonValue \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsonvalue.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcborvalue.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcborcommon.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/quuid.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsondocument.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsonparseerror.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qwebchannelglobal.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qtwebchannelexports.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QTemporaryFile \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtemporaryfile.h \
+ /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otsimplenavwidget.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDir \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otexportcollectionwizard.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otexportcollectionwizard.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QWizard \
@@ -627,6 +652,8 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../othomewidget.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_othtmlexportdlg.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../othtmlexportdlg.h \
+ /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_othtmllistview.cpp \
+ /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../othtmllistview.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_oticwizardpage1.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../oticwizardpage1.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_oticwizardpage2.cpp \
@@ -638,8 +665,6 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otlinenavwidget.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otlinenavwidget.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/include/ui_linenavwidget.h \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otlistview.cpp \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otlistview.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otlistviewitem.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otlistviewitem.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otloadimagethread.cpp \
@@ -662,8 +687,6 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qactiongroup.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QMenu \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qmenu.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QSplitter \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qsplitter.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabWidget \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMap \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMultiMap \
@@ -720,42 +743,6 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otpothistorytopwidget.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpothistoryview.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otpothistoryview.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/QWebEngineView \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/qwebengineview.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QPageLayout \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/qtwebenginewidgetsglobal.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginepage.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qtwebenginecoreglobal.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qtwebenginecore-config.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineclientcertificateselection.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetwork-config.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qsslcertificate.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetworkglobal.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetworkexports.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcryptographichash.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qssl.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QFlags \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginedownloadrequest.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginequotarequest.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineframe.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QString \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QUrl \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QWeakPointer \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginepermission.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/QWebChannel \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qwebchannel.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QJsonValue \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsonvalue.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcborvalue.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcborcommon.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/quuid.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsondocument.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsonparseerror.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qwebchannelglobal.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qtwebchannelexports.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QTemporaryFile \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtemporaryfile.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDir \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpotsummary.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otpotsummary.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpottable.cpp \
@@ -789,6 +776,8 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTextEdit \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QDateEdit \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QFile \
+ /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otsimplenavwidget.cpp \
+ /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otsimplenavwidget.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otstyletable.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otstyletable.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_ottableview.cpp \
@@ -796,6 +785,17 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_ottreehistorytopwidget.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../ottreehistorytopwidget.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QContextMenuEvent \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qevent.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qeventpoint.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qvector2d.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qvectornd.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpointingdevice.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qinputdevice.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qscreen.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QRect \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QSize \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QTransform \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qscreen_platform.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_ottreehistoryview.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../ottreehistoryview.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_ottreesummary.cpp \
