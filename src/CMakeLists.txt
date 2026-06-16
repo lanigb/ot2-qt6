@@ -12,6 +12,7 @@ set(OT2_SOURCES
     otlistviewitem.cpp
     ottreesummary.cpp
     othtmllistview.cpp
+    otimageprovider.cpp
     otsimplenavwidget.cpp
     ottreeview.cpp
     otnewtreedlg.cpp

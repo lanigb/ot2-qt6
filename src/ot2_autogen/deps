@@ -1,6 +1,8 @@
 ot2_autogen/timestamp: \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QBuffer \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDate \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDateTime \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDebug \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDir \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QEvent \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QFile \
@@ -9,6 +11,7 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QJsonValue \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QList \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMap \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMimeDatabase \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMultiMap \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMutex \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/QObject \
@@ -48,6 +51,7 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbasicatomic.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbasictimer.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbindingstorage.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbuffer.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbytearray.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbytearrayalgorithms.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbytearraylist.h \
@@ -114,6 +118,8 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmetacontainer.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmetaobject.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmetatype.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmimedatabase.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmimetype.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qminmax.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmutex.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qnamespace.h \
@@ -265,6 +271,9 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qtwebchannelexports.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qwebchannel.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qwebchannelglobal.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/QWebEngineUrlRequestJob \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/QWebEngineUrlScheme \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/QWebEngineUrlSchemeHandler \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qtwebenginecore-config.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qtwebenginecoreglobal.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineclientcertificateselection.h \
@@ -273,6 +282,9 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginepage.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginepermission.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginequotarequest.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineurlrequestjob.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineurlscheme.h \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineurlschemehandler.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/QWebEngineView \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/qtwebenginewidgetsglobal.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/qwebengineview.h \
@@ -297,6 +309,7 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QRadioButton \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QScrollArea \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QSpinBox \
+	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabBar \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabWidget \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTableWidget \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTableWidgetItem \
@@ -400,6 +413,8 @@ ot2_autogen/timestamp: \
 	/home/alain/devel/ot2-qt6/src/oticwizardpage1.h \
 	/home/alain/devel/ot2-qt6/src/oticwizardpage2.cpp \
 	/home/alain/devel/ot2-qt6/src/oticwizardpage2.h \
+	/home/alain/devel/ot2-qt6/src/otimageprovider.cpp \
+	/home/alain/devel/ot2-qt6/src/otimageprovider.h \
 	/home/alain/devel/ot2-qt6/src/otimportcollectionwizard.cpp \
 	/home/alain/devel/ot2-qt6/src/otimportcollectionwizard.h \
 	/home/alain/devel/ot2-qt6/src/otindexedaction.cpp \

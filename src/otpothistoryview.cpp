@@ -67,17 +67,9 @@ void OTPotHistoryView::dbChangedSlot(bool) { loadPage(); }
 void OTPotHistoryView::loadPage()
 {
     // �crire dans un fichier temporaire pour autoriser l'acc�s aux fichiers locaux
+    m_WebView->setHtml(buildHtml(), QUrl("ot2img://localhost/"));
     delete m_TempFile;
-    m_TempFile = new QTemporaryFile(
-        QDir::tempPath() + "/ot2_XXXXXX.html", this);
-    m_TempFile->setAutoRemove(true);
-    if (m_TempFile->open()) {
-        QTextStream out(m_TempFile);
-        out << buildHtml();
-        m_TempFile->flush();
-        m_TempFile->close();
-        m_WebView->load(QUrl::fromLocalFile(m_TempFile->fileName()));
-    }
+    m_TempFile = nullptr;
 }
 
 // ── SQL helpers ──────────────────────────────────────────────────────────────
@@ -153,7 +145,7 @@ QString OTPotHistoryView::buildPotInfoSection()
     QString fileName;
     OTUtils::getLastPotPic(m_RecordId, fileName);
     if (!fileName.isEmpty()) {
-        QString path = "file://" + OTUtils::imDir + "/" + fileName;
+        QString path = "ot2img://full/" + fileName;
         imgHtml = QString("<img class='main-pic' src='%1' alt=''>").arg(path);
     } else {
         imgHtml = "<div class='no-img'>🪴</div>";
@@ -247,7 +239,7 @@ QString OTPotHistoryView::buildTimelineSection()
             }
             QString imgHtml;
             if (!fname.isEmpty()) {
-                QString path = "file://" + OTUtils::imDir + "/" + fname;
+                QString path = "ot2img://full/" + fname;
                 imgHtml = QString(
                     "<img class='tl-img' src='%1' alt='' onclick='if(bridge)bridge.picFullSize(%2)'"
                     " title='%3'>")

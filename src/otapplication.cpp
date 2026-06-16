@@ -27,12 +27,20 @@
 #include <QFileInfo>
 #include <QDateTime>
 #include "otapplication.h"
+#include "otimageprovider.h"
+#include <QWebEngineProfile>
+#include <QWebEngineProfile>
+#include <QWebEngineSettings>
 #include "otmainwindow.h"
 #include "otutils.h"
 #include "otexceptions.h"
 
 
 OTApplication::OTApplication(int argc, char *argv[]) : QApplication(argc, argv) {
+  // Autoriser les fichiers locaux dans tous les QWebEngineView
+  // Installer le handler d'images custom ot2img://
+  QWebEngineProfile::defaultProfile()->installUrlSchemeHandler(
+      "ot2img", new OTImageProvider(this));
   otetsudaiqt = NULL;
   OTUtils::dbConnected=false;
   OTUtils::pathPrefs=false;

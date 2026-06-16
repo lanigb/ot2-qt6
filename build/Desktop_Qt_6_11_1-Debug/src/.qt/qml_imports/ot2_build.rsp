@@ -1,0 +1,9 @@
+-rootPath
+/home/alain/devel/ot2-qt6/src
+-cmake-output
+-output-file
+/home/alain/devel/ot2-qt6/build/Desktop_Qt_6_11_1-Debug/src/.qt/qml_imports/ot2_build.cmake
+-importPath
+/home/alain/devel/ot2-qt6/build/Desktop_Qt_6_11_1-Debug/src
+-importPath
+/home/alain/Qt/6.11.1/gcc_64/qml

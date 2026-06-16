@@ -28,6 +28,7 @@
 #include <QAction>
 #include <QMenu>
 #include <QTabWidget>
+#include <QTabBar>
 #include <QList>
 #include <QMap>
 #include <QMultiMap>
@@ -41,7 +42,6 @@
 #include "otutils.h"
 
 class OTTreeHistoryView;
-class QToolButton;
 class OTHtmlListView;
 class OTTreeView;
 class OTPicView;
@@ -245,7 +245,6 @@ private:
 #if !defined(Q_OS_MACX)
   QAction *helpAboutApp;
 #endif
-  QToolButton *m_CloseButton;
   bool m_ConnectSettingsSeemOk;
   OTTreeView*      m_TreeView;
   OTEventView*     m_EventView;

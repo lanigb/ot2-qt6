@@ -496,6 +496,8 @@ src/CMakeFiles/ot2.dir/oteditpicdlg.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QMenu \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qmenu.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabWidget \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabBar \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtabbar.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QList \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMap \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMultiMap \
@@ -523,7 +525,6 @@ src/CMakeFiles/ot2.dir/oteditpicdlg.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qslider.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractslider.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qstyle.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtabbar.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qrubberband.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qabstractitemmodel.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QDateEdit \

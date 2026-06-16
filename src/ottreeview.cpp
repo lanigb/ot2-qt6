@@ -105,7 +105,7 @@ QString OTTreeView::buildCardHtml(const QSqlQuery& q)
     QString fn;
     OTUtils::getLastTreePic(id, fn);
     if (!fn.isEmpty())
-        imgHtml = "<img src='file://" + OTUtils::thumbDir + "/thu_" + fn + "' alt=''>";
+        imgHtml = "<img src='ot2img://thumb/thu_" + fn + "' alt=''>";
     else
         imgHtml = "<div class='no-img'>&#127795;</div>";
 

@@ -479,6 +479,8 @@ src/CMakeFiles/ot2.dir/otmainwindow.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QAction \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QMenu \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabWidget \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabBar \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtabbar.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMap \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMultiMap \
  /home/alain/devel/ot2-qt6/src/otutils.h \
@@ -580,7 +582,6 @@ src/CMakeFiles/ot2.dir/otmainwindow.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qslider.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractslider.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qstyle.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtabbar.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qrubberband.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qabstractitemmodel.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QLabel \
@@ -615,7 +616,6 @@ src/CMakeFiles/ot2.dir/otmainwindow.cpp.o: \
  /home/alain/devel/ot2-qt6/src/ottreehistoryview.h \
  /home/alain/devel/ot2-qt6/src/otpothistoryview.h \
  /home/alain/devel/ot2-qt6/src/otfullsizepicview.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QGridLayout \
  /home/alain/devel/ot2-qt6/src/otnewspeciesdlg.h \
  /home/alain/devel/ot2-qt6/src/otneweventdlg.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/include/ui_neweventdlg.h \
@@ -625,6 +625,7 @@ src/CMakeFiles/ot2.dir/otmainwindow.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractitemview.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qitemselectionmodel.h \
  /home/alain/devel/ot2-qt6/src/otnewpotdlg.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QGridLayout \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/include/ui_newpotdlg.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QCheckBox \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qcheckbox.h \

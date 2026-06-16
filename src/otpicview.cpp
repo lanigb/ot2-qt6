@@ -90,7 +90,7 @@ QString OTPicView::buildCardHtml(const QSqlQuery& q)
     }
     QString imgHtml;
     if (!fn.isEmpty())
-        imgHtml = "<img src='file://" + OTUtils::thumbDir + "/thu_" + fn + "' alt=''>";
+        imgHtml = "<img src='ot2img://thumb/thu_" + fn + "' alt=''>";
     else
         imgHtml = "<div class='no-img'>&#128444;</div>";
 
@@ -114,7 +114,10 @@ void OTPicView::newRecordSlot() {
     OTNewPicDlg dlg(kUnknownPicType, 0, 0);
     if (dlg.execAndProceed()) loadPage();
 }
-void OTPicView::onOpenTab(int id) { OTUtils::getMainWindow()->picFullSizeNewTab(id); }
+void OTPicView::onOpenTab(int id) {
+    qWarning() << "OTPicView::onOpenTab called with id:" << id;
+    OTUtils::getMainWindow()->picFullSizeNewTab(id);
+}
 void OTPicView::onEdit(int id) {
     OTEditPicDlg dlg(id);
     if (dlg.execAndProceed()) loadPage();

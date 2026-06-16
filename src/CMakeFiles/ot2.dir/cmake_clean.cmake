@@ -55,6 +55,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/ot2.dir/oticwizardpage1.cpp.o.d"
   "CMakeFiles/ot2.dir/oticwizardpage2.cpp.o"
   "CMakeFiles/ot2.dir/oticwizardpage2.cpp.o.d"
+  "CMakeFiles/ot2.dir/otimageprovider.cpp.o"
+  "CMakeFiles/ot2.dir/otimageprovider.cpp.o.d"
   "CMakeFiles/ot2.dir/otimportcollectionwizard.cpp.o"
   "CMakeFiles/ot2.dir/otimportcollectionwizard.cpp.o.d"
   "CMakeFiles/ot2.dir/otindexedaction.cpp.o"

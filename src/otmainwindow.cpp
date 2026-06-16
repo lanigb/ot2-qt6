@@ -95,11 +95,11 @@ OTMainWindow::OTMainWindow(QWidget *parent, Qt::WindowFlags flags)
   initMenuBar();
   m_TabWidget = new QTabWidget( this );
   m_TabWidget->setDocumentMode( true );
-  m_CloseButton = new QToolButton( m_TabWidget );
-  m_CloseButton->setIcon( QIcon(":/close_tab.png") );
-  m_CloseButton->hide();
-  m_TabWidget->setCornerWidget( m_CloseButton );
-  connect( m_CloseButton, SIGNAL( clicked(bool) ), this, SLOT( closeCurrentTab(bool) ) );
+  connect( m_TabWidget, &QTabWidget::tabCloseRequested,
+           this, [this](int index){
+               if (index >= m_NFixedTabs)
+                   closeView(m_TabWidget->widget(index));
+           });
   connect( m_TabWidget, SIGNAL( currentChanged(int) ),
            this, SLOT( tabChangedSlot(int) ) );
   setCentralWidget( m_TabWidget );
@@ -413,6 +413,8 @@ void OTMainWindow::treeHistoryNewTab( int recordId )
   hView->buildNavWidget();
   connect(hView, &OTTreeHistoryView::picFullSizeNewTabSig,
           this, &OTMainWindow::picFullSizeNewTab);
+  connect(hView, &OTTreeHistoryView::picFullSizeNewTabSig,
+          this, &OTMainWindow::picFullSizeNewTab);
   //qWarning( "new tab created" );
   QString msg;
   OTUtils::getTreeName( recordId, msg );
@@ -433,6 +435,10 @@ void OTMainWindow::potHistoryNewTab( int recordId )
           this, &OTMainWindow::picFullSizeNewTab);
   connect(hView, &OTPotHistoryView::treeHistoryNewTabSig,
           this, &OTMainWindow::treeHistoryNewTab);
+  connect(hView, &OTPotHistoryView::picFullSizeNewTabSig,
+          this, &OTMainWindow::picFullSizeNewTab);
+  connect(hView, &OTPotHistoryView::treeHistoryNewTabSig,
+          this, &OTMainWindow::treeHistoryNewTab);
   //qWarning( "new tab created" );
   m_PotViewList.insert( recordId, hView );
   QString msg;
@@ -445,11 +451,11 @@ void OTMainWindow::potHistoryNewTab( int recordId )
 
 void OTMainWindow::updateCloseTabButton()
 {
-  // Afficher le bouton fermer seulement quand des onglets dynamiques existent
-  if ( m_TabWidget->count() > m_NFixedTabs ) {
-    m_CloseButton->show();
-  } else {
-    m_CloseButton->hide();
+  bool hasDynamic = (m_TabWidget->count() > m_NFixedTabs);
+  m_TabWidget->setTabsClosable(hasDynamic);
+  if (hasDynamic) {
+    for (int i = 0; i < m_NFixedTabs && i < m_TabWidget->count(); ++i)
+      m_TabWidget->tabBar()->setTabButton(i, QTabBar::RightSide, nullptr);
   }
 }
 
@@ -498,19 +504,22 @@ void  OTMainWindow::closeView(QWidget* w){
 
 void OTMainWindow::picFullSizeNewTab( int recordId )
 {
-  QString s;
-  QSqlQuery q;
-  OTFullSizePicView* hView= new OTFullSizePicView(recordId, 0 );
-  s.setNum( recordId );
-  s="SELECT * FROM ttd_photos WHERE photoId='"+s+"'";
-  if ( q.exec( s ) ) {
-
-    q.next();
-    m_TabWidget->addTab( hView, q.value( 6 ).toString() );
-    m_TabWidget->setCurrentWidget( hView );
-    m_PicViewList.insert( recordId, hView );
-    updateCloseTabButton();
+  qWarning() << "picFullSizeNewTab called with recordId:" << recordId;
+  QList<OTFullSizePicView*> existing = m_PicViewList.values(recordId);
+  if (!existing.isEmpty()) {
+    m_TabWidget->setCurrentWidget(existing.first());
+    return;
   }
+  QString title = tr("Photo");
+  QSqlQuery q;
+  QString s; s.setNum(recordId);
+  if (q.exec("SELECT title FROM ttd_photos WHERE photoId='" + s + "'") && q.next())
+    title = q.value(0).toString();
+  OTFullSizePicView* hView = new OTFullSizePicView(recordId, 0);
+  m_TabWidget->addTab(hView, title);
+  m_TabWidget->setCurrentWidget(hView);
+  m_PicViewList.insert(recordId, hView);
+  updateCloseTabButton();
 }
 
 void OTMainWindow::slotAddSpecies()

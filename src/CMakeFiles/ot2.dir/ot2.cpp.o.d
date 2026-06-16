@@ -413,4 +413,48 @@ src/CMakeFiles/ot2.dir/ot2.cpp.o: /home/alain/devel/ot2-qt6/src/ot2.cpp \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDate \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QRect \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QString \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QList
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QList \
+ /home/alain/devel/ot2-qt6/src/otimageprovider.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/QWebEngineUrlSchemeHandler \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineurlschemehandler.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qtwebenginecoreglobal.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qtwebenginecore-config.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDebug \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/QWebEngineUrlRequestJob \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineurlrequestjob.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qurl.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QFile \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qfile.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qfiledevice.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qiodevice.h \
+ /usr/include/c++/14/filesystem /usr/include/c++/14/bits/fs_fwd.h \
+ /usr/include/c++/14/bits/fs_path.h /usr/include/c++/14/locale \
+ /usr/include/c++/14/bits/locale_facets.h /usr/include/c++/14/cwctype \
+ /usr/include/wctype.h /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
+ /usr/include/x86_64-linux-gnu/c++/14/bits/ctype_base.h \
+ /usr/include/x86_64-linux-gnu/c++/14/bits/ctype_inline.h \
+ /usr/include/c++/14/bits/locale_facets.tcc \
+ /usr/include/c++/14/bits/locale_facets_nonio.h \
+ /usr/include/x86_64-linux-gnu/c++/14/bits/time_members.h \
+ /usr/include/x86_64-linux-gnu/c++/14/bits/messages_members.h \
+ /usr/include/libintl.h /usr/include/c++/14/bits/codecvt.h \
+ /usr/include/c++/14/bits/locale_facets_nonio.tcc \
+ /usr/include/c++/14/bits/locale_conv.h /usr/include/c++/14/iomanip \
+ /usr/include/c++/14/bits/quoted_string.h /usr/include/c++/14/sstream \
+ /usr/include/c++/14/istream /usr/include/c++/14/ios \
+ /usr/include/c++/14/bits/basic_ios.h \
+ /usr/include/c++/14/bits/basic_ios.tcc /usr/include/c++/14/ostream \
+ /usr/include/c++/14/bits/ostream.tcc \
+ /usr/include/c++/14/bits/istream.tcc \
+ /usr/include/c++/14/bits/sstream.tcc /usr/include/c++/14/codecvt \
+ /usr/include/c++/14/bits/fs_dir.h /usr/include/c++/14/bits/fs_ops.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QBuffer \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbuffer.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMimeDatabase \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmimedatabase.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmimetype.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtSql/QSqlQuery \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtSql/qsqlquery.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/QWebEngineUrlScheme \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineurlscheme.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/QWebEngineUrlScheme

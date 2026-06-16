@@ -291,10 +291,24 @@ src/CMakeFiles/ot2.dir/othtmllistview.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ot2.dir/othtmllistview.cpp.s"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alain/devel/ot2-qt6/src/othtmllistview.cpp -o CMakeFiles/ot2.dir/othtmllistview.cpp.s
 
+src/CMakeFiles/ot2.dir/otimageprovider.cpp.o: src/CMakeFiles/ot2.dir/flags.make
+src/CMakeFiles/ot2.dir/otimageprovider.cpp.o: src/otimageprovider.cpp
+src/CMakeFiles/ot2.dir/otimageprovider.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object src/CMakeFiles/ot2.dir/otimageprovider.cpp.o"
+	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otimageprovider.cpp.o -MF CMakeFiles/ot2.dir/otimageprovider.cpp.o.d -o CMakeFiles/ot2.dir/otimageprovider.cpp.o -c /home/alain/devel/ot2-qt6/src/otimageprovider.cpp
+
+src/CMakeFiles/ot2.dir/otimageprovider.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/ot2.dir/otimageprovider.cpp.i"
+	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/alain/devel/ot2-qt6/src/otimageprovider.cpp > CMakeFiles/ot2.dir/otimageprovider.cpp.i
+
+src/CMakeFiles/ot2.dir/otimageprovider.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/ot2.dir/otimageprovider.cpp.s"
+	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alain/devel/ot2-qt6/src/otimageprovider.cpp -o CMakeFiles/ot2.dir/otimageprovider.cpp.s
+
 src/CMakeFiles/ot2.dir/otsimplenavwidget.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otsimplenavwidget.cpp.o: src/otsimplenavwidget.cpp
 src/CMakeFiles/ot2.dir/otsimplenavwidget.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object src/CMakeFiles/ot2.dir/otsimplenavwidget.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object src/CMakeFiles/ot2.dir/otsimplenavwidget.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otsimplenavwidget.cpp.o -MF CMakeFiles/ot2.dir/otsimplenavwidget.cpp.o.d -o CMakeFiles/ot2.dir/otsimplenavwidget.cpp.o -c /home/alain/devel/ot2-qt6/src/otsimplenavwidget.cpp
 
 src/CMakeFiles/ot2.dir/otsimplenavwidget.cpp.i: cmake_force
@@ -308,7 +322,7 @@ src/CMakeFiles/ot2.dir/otsimplenavwidget.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/ottreeview.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/ottreeview.cpp.o: src/ottreeview.cpp
 src/CMakeFiles/ot2.dir/ottreeview.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object src/CMakeFiles/ot2.dir/ottreeview.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object src/CMakeFiles/ot2.dir/ottreeview.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/ottreeview.cpp.o -MF CMakeFiles/ot2.dir/ottreeview.cpp.o.d -o CMakeFiles/ot2.dir/ottreeview.cpp.o -c /home/alain/devel/ot2-qt6/src/ottreeview.cpp
 
 src/CMakeFiles/ot2.dir/ottreeview.cpp.i: cmake_force
@@ -322,7 +336,7 @@ src/CMakeFiles/ot2.dir/ottreeview.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otnewtreedlg.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otnewtreedlg.cpp.o: src/otnewtreedlg.cpp
 src/CMakeFiles/ot2.dir/otnewtreedlg.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object src/CMakeFiles/ot2.dir/otnewtreedlg.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object src/CMakeFiles/ot2.dir/otnewtreedlg.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otnewtreedlg.cpp.o -MF CMakeFiles/ot2.dir/otnewtreedlg.cpp.o.d -o CMakeFiles/ot2.dir/otnewtreedlg.cpp.o -c /home/alain/devel/ot2-qt6/src/otnewtreedlg.cpp
 
 src/CMakeFiles/ot2.dir/otnewtreedlg.cpp.i: cmake_force
@@ -336,7 +350,7 @@ src/CMakeFiles/ot2.dir/otnewtreedlg.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otnewpicdlg.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otnewpicdlg.cpp.o: src/otnewpicdlg.cpp
 src/CMakeFiles/ot2.dir/otnewpicdlg.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object src/CMakeFiles/ot2.dir/otnewpicdlg.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object src/CMakeFiles/ot2.dir/otnewpicdlg.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otnewpicdlg.cpp.o -MF CMakeFiles/ot2.dir/otnewpicdlg.cpp.o.d -o CMakeFiles/ot2.dir/otnewpicdlg.cpp.o -c /home/alain/devel/ot2-qt6/src/otnewpicdlg.cpp
 
 src/CMakeFiles/ot2.dir/otnewpicdlg.cpp.i: cmake_force
@@ -350,7 +364,7 @@ src/CMakeFiles/ot2.dir/otnewpicdlg.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otneweventdlg.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otneweventdlg.cpp.o: src/otneweventdlg.cpp
 src/CMakeFiles/ot2.dir/otneweventdlg.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object src/CMakeFiles/ot2.dir/otneweventdlg.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object src/CMakeFiles/ot2.dir/otneweventdlg.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otneweventdlg.cpp.o -MF CMakeFiles/ot2.dir/otneweventdlg.cpp.o.d -o CMakeFiles/ot2.dir/otneweventdlg.cpp.o -c /home/alain/devel/ot2-qt6/src/otneweventdlg.cpp
 
 src/CMakeFiles/ot2.dir/otneweventdlg.cpp.i: cmake_force
@@ -364,7 +378,7 @@ src/CMakeFiles/ot2.dir/otneweventdlg.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otindexedlistitem.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otindexedlistitem.cpp.o: src/otindexedlistitem.cpp
 src/CMakeFiles/ot2.dir/otindexedlistitem.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object src/CMakeFiles/ot2.dir/otindexedlistitem.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object src/CMakeFiles/ot2.dir/otindexedlistitem.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otindexedlistitem.cpp.o -MF CMakeFiles/ot2.dir/otindexedlistitem.cpp.o.d -o CMakeFiles/ot2.dir/otindexedlistitem.cpp.o -c /home/alain/devel/ot2-qt6/src/otindexedlistitem.cpp
 
 src/CMakeFiles/ot2.dir/otindexedlistitem.cpp.i: cmake_force
@@ -378,7 +392,7 @@ src/CMakeFiles/ot2.dir/otindexedlistitem.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/oteventsummary.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/oteventsummary.cpp.o: src/oteventsummary.cpp
 src/CMakeFiles/ot2.dir/oteventsummary.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object src/CMakeFiles/ot2.dir/oteventsummary.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object src/CMakeFiles/ot2.dir/oteventsummary.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/oteventsummary.cpp.o -MF CMakeFiles/ot2.dir/oteventsummary.cpp.o.d -o CMakeFiles/ot2.dir/oteventsummary.cpp.o -c /home/alain/devel/ot2-qt6/src/oteventsummary.cpp
 
 src/CMakeFiles/ot2.dir/oteventsummary.cpp.i: cmake_force
@@ -392,7 +406,7 @@ src/CMakeFiles/ot2.dir/oteventsummary.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otpixlabelnodistort.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otpixlabelnodistort.cpp.o: src/otpixlabelnodistort.cpp
 src/CMakeFiles/ot2.dir/otpixlabelnodistort.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object src/CMakeFiles/ot2.dir/otpixlabelnodistort.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object src/CMakeFiles/ot2.dir/otpixlabelnodistort.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otpixlabelnodistort.cpp.o -MF CMakeFiles/ot2.dir/otpixlabelnodistort.cpp.o.d -o CMakeFiles/ot2.dir/otpixlabelnodistort.cpp.o -c /home/alain/devel/ot2-qt6/src/otpixlabelnodistort.cpp
 
 src/CMakeFiles/ot2.dir/otpixlabelnodistort.cpp.i: cmake_force
@@ -406,7 +420,7 @@ src/CMakeFiles/ot2.dir/otpixlabelnodistort.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otpicsummary.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otpicsummary.cpp.o: src/otpicsummary.cpp
 src/CMakeFiles/ot2.dir/otpicsummary.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object src/CMakeFiles/ot2.dir/otpicsummary.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object src/CMakeFiles/ot2.dir/otpicsummary.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otpicsummary.cpp.o -MF CMakeFiles/ot2.dir/otpicsummary.cpp.o.d -o CMakeFiles/ot2.dir/otpicsummary.cpp.o -c /home/alain/devel/ot2-qt6/src/otpicsummary.cpp
 
 src/CMakeFiles/ot2.dir/otpicsummary.cpp.i: cmake_force
@@ -420,7 +434,7 @@ src/CMakeFiles/ot2.dir/otpicsummary.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otpicview.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otpicview.cpp.o: src/otpicview.cpp
 src/CMakeFiles/ot2.dir/otpicview.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object src/CMakeFiles/ot2.dir/otpicview.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object src/CMakeFiles/ot2.dir/otpicview.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otpicview.cpp.o -MF CMakeFiles/ot2.dir/otpicview.cpp.o.d -o CMakeFiles/ot2.dir/otpicview.cpp.o -c /home/alain/devel/ot2-qt6/src/otpicview.cpp
 
 src/CMakeFiles/ot2.dir/otpicview.cpp.i: cmake_force
@@ -434,7 +448,7 @@ src/CMakeFiles/ot2.dir/otpicview.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otpotsummary.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otpotsummary.cpp.o: src/otpotsummary.cpp
 src/CMakeFiles/ot2.dir/otpotsummary.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object src/CMakeFiles/ot2.dir/otpotsummary.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object src/CMakeFiles/ot2.dir/otpotsummary.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otpotsummary.cpp.o -MF CMakeFiles/ot2.dir/otpotsummary.cpp.o.d -o CMakeFiles/ot2.dir/otpotsummary.cpp.o -c /home/alain/devel/ot2-qt6/src/otpotsummary.cpp
 
 src/CMakeFiles/ot2.dir/otpotsummary.cpp.i: cmake_force
@@ -448,7 +462,7 @@ src/CMakeFiles/ot2.dir/otpotsummary.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/oteventview.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/oteventview.cpp.o: src/oteventview.cpp
 src/CMakeFiles/ot2.dir/oteventview.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object src/CMakeFiles/ot2.dir/oteventview.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object src/CMakeFiles/ot2.dir/oteventview.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/oteventview.cpp.o -MF CMakeFiles/ot2.dir/oteventview.cpp.o.d -o CMakeFiles/ot2.dir/oteventview.cpp.o -c /home/alain/devel/ot2-qt6/src/oteventview.cpp
 
 src/CMakeFiles/ot2.dir/oteventview.cpp.i: cmake_force
@@ -462,7 +476,7 @@ src/CMakeFiles/ot2.dir/oteventview.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otpotview.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otpotview.cpp.o: src/otpotview.cpp
 src/CMakeFiles/ot2.dir/otpotview.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object src/CMakeFiles/ot2.dir/otpotview.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object src/CMakeFiles/ot2.dir/otpotview.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otpotview.cpp.o -MF CMakeFiles/ot2.dir/otpotview.cpp.o.d -o CMakeFiles/ot2.dir/otpotview.cpp.o -c /home/alain/devel/ot2-qt6/src/otpotview.cpp
 
 src/CMakeFiles/ot2.dir/otpotview.cpp.i: cmake_force
@@ -476,7 +490,7 @@ src/CMakeFiles/ot2.dir/otpotview.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otnewpotdlg.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otnewpotdlg.cpp.o: src/otnewpotdlg.cpp
 src/CMakeFiles/ot2.dir/otnewpotdlg.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object src/CMakeFiles/ot2.dir/otnewpotdlg.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object src/CMakeFiles/ot2.dir/otnewpotdlg.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otnewpotdlg.cpp.o -MF CMakeFiles/ot2.dir/otnewpotdlg.cpp.o.d -o CMakeFiles/ot2.dir/otnewpotdlg.cpp.o -c /home/alain/devel/ot2-qt6/src/otnewpotdlg.cpp
 
 src/CMakeFiles/ot2.dir/otnewpotdlg.cpp.i: cmake_force
@@ -490,7 +504,7 @@ src/CMakeFiles/ot2.dir/otnewpotdlg.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/ottreehistorytopwidget.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/ottreehistorytopwidget.cpp.o: src/ottreehistorytopwidget.cpp
 src/CMakeFiles/ot2.dir/ottreehistorytopwidget.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object src/CMakeFiles/ot2.dir/ottreehistorytopwidget.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object src/CMakeFiles/ot2.dir/ottreehistorytopwidget.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/ottreehistorytopwidget.cpp.o -MF CMakeFiles/ot2.dir/ottreehistorytopwidget.cpp.o.d -o CMakeFiles/ot2.dir/ottreehistorytopwidget.cpp.o -c /home/alain/devel/ot2-qt6/src/ottreehistorytopwidget.cpp
 
 src/CMakeFiles/ot2.dir/ottreehistorytopwidget.cpp.i: cmake_force
@@ -504,7 +518,7 @@ src/CMakeFiles/ot2.dir/ottreehistorytopwidget.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/ottreehistoryview.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/ottreehistoryview.cpp.o: src/ottreehistoryview.cpp
 src/CMakeFiles/ot2.dir/ottreehistoryview.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object src/CMakeFiles/ot2.dir/ottreehistoryview.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object src/CMakeFiles/ot2.dir/ottreehistoryview.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/ottreehistoryview.cpp.o -MF CMakeFiles/ot2.dir/ottreehistoryview.cpp.o.d -o CMakeFiles/ot2.dir/ottreehistoryview.cpp.o -c /home/alain/devel/ot2-qt6/src/ottreehistoryview.cpp
 
 src/CMakeFiles/ot2.dir/ottreehistoryview.cpp.i: cmake_force
@@ -518,7 +532,7 @@ src/CMakeFiles/ot2.dir/ottreehistoryview.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otabstractnavwidget.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otabstractnavwidget.cpp.o: src/otabstractnavwidget.cpp
 src/CMakeFiles/ot2.dir/otabstractnavwidget.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object src/CMakeFiles/ot2.dir/otabstractnavwidget.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object src/CMakeFiles/ot2.dir/otabstractnavwidget.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otabstractnavwidget.cpp.o -MF CMakeFiles/ot2.dir/otabstractnavwidget.cpp.o.d -o CMakeFiles/ot2.dir/otabstractnavwidget.cpp.o -c /home/alain/devel/ot2-qt6/src/otabstractnavwidget.cpp
 
 src/CMakeFiles/ot2.dir/otabstractnavwidget.cpp.i: cmake_force
@@ -532,7 +546,7 @@ src/CMakeFiles/ot2.dir/otabstractnavwidget.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otlinenavwidget.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otlinenavwidget.cpp.o: src/otlinenavwidget.cpp
 src/CMakeFiles/ot2.dir/otlinenavwidget.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object src/CMakeFiles/ot2.dir/otlinenavwidget.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object src/CMakeFiles/ot2.dir/otlinenavwidget.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otlinenavwidget.cpp.o -MF CMakeFiles/ot2.dir/otlinenavwidget.cpp.o.d -o CMakeFiles/ot2.dir/otlinenavwidget.cpp.o -c /home/alain/devel/ot2-qt6/src/otlinenavwidget.cpp
 
 src/CMakeFiles/ot2.dir/otlinenavwidget.cpp.i: cmake_force
@@ -546,7 +560,7 @@ src/CMakeFiles/ot2.dir/otlinenavwidget.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otpicdisplay.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otpicdisplay.cpp.o: src/otpicdisplay.cpp
 src/CMakeFiles/ot2.dir/otpicdisplay.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object src/CMakeFiles/ot2.dir/otpicdisplay.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object src/CMakeFiles/ot2.dir/otpicdisplay.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otpicdisplay.cpp.o -MF CMakeFiles/ot2.dir/otpicdisplay.cpp.o.d -o CMakeFiles/ot2.dir/otpicdisplay.cpp.o -c /home/alain/devel/ot2-qt6/src/otpicdisplay.cpp
 
 src/CMakeFiles/ot2.dir/otpicdisplay.cpp.i: cmake_force
@@ -560,7 +574,7 @@ src/CMakeFiles/ot2.dir/otpicdisplay.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/oteventdisplay.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/oteventdisplay.cpp.o: src/oteventdisplay.cpp
 src/CMakeFiles/ot2.dir/oteventdisplay.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object src/CMakeFiles/ot2.dir/oteventdisplay.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building CXX object src/CMakeFiles/ot2.dir/oteventdisplay.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/oteventdisplay.cpp.o -MF CMakeFiles/ot2.dir/oteventdisplay.cpp.o.d -o CMakeFiles/ot2.dir/oteventdisplay.cpp.o -c /home/alain/devel/ot2-qt6/src/oteventdisplay.cpp
 
 src/CMakeFiles/ot2.dir/oteventdisplay.cpp.i: cmake_force
@@ -574,7 +588,7 @@ src/CMakeFiles/ot2.dir/oteventdisplay.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otpothistoryview.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otpothistoryview.cpp.o: src/otpothistoryview.cpp
 src/CMakeFiles/ot2.dir/otpothistoryview.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building CXX object src/CMakeFiles/ot2.dir/otpothistoryview.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building CXX object src/CMakeFiles/ot2.dir/otpothistoryview.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otpothistoryview.cpp.o -MF CMakeFiles/ot2.dir/otpothistoryview.cpp.o.d -o CMakeFiles/ot2.dir/otpothistoryview.cpp.o -c /home/alain/devel/ot2-qt6/src/otpothistoryview.cpp
 
 src/CMakeFiles/ot2.dir/otpothistoryview.cpp.i: cmake_force
@@ -588,7 +602,7 @@ src/CMakeFiles/ot2.dir/otpothistoryview.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otpotevent.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otpotevent.cpp.o: src/otpotevent.cpp
 src/CMakeFiles/ot2.dir/otpotevent.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building CXX object src/CMakeFiles/ot2.dir/otpotevent.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building CXX object src/CMakeFiles/ot2.dir/otpotevent.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otpotevent.cpp.o -MF CMakeFiles/ot2.dir/otpotevent.cpp.o.d -o CMakeFiles/ot2.dir/otpotevent.cpp.o -c /home/alain/devel/ot2-qt6/src/otpotevent.cpp
 
 src/CMakeFiles/ot2.dir/otpotevent.cpp.i: cmake_force
@@ -602,7 +616,7 @@ src/CMakeFiles/ot2.dir/otpotevent.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otpothistorytopwidget.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otpothistorytopwidget.cpp.o: src/otpothistorytopwidget.cpp
 src/CMakeFiles/ot2.dir/otpothistorytopwidget.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building CXX object src/CMakeFiles/ot2.dir/otpothistorytopwidget.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building CXX object src/CMakeFiles/ot2.dir/otpothistorytopwidget.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otpothistorytopwidget.cpp.o -MF CMakeFiles/ot2.dir/otpothistorytopwidget.cpp.o.d -o CMakeFiles/ot2.dir/otpothistorytopwidget.cpp.o -c /home/alain/devel/ot2-qt6/src/otpothistorytopwidget.cpp
 
 src/CMakeFiles/ot2.dir/otpothistorytopwidget.cpp.i: cmake_force
@@ -616,7 +630,7 @@ src/CMakeFiles/ot2.dir/otpothistorytopwidget.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otfullsizepicview.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otfullsizepicview.cpp.o: src/otfullsizepicview.cpp
 src/CMakeFiles/ot2.dir/otfullsizepicview.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building CXX object src/CMakeFiles/ot2.dir/otfullsizepicview.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building CXX object src/CMakeFiles/ot2.dir/otfullsizepicview.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otfullsizepicview.cpp.o -MF CMakeFiles/ot2.dir/otfullsizepicview.cpp.o.d -o CMakeFiles/ot2.dir/otfullsizepicview.cpp.o -c /home/alain/devel/ot2-qt6/src/otfullsizepicview.cpp
 
 src/CMakeFiles/ot2.dir/otfullsizepicview.cpp.i: cmake_force
@@ -630,7 +644,7 @@ src/CMakeFiles/ot2.dir/otfullsizepicview.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otscalepicwidget.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otscalepicwidget.cpp.o: src/otscalepicwidget.cpp
 src/CMakeFiles/ot2.dir/otscalepicwidget.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building CXX object src/CMakeFiles/ot2.dir/otscalepicwidget.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building CXX object src/CMakeFiles/ot2.dir/otscalepicwidget.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otscalepicwidget.cpp.o -MF CMakeFiles/ot2.dir/otscalepicwidget.cpp.o.d -o CMakeFiles/ot2.dir/otscalepicwidget.cpp.o -c /home/alain/devel/ot2-qt6/src/otscalepicwidget.cpp
 
 src/CMakeFiles/ot2.dir/otscalepicwidget.cpp.i: cmake_force
@@ -644,7 +658,7 @@ src/CMakeFiles/ot2.dir/otscalepicwidget.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otnewspeciesdlg.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otnewspeciesdlg.cpp.o: src/otnewspeciesdlg.cpp
 src/CMakeFiles/ot2.dir/otnewspeciesdlg.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building CXX object src/CMakeFiles/ot2.dir/otnewspeciesdlg.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building CXX object src/CMakeFiles/ot2.dir/otnewspeciesdlg.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otnewspeciesdlg.cpp.o -MF CMakeFiles/ot2.dir/otnewspeciesdlg.cpp.o.d -o CMakeFiles/ot2.dir/otnewspeciesdlg.cpp.o -c /home/alain/devel/ot2-qt6/src/otnewspeciesdlg.cpp
 
 src/CMakeFiles/ot2.dir/otnewspeciesdlg.cpp.i: cmake_force
@@ -658,7 +672,7 @@ src/CMakeFiles/ot2.dir/otnewspeciesdlg.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otsetupwidget.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otsetupwidget.cpp.o: src/otsetupwidget.cpp
 src/CMakeFiles/ot2.dir/otsetupwidget.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building CXX object src/CMakeFiles/ot2.dir/otsetupwidget.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building CXX object src/CMakeFiles/ot2.dir/otsetupwidget.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otsetupwidget.cpp.o -MF CMakeFiles/ot2.dir/otsetupwidget.cpp.o.d -o CMakeFiles/ot2.dir/otsetupwidget.cpp.o -c /home/alain/devel/ot2-qt6/src/otsetupwidget.cpp
 
 src/CMakeFiles/ot2.dir/otsetupwidget.cpp.i: cmake_force
@@ -672,7 +686,7 @@ src/CMakeFiles/ot2.dir/otsetupwidget.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/othomewidget.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/othomewidget.cpp.o: src/othomewidget.cpp
 src/CMakeFiles/ot2.dir/othomewidget.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building CXX object src/CMakeFiles/ot2.dir/othomewidget.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building CXX object src/CMakeFiles/ot2.dir/othomewidget.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/othomewidget.cpp.o -MF CMakeFiles/ot2.dir/othomewidget.cpp.o.d -o CMakeFiles/ot2.dir/othomewidget.cpp.o -c /home/alain/devel/ot2-qt6/src/othomewidget.cpp
 
 src/CMakeFiles/ot2.dir/othomewidget.cpp.i: cmake_force
@@ -686,7 +700,7 @@ src/CMakeFiles/ot2.dir/othomewidget.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otmanual.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otmanual.cpp.o: src/otmanual.cpp
 src/CMakeFiles/ot2.dir/otmanual.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building CXX object src/CMakeFiles/ot2.dir/otmanual.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building CXX object src/CMakeFiles/ot2.dir/otmanual.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otmanual.cpp.o -MF CMakeFiles/ot2.dir/otmanual.cpp.o.d -o CMakeFiles/ot2.dir/otmanual.cpp.o -c /home/alain/devel/ot2-qt6/src/otmanual.cpp
 
 src/CMakeFiles/ot2.dir/otmanual.cpp.i: cmake_force
@@ -700,7 +714,7 @@ src/CMakeFiles/ot2.dir/otmanual.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otabout.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otabout.cpp.o: src/otabout.cpp
 src/CMakeFiles/ot2.dir/otabout.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building CXX object src/CMakeFiles/ot2.dir/otabout.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building CXX object src/CMakeFiles/ot2.dir/otabout.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otabout.cpp.o -MF CMakeFiles/ot2.dir/otabout.cpp.o.d -o CMakeFiles/ot2.dir/otabout.cpp.o -c /home/alain/devel/ot2-qt6/src/otabout.cpp
 
 src/CMakeFiles/ot2.dir/otabout.cpp.i: cmake_force
@@ -714,7 +728,7 @@ src/CMakeFiles/ot2.dir/otabout.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/ottreehistorybotttomwidget.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/ottreehistorybotttomwidget.cpp.o: src/ottreehistorybotttomwidget.cpp
 src/CMakeFiles/ot2.dir/ottreehistorybotttomwidget.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building CXX object src/CMakeFiles/ot2.dir/ottreehistorybotttomwidget.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Building CXX object src/CMakeFiles/ot2.dir/ottreehistorybotttomwidget.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/ottreehistorybotttomwidget.cpp.o -MF CMakeFiles/ot2.dir/ottreehistorybotttomwidget.cpp.o.d -o CMakeFiles/ot2.dir/ottreehistorybotttomwidget.cpp.o -c /home/alain/devel/ot2-qt6/src/ottreehistorybotttomwidget.cpp
 
 src/CMakeFiles/ot2.dir/ottreehistorybotttomwidget.cpp.i: cmake_force
@@ -728,7 +742,7 @@ src/CMakeFiles/ot2.dir/ottreehistorybotttomwidget.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/ottableview.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/ottableview.cpp.o: src/ottableview.cpp
 src/CMakeFiles/ot2.dir/ottableview.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Building CXX object src/CMakeFiles/ot2.dir/ottableview.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Building CXX object src/CMakeFiles/ot2.dir/ottableview.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/ottableview.cpp.o -MF CMakeFiles/ot2.dir/ottableview.cpp.o.d -o CMakeFiles/ot2.dir/ottableview.cpp.o -c /home/alain/devel/ot2-qt6/src/ottableview.cpp
 
 src/CMakeFiles/ot2.dir/ottableview.cpp.i: cmake_force
@@ -742,7 +756,7 @@ src/CMakeFiles/ot2.dir/ottableview.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otchoosedefaultpic.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otchoosedefaultpic.cpp.o: src/otchoosedefaultpic.cpp
 src/CMakeFiles/ot2.dir/otchoosedefaultpic.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Building CXX object src/CMakeFiles/ot2.dir/otchoosedefaultpic.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_49) "Building CXX object src/CMakeFiles/ot2.dir/otchoosedefaultpic.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otchoosedefaultpic.cpp.o -MF CMakeFiles/ot2.dir/otchoosedefaultpic.cpp.o.d -o CMakeFiles/ot2.dir/otchoosedefaultpic.cpp.o -c /home/alain/devel/ot2-qt6/src/otchoosedefaultpic.cpp
 
 src/CMakeFiles/ot2.dir/otchoosedefaultpic.cpp.i: cmake_force
@@ -756,7 +770,7 @@ src/CMakeFiles/ot2.dir/otchoosedefaultpic.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/othtmlexportdlg.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/othtmlexportdlg.cpp.o: src/othtmlexportdlg.cpp
 src/CMakeFiles/ot2.dir/othtmlexportdlg.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_49) "Building CXX object src/CMakeFiles/ot2.dir/othtmlexportdlg.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Building CXX object src/CMakeFiles/ot2.dir/othtmlexportdlg.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/othtmlexportdlg.cpp.o -MF CMakeFiles/ot2.dir/othtmlexportdlg.cpp.o.d -o CMakeFiles/ot2.dir/othtmlexportdlg.cpp.o -c /home/alain/devel/ot2-qt6/src/othtmlexportdlg.cpp
 
 src/CMakeFiles/ot2.dir/othtmlexportdlg.cpp.i: cmake_force
@@ -770,7 +784,7 @@ src/CMakeFiles/ot2.dir/othtmlexportdlg.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otmiscprefpane.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otmiscprefpane.cpp.o: src/otmiscprefpane.cpp
 src/CMakeFiles/ot2.dir/otmiscprefpane.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Building CXX object src/CMakeFiles/ot2.dir/otmiscprefpane.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Building CXX object src/CMakeFiles/ot2.dir/otmiscprefpane.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otmiscprefpane.cpp.o -MF CMakeFiles/ot2.dir/otmiscprefpane.cpp.o.d -o CMakeFiles/ot2.dir/otmiscprefpane.cpp.o -c /home/alain/devel/ot2-qt6/src/otmiscprefpane.cpp
 
 src/CMakeFiles/ot2.dir/otmiscprefpane.cpp.i: cmake_force
@@ -784,7 +798,7 @@ src/CMakeFiles/ot2.dir/otmiscprefpane.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otabstracttableview.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otabstracttableview.cpp.o: src/otabstracttableview.cpp
 src/CMakeFiles/ot2.dir/otabstracttableview.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Building CXX object src/CMakeFiles/ot2.dir/otabstracttableview.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_52) "Building CXX object src/CMakeFiles/ot2.dir/otabstracttableview.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otabstracttableview.cpp.o -MF CMakeFiles/ot2.dir/otabstracttableview.cpp.o.d -o CMakeFiles/ot2.dir/otabstracttableview.cpp.o -c /home/alain/devel/ot2-qt6/src/otabstracttableview.cpp
 
 src/CMakeFiles/ot2.dir/otabstracttableview.cpp.i: cmake_force
@@ -798,7 +812,7 @@ src/CMakeFiles/ot2.dir/otabstracttableview.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otcheckbox.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otcheckbox.cpp.o: src/otcheckbox.cpp
 src/CMakeFiles/ot2.dir/otcheckbox.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_52) "Building CXX object src/CMakeFiles/ot2.dir/otcheckbox.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_53) "Building CXX object src/CMakeFiles/ot2.dir/otcheckbox.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otcheckbox.cpp.o -MF CMakeFiles/ot2.dir/otcheckbox.cpp.o.d -o CMakeFiles/ot2.dir/otcheckbox.cpp.o -c /home/alain/devel/ot2-qt6/src/otcheckbox.cpp
 
 src/CMakeFiles/ot2.dir/otcheckbox.cpp.i: cmake_force
@@ -812,7 +826,7 @@ src/CMakeFiles/ot2.dir/otcheckbox.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/oteventtable.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/oteventtable.cpp.o: src/oteventtable.cpp
 src/CMakeFiles/ot2.dir/oteventtable.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_53) "Building CXX object src/CMakeFiles/ot2.dir/oteventtable.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_54) "Building CXX object src/CMakeFiles/ot2.dir/oteventtable.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/oteventtable.cpp.o -MF CMakeFiles/ot2.dir/oteventtable.cpp.o.d -o CMakeFiles/ot2.dir/oteventtable.cpp.o -c /home/alain/devel/ot2-qt6/src/oteventtable.cpp
 
 src/CMakeFiles/ot2.dir/oteventtable.cpp.i: cmake_force
@@ -826,7 +840,7 @@ src/CMakeFiles/ot2.dir/oteventtable.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/ottreetable.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/ottreetable.cpp.o: src/ottreetable.cpp
 src/CMakeFiles/ot2.dir/ottreetable.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_54) "Building CXX object src/CMakeFiles/ot2.dir/ottreetable.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_55) "Building CXX object src/CMakeFiles/ot2.dir/ottreetable.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/ottreetable.cpp.o -MF CMakeFiles/ot2.dir/ottreetable.cpp.o.d -o CMakeFiles/ot2.dir/ottreetable.cpp.o -c /home/alain/devel/ot2-qt6/src/ottreetable.cpp
 
 src/CMakeFiles/ot2.dir/ottreetable.cpp.i: cmake_force
@@ -840,7 +854,7 @@ src/CMakeFiles/ot2.dir/ottreetable.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otpicturetable.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otpicturetable.cpp.o: src/otpicturetable.cpp
 src/CMakeFiles/ot2.dir/otpicturetable.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_55) "Building CXX object src/CMakeFiles/ot2.dir/otpicturetable.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_56) "Building CXX object src/CMakeFiles/ot2.dir/otpicturetable.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otpicturetable.cpp.o -MF CMakeFiles/ot2.dir/otpicturetable.cpp.o.d -o CMakeFiles/ot2.dir/otpicturetable.cpp.o -c /home/alain/devel/ot2-qt6/src/otpicturetable.cpp
 
 src/CMakeFiles/ot2.dir/otpicturetable.cpp.i: cmake_force
@@ -854,7 +868,7 @@ src/CMakeFiles/ot2.dir/otpicturetable.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otnewpicbox.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otnewpicbox.cpp.o: src/otnewpicbox.cpp
 src/CMakeFiles/ot2.dir/otnewpicbox.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_56) "Building CXX object src/CMakeFiles/ot2.dir/otnewpicbox.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_57) "Building CXX object src/CMakeFiles/ot2.dir/otnewpicbox.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otnewpicbox.cpp.o -MF CMakeFiles/ot2.dir/otnewpicbox.cpp.o.d -o CMakeFiles/ot2.dir/otnewpicbox.cpp.o -c /home/alain/devel/ot2-qt6/src/otnewpicbox.cpp
 
 src/CMakeFiles/ot2.dir/otnewpicbox.cpp.i: cmake_force
@@ -868,7 +882,7 @@ src/CMakeFiles/ot2.dir/otnewpicbox.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otpicturelistwidget.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otpicturelistwidget.cpp.o: src/otpicturelistwidget.cpp
 src/CMakeFiles/ot2.dir/otpicturelistwidget.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_57) "Building CXX object src/CMakeFiles/ot2.dir/otpicturelistwidget.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_58) "Building CXX object src/CMakeFiles/ot2.dir/otpicturelistwidget.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otpicturelistwidget.cpp.o -MF CMakeFiles/ot2.dir/otpicturelistwidget.cpp.o.d -o CMakeFiles/ot2.dir/otpicturelistwidget.cpp.o -c /home/alain/devel/ot2-qt6/src/otpicturelistwidget.cpp
 
 src/CMakeFiles/ot2.dir/otpicturelistwidget.cpp.i: cmake_force
@@ -882,7 +896,7 @@ src/CMakeFiles/ot2.dir/otpicturelistwidget.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/oteditpicdlg.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/oteditpicdlg.cpp.o: src/oteditpicdlg.cpp
 src/CMakeFiles/ot2.dir/oteditpicdlg.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_58) "Building CXX object src/CMakeFiles/ot2.dir/oteditpicdlg.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_59) "Building CXX object src/CMakeFiles/ot2.dir/oteditpicdlg.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/oteditpicdlg.cpp.o -MF CMakeFiles/ot2.dir/oteditpicdlg.cpp.o.d -o CMakeFiles/ot2.dir/oteditpicdlg.cpp.o -c /home/alain/devel/ot2-qt6/src/oteditpicdlg.cpp
 
 src/CMakeFiles/ot2.dir/oteditpicdlg.cpp.i: cmake_force
@@ -896,7 +910,7 @@ src/CMakeFiles/ot2.dir/oteditpicdlg.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otpottable.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otpottable.cpp.o: src/otpottable.cpp
 src/CMakeFiles/ot2.dir/otpottable.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_59) "Building CXX object src/CMakeFiles/ot2.dir/otpottable.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_60) "Building CXX object src/CMakeFiles/ot2.dir/otpottable.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otpottable.cpp.o -MF CMakeFiles/ot2.dir/otpottable.cpp.o.d -o CMakeFiles/ot2.dir/otpottable.cpp.o -c /home/alain/devel/ot2-qt6/src/otpottable.cpp
 
 src/CMakeFiles/ot2.dir/otpottable.cpp.i: cmake_force
@@ -910,7 +924,7 @@ src/CMakeFiles/ot2.dir/otpottable.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otstyletable.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otstyletable.cpp.o: src/otstyletable.cpp
 src/CMakeFiles/ot2.dir/otstyletable.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_60) "Building CXX object src/CMakeFiles/ot2.dir/otstyletable.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_61) "Building CXX object src/CMakeFiles/ot2.dir/otstyletable.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otstyletable.cpp.o -MF CMakeFiles/ot2.dir/otstyletable.cpp.o.d -o CMakeFiles/ot2.dir/otstyletable.cpp.o -c /home/alain/devel/ot2-qt6/src/otstyletable.cpp
 
 src/CMakeFiles/ot2.dir/otstyletable.cpp.i: cmake_force
@@ -924,7 +938,7 @@ src/CMakeFiles/ot2.dir/otstyletable.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otsheetwidget.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otsheetwidget.cpp.o: src/otsheetwidget.cpp
 src/CMakeFiles/ot2.dir/otsheetwidget.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_61) "Building CXX object src/CMakeFiles/ot2.dir/otsheetwidget.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_62) "Building CXX object src/CMakeFiles/ot2.dir/otsheetwidget.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otsheetwidget.cpp.o -MF CMakeFiles/ot2.dir/otsheetwidget.cpp.o.d -o CMakeFiles/ot2.dir/otsheetwidget.cpp.o -c /home/alain/devel/ot2-qt6/src/otsheetwidget.cpp
 
 src/CMakeFiles/ot2.dir/otsheetwidget.cpp.i: cmake_force
@@ -938,7 +952,7 @@ src/CMakeFiles/ot2.dir/otsheetwidget.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otsheetlist.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otsheetlist.cpp.o: src/otsheetlist.cpp
 src/CMakeFiles/ot2.dir/otsheetlist.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_62) "Building CXX object src/CMakeFiles/ot2.dir/otsheetlist.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_63) "Building CXX object src/CMakeFiles/ot2.dir/otsheetlist.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otsheetlist.cpp.o -MF CMakeFiles/ot2.dir/otsheetlist.cpp.o.d -o CMakeFiles/ot2.dir/otsheetlist.cpp.o -c /home/alain/devel/ot2-qt6/src/otsheetlist.cpp
 
 src/CMakeFiles/ot2.dir/otsheetlist.cpp.i: cmake_force
@@ -952,7 +966,7 @@ src/CMakeFiles/ot2.dir/otsheetlist.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otindexedaction.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otindexedaction.cpp.o: src/otindexedaction.cpp
 src/CMakeFiles/ot2.dir/otindexedaction.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_63) "Building CXX object src/CMakeFiles/ot2.dir/otindexedaction.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_64) "Building CXX object src/CMakeFiles/ot2.dir/otindexedaction.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otindexedaction.cpp.o -MF CMakeFiles/ot2.dir/otindexedaction.cpp.o.d -o CMakeFiles/ot2.dir/otindexedaction.cpp.o -c /home/alain/devel/ot2-qt6/src/otindexedaction.cpp
 
 src/CMakeFiles/ot2.dir/otindexedaction.cpp.i: cmake_force
@@ -966,7 +980,7 @@ src/CMakeFiles/ot2.dir/otindexedaction.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otresizerobject.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otresizerobject.cpp.o: src/otresizerobject.cpp
 src/CMakeFiles/ot2.dir/otresizerobject.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_64) "Building CXX object src/CMakeFiles/ot2.dir/otresizerobject.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_65) "Building CXX object src/CMakeFiles/ot2.dir/otresizerobject.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otresizerobject.cpp.o -MF CMakeFiles/ot2.dir/otresizerobject.cpp.o.d -o CMakeFiles/ot2.dir/otresizerobject.cpp.o -c /home/alain/devel/ot2-qt6/src/otresizerobject.cpp
 
 src/CMakeFiles/ot2.dir/otresizerobject.cpp.i: cmake_force
@@ -980,7 +994,7 @@ src/CMakeFiles/ot2.dir/otresizerobject.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otresizingthread.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otresizingthread.cpp.o: src/otresizingthread.cpp
 src/CMakeFiles/ot2.dir/otresizingthread.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_65) "Building CXX object src/CMakeFiles/ot2.dir/otresizingthread.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_66) "Building CXX object src/CMakeFiles/ot2.dir/otresizingthread.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otresizingthread.cpp.o -MF CMakeFiles/ot2.dir/otresizingthread.cpp.o.d -o CMakeFiles/ot2.dir/otresizingthread.cpp.o -c /home/alain/devel/ot2-qt6/src/otresizingthread.cpp
 
 src/CMakeFiles/ot2.dir/otresizingthread.cpp.i: cmake_force
@@ -994,7 +1008,7 @@ src/CMakeFiles/ot2.dir/otresizingthread.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otloadimagethread.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otloadimagethread.cpp.o: src/otloadimagethread.cpp
 src/CMakeFiles/ot2.dir/otloadimagethread.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_66) "Building CXX object src/CMakeFiles/ot2.dir/otloadimagethread.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_67) "Building CXX object src/CMakeFiles/ot2.dir/otloadimagethread.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otloadimagethread.cpp.o -MF CMakeFiles/ot2.dir/otloadimagethread.cpp.o.d -o CMakeFiles/ot2.dir/otloadimagethread.cpp.o -c /home/alain/devel/ot2-qt6/src/otloadimagethread.cpp
 
 src/CMakeFiles/ot2.dir/otloadimagethread.cpp.i: cmake_force
@@ -1008,7 +1022,7 @@ src/CMakeFiles/ot2.dir/otloadimagethread.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otpicupdateevent.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otpicupdateevent.cpp.o: src/otpicupdateevent.cpp
 src/CMakeFiles/ot2.dir/otpicupdateevent.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_67) "Building CXX object src/CMakeFiles/ot2.dir/otpicupdateevent.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_68) "Building CXX object src/CMakeFiles/ot2.dir/otpicupdateevent.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otpicupdateevent.cpp.o -MF CMakeFiles/ot2.dir/otpicupdateevent.cpp.o.d -o CMakeFiles/ot2.dir/otpicupdateevent.cpp.o -c /home/alain/devel/ot2-qt6/src/otpicupdateevent.cpp
 
 src/CMakeFiles/ot2.dir/otpicupdateevent.cpp.i: cmake_force
@@ -1022,7 +1036,7 @@ src/CMakeFiles/ot2.dir/otpicupdateevent.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otupdatepothistoryevent.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otupdatepothistoryevent.cpp.o: src/otupdatepothistoryevent.cpp
 src/CMakeFiles/ot2.dir/otupdatepothistoryevent.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_68) "Building CXX object src/CMakeFiles/ot2.dir/otupdatepothistoryevent.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_69) "Building CXX object src/CMakeFiles/ot2.dir/otupdatepothistoryevent.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otupdatepothistoryevent.cpp.o -MF CMakeFiles/ot2.dir/otupdatepothistoryevent.cpp.o.d -o CMakeFiles/ot2.dir/otupdatepothistoryevent.cpp.o -c /home/alain/devel/ot2-qt6/src/otupdatepothistoryevent.cpp
 
 src/CMakeFiles/ot2.dir/otupdatepothistoryevent.cpp.i: cmake_force
@@ -1036,7 +1050,7 @@ src/CMakeFiles/ot2.dir/otupdatepothistoryevent.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otupdatetreehistoryevent.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otupdatetreehistoryevent.cpp.o: src/otupdatetreehistoryevent.cpp
 src/CMakeFiles/ot2.dir/otupdatetreehistoryevent.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_69) "Building CXX object src/CMakeFiles/ot2.dir/otupdatetreehistoryevent.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_70) "Building CXX object src/CMakeFiles/ot2.dir/otupdatetreehistoryevent.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otupdatetreehistoryevent.cpp.o -MF CMakeFiles/ot2.dir/otupdatetreehistoryevent.cpp.o.d -o CMakeFiles/ot2.dir/otupdatetreehistoryevent.cpp.o -c /home/alain/devel/ot2-qt6/src/otupdatetreehistoryevent.cpp
 
 src/CMakeFiles/ot2.dir/otupdatetreehistoryevent.cpp.i: cmake_force
@@ -1050,7 +1064,7 @@ src/CMakeFiles/ot2.dir/otupdatetreehistoryevent.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/oteventnavwidget.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/oteventnavwidget.cpp.o: src/oteventnavwidget.cpp
 src/CMakeFiles/ot2.dir/oteventnavwidget.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_70) "Building CXX object src/CMakeFiles/ot2.dir/oteventnavwidget.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_71) "Building CXX object src/CMakeFiles/ot2.dir/oteventnavwidget.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/oteventnavwidget.cpp.o -MF CMakeFiles/ot2.dir/oteventnavwidget.cpp.o.d -o CMakeFiles/ot2.dir/oteventnavwidget.cpp.o -c /home/alain/devel/ot2-qt6/src/oteventnavwidget.cpp
 
 src/CMakeFiles/ot2.dir/oteventnavwidget.cpp.i: cmake_force
@@ -1064,7 +1078,7 @@ src/CMakeFiles/ot2.dir/oteventnavwidget.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/ottreeevent.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/ottreeevent.cpp.o: src/ottreeevent.cpp
 src/CMakeFiles/ot2.dir/ottreeevent.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_71) "Building CXX object src/CMakeFiles/ot2.dir/ottreeevent.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_72) "Building CXX object src/CMakeFiles/ot2.dir/ottreeevent.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/ottreeevent.cpp.o -MF CMakeFiles/ot2.dir/ottreeevent.cpp.o.d -o CMakeFiles/ot2.dir/ottreeevent.cpp.o -c /home/alain/devel/ot2-qt6/src/ottreeevent.cpp
 
 src/CMakeFiles/ot2.dir/ottreeevent.cpp.i: cmake_force
@@ -1078,7 +1092,7 @@ src/CMakeFiles/ot2.dir/ottreeevent.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otpothevent.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otpothevent.cpp.o: src/otpothevent.cpp
 src/CMakeFiles/ot2.dir/otpothevent.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_72) "Building CXX object src/CMakeFiles/ot2.dir/otpothevent.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_73) "Building CXX object src/CMakeFiles/ot2.dir/otpothevent.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otpothevent.cpp.o -MF CMakeFiles/ot2.dir/otpothevent.cpp.o.d -o CMakeFiles/ot2.dir/otpothevent.cpp.o -c /home/alain/devel/ot2-qt6/src/otpothevent.cpp
 
 src/CMakeFiles/ot2.dir/otpothevent.cpp.i: cmake_force
@@ -1092,7 +1106,7 @@ src/CMakeFiles/ot2.dir/otpothevent.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/oteventdisplayview.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/oteventdisplayview.cpp.o: src/oteventdisplayview.cpp
 src/CMakeFiles/ot2.dir/oteventdisplayview.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_73) "Building CXX object src/CMakeFiles/ot2.dir/oteventdisplayview.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_74) "Building CXX object src/CMakeFiles/ot2.dir/oteventdisplayview.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/oteventdisplayview.cpp.o -MF CMakeFiles/ot2.dir/oteventdisplayview.cpp.o.d -o CMakeFiles/ot2.dir/oteventdisplayview.cpp.o -c /home/alain/devel/ot2-qt6/src/oteventdisplayview.cpp
 
 src/CMakeFiles/ot2.dir/oteventdisplayview.cpp.i: cmake_force
@@ -1106,7 +1120,7 @@ src/CMakeFiles/ot2.dir/oteventdisplayview.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otexportcollectionwizard.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otexportcollectionwizard.cpp.o: src/otexportcollectionwizard.cpp
 src/CMakeFiles/ot2.dir/otexportcollectionwizard.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_74) "Building CXX object src/CMakeFiles/ot2.dir/otexportcollectionwizard.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_75) "Building CXX object src/CMakeFiles/ot2.dir/otexportcollectionwizard.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otexportcollectionwizard.cpp.o -MF CMakeFiles/ot2.dir/otexportcollectionwizard.cpp.o.d -o CMakeFiles/ot2.dir/otexportcollectionwizard.cpp.o -c /home/alain/devel/ot2-qt6/src/otexportcollectionwizard.cpp
 
 src/CMakeFiles/ot2.dir/otexportcollectionwizard.cpp.i: cmake_force
@@ -1120,7 +1134,7 @@ src/CMakeFiles/ot2.dir/otexportcollectionwizard.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otecwizardpage1.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otecwizardpage1.cpp.o: src/otecwizardpage1.cpp
 src/CMakeFiles/ot2.dir/otecwizardpage1.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_75) "Building CXX object src/CMakeFiles/ot2.dir/otecwizardpage1.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_76) "Building CXX object src/CMakeFiles/ot2.dir/otecwizardpage1.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otecwizardpage1.cpp.o -MF CMakeFiles/ot2.dir/otecwizardpage1.cpp.o.d -o CMakeFiles/ot2.dir/otecwizardpage1.cpp.o -c /home/alain/devel/ot2-qt6/src/otecwizardpage1.cpp
 
 src/CMakeFiles/ot2.dir/otecwizardpage1.cpp.i: cmake_force
@@ -1134,7 +1148,7 @@ src/CMakeFiles/ot2.dir/otecwizardpage1.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otecwizardpage2.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otecwizardpage2.cpp.o: src/otecwizardpage2.cpp
 src/CMakeFiles/ot2.dir/otecwizardpage2.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_76) "Building CXX object src/CMakeFiles/ot2.dir/otecwizardpage2.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_77) "Building CXX object src/CMakeFiles/ot2.dir/otecwizardpage2.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otecwizardpage2.cpp.o -MF CMakeFiles/ot2.dir/otecwizardpage2.cpp.o.d -o CMakeFiles/ot2.dir/otecwizardpage2.cpp.o -c /home/alain/devel/ot2-qt6/src/otecwizardpage2.cpp
 
 src/CMakeFiles/ot2.dir/otecwizardpage2.cpp.i: cmake_force
@@ -1148,7 +1162,7 @@ src/CMakeFiles/ot2.dir/otecwizardpage2.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otimportcollectionwizard.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otimportcollectionwizard.cpp.o: src/otimportcollectionwizard.cpp
 src/CMakeFiles/ot2.dir/otimportcollectionwizard.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_77) "Building CXX object src/CMakeFiles/ot2.dir/otimportcollectionwizard.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_78) "Building CXX object src/CMakeFiles/ot2.dir/otimportcollectionwizard.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otimportcollectionwizard.cpp.o -MF CMakeFiles/ot2.dir/otimportcollectionwizard.cpp.o.d -o CMakeFiles/ot2.dir/otimportcollectionwizard.cpp.o -c /home/alain/devel/ot2-qt6/src/otimportcollectionwizard.cpp
 
 src/CMakeFiles/ot2.dir/otimportcollectionwizard.cpp.i: cmake_force
@@ -1162,7 +1176,7 @@ src/CMakeFiles/ot2.dir/otimportcollectionwizard.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/oticwizardpage1.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/oticwizardpage1.cpp.o: src/oticwizardpage1.cpp
 src/CMakeFiles/ot2.dir/oticwizardpage1.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_78) "Building CXX object src/CMakeFiles/ot2.dir/oticwizardpage1.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_79) "Building CXX object src/CMakeFiles/ot2.dir/oticwizardpage1.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/oticwizardpage1.cpp.o -MF CMakeFiles/ot2.dir/oticwizardpage1.cpp.o.d -o CMakeFiles/ot2.dir/oticwizardpage1.cpp.o -c /home/alain/devel/ot2-qt6/src/oticwizardpage1.cpp
 
 src/CMakeFiles/ot2.dir/oticwizardpage1.cpp.i: cmake_force
@@ -1176,7 +1190,7 @@ src/CMakeFiles/ot2.dir/oticwizardpage1.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/oticwizardpage2.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/oticwizardpage2.cpp.o: src/oticwizardpage2.cpp
 src/CMakeFiles/ot2.dir/oticwizardpage2.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_79) "Building CXX object src/CMakeFiles/ot2.dir/oticwizardpage2.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_80) "Building CXX object src/CMakeFiles/ot2.dir/oticwizardpage2.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/oticwizardpage2.cpp.o -MF CMakeFiles/ot2.dir/oticwizardpage2.cpp.o.d -o CMakeFiles/ot2.dir/oticwizardpage2.cpp.o -c /home/alain/devel/ot2-qt6/src/oticwizardpage2.cpp
 
 src/CMakeFiles/ot2.dir/oticwizardpage2.cpp.i: cmake_force
@@ -1190,7 +1204,7 @@ src/CMakeFiles/ot2.dir/oticwizardpage2.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otresizingwizard.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otresizingwizard.cpp.o: src/otresizingwizard.cpp
 src/CMakeFiles/ot2.dir/otresizingwizard.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_80) "Building CXX object src/CMakeFiles/ot2.dir/otresizingwizard.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_81) "Building CXX object src/CMakeFiles/ot2.dir/otresizingwizard.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otresizingwizard.cpp.o -MF CMakeFiles/ot2.dir/otresizingwizard.cpp.o.d -o CMakeFiles/ot2.dir/otresizingwizard.cpp.o -c /home/alain/devel/ot2-qt6/src/otresizingwizard.cpp
 
 src/CMakeFiles/ot2.dir/otresizingwizard.cpp.i: cmake_force
@@ -1204,7 +1218,7 @@ src/CMakeFiles/ot2.dir/otresizingwizard.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/otresizingpref.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/otresizingpref.cpp.o: src/otresizingpref.cpp
 src/CMakeFiles/ot2.dir/otresizingpref.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_81) "Building CXX object src/CMakeFiles/ot2.dir/otresizingpref.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_82) "Building CXX object src/CMakeFiles/ot2.dir/otresizingpref.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/otresizingpref.cpp.o -MF CMakeFiles/ot2.dir/otresizingpref.cpp.o.d -o CMakeFiles/ot2.dir/otresizingpref.cpp.o -c /home/alain/devel/ot2-qt6/src/otresizingpref.cpp
 
 src/CMakeFiles/ot2.dir/otresizingpref.cpp.i: cmake_force
@@ -1218,7 +1232,7 @@ src/CMakeFiles/ot2.dir/otresizingpref.cpp.s: cmake_force
 src/CMakeFiles/ot2.dir/ot2_autogen/EWIEGA46WW/qrc_ot2.cpp.o: src/CMakeFiles/ot2.dir/flags.make
 src/CMakeFiles/ot2.dir/ot2_autogen/EWIEGA46WW/qrc_ot2.cpp.o: src/ot2_autogen/EWIEGA46WW/qrc_ot2.cpp
 src/CMakeFiles/ot2.dir/ot2_autogen/EWIEGA46WW/qrc_ot2.cpp.o: src/CMakeFiles/ot2.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_82) "Building CXX object src/CMakeFiles/ot2.dir/ot2_autogen/EWIEGA46WW/qrc_ot2.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_83) "Building CXX object src/CMakeFiles/ot2.dir/ot2_autogen/EWIEGA46WW/qrc_ot2.cpp.o"
 	cd /home/alain/devel/ot2-qt6/src && /usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT src/CMakeFiles/ot2.dir/ot2_autogen/EWIEGA46WW/qrc_ot2.cpp.o -MF CMakeFiles/ot2.dir/ot2_autogen/EWIEGA46WW/qrc_ot2.cpp.o.d -o CMakeFiles/ot2.dir/ot2_autogen/EWIEGA46WW/qrc_ot2.cpp.o -c /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/qrc_ot2.cpp
 
 src/CMakeFiles/ot2.dir/ot2_autogen/EWIEGA46WW/qrc_ot2.cpp.i: cmake_force
@@ -1244,6 +1258,7 @@ ot2_OBJECTS = \
 "CMakeFiles/ot2.dir/otlistviewitem.cpp.o" \
 "CMakeFiles/ot2.dir/ottreesummary.cpp.o" \
 "CMakeFiles/ot2.dir/othtmllistview.cpp.o" \
+"CMakeFiles/ot2.dir/otimageprovider.cpp.o" \
 "CMakeFiles/ot2.dir/otsimplenavwidget.cpp.o" \
 "CMakeFiles/ot2.dir/ottreeview.cpp.o" \
 "CMakeFiles/ot2.dir/otnewtreedlg.cpp.o" \
@@ -1328,6 +1343,7 @@ src/ot2: src/CMakeFiles/ot2.dir/otprefdlg.cpp.o
 src/ot2: src/CMakeFiles/ot2.dir/otlistviewitem.cpp.o
 src/ot2: src/CMakeFiles/ot2.dir/ottreesummary.cpp.o
 src/ot2: src/CMakeFiles/ot2.dir/othtmllistview.cpp.o
+src/ot2: src/CMakeFiles/ot2.dir/otimageprovider.cpp.o
 src/ot2: src/CMakeFiles/ot2.dir/otsimplenavwidget.cpp.o
 src/ot2: src/CMakeFiles/ot2.dir/ottreeview.cpp.o
 src/ot2: src/CMakeFiles/ot2.dir/otnewtreedlg.cpp.o
@@ -1414,7 +1430,7 @@ src/ot2: /home/alain/Qt/6.11.1/gcc_64/lib/libQt6Qml.so.6.11.1
 src/ot2: /home/alain/Qt/6.11.1/gcc_64/lib/libQt6Network.so.6.11.1
 src/ot2: /home/alain/Qt/6.11.1/gcc_64/lib/libQt6Core.so.6.11.1
 src/ot2: src/CMakeFiles/ot2.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_83) "Linking CXX executable ot2"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/alain/devel/ot2-qt6/CMakeFiles --progress-num=$(CMAKE_PROGRESS_84) "Linking CXX executable ot2"
 	cd /home/alain/devel/ot2-qt6/src && $(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/ot2.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

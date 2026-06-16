@@ -5,7 +5,6 @@
 #include <QSqlError>
 #include <QPushButton>
 #include <QHBoxLayout>
-#include <QWebEngineSettings>
 
 OTHtmlListView::OTHtmlListView(QWidget* parent)
     : QWidget(parent)
@@ -17,10 +16,6 @@ OTHtmlListView::OTHtmlListView(QWidget* parent)
     m_WebView->page()->setWebChannel(m_Channel);
 
     // Autoriser l'accès aux fichiers locaux (images thumbnails)
-    m_WebView->settings()->setAttribute(
-        QWebEngineSettings::LocalContentCanAccessFileUrls, true);
-    m_WebView->settings()->setAttribute(
-        QWebEngineSettings::LocalContentCanAccessRemoteUrls, false);
 
     QVBoxLayout* lay = new QVBoxLayout(this);
     lay->setContentsMargins(0, 0, 0, 0);
@@ -54,15 +49,10 @@ void OTHtmlListView::loadPage()
     m_TempFile = new QTemporaryFile(
         QDir::tempPath() + "/ot2list_XXXXXX.html", this);
     m_TempFile->setAutoRemove(true);
-    if (m_TempFile->open()) {
-        QTextStream out(m_TempFile);
-        out.setEncoding(QStringConverter::Utf8);
-        out << buildFullHtml();
-        m_TempFile->flush();
-        QString path = m_TempFile->fileName();
-        m_TempFile->close();
-        m_WebView->load(QUrl::fromLocalFile(path));
-    }
+    // setHtml avec baseUrl qrc:/ pour que qwebchannel.js soit accessible
+    m_WebView->setHtml(buildFullHtml(), QUrl("ot2img://localhost/"));
+    delete m_TempFile;
+    m_TempFile = nullptr;
 }
 
 QString OTHtmlListView::htmlHeader()
@@ -139,5 +129,10 @@ QString OTHtmlListView::buildFullHtml()
     if (cards.isEmpty())
         cards = "<p class='empty'>No results.</p>";
 
-    return htmlHeader() + cards + htmlFooter();
+    QString html = htmlHeader() + cards + htmlFooter();
+    // Debug : sauvegarder le HTML dans /tmp pour inspection
+    QFile dbg("/tmp/ot2_debug.html");
+    if (dbg.open(QFile::WriteOnly)) { dbg.write(html.toUtf8()); dbg.close(); }
+    qWarning() << "HTML saved to /tmp/ot2_debug.html, cards count:" << cards.count("class='card'");
+    return html;
 }

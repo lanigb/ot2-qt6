@@ -658,6 +658,21 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../oticwizardpage1.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_oticwizardpage2.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../oticwizardpage2.h \
+ /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otimageprovider.cpp \
+ /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otimageprovider.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/QWebEngineUrlSchemeHandler \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineurlschemehandler.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDebug \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/QWebEngineUrlRequestJob \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineurlrequestjob.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QFile \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QBuffer \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbuffer.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMimeDatabase \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmimedatabase.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmimetype.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/QWebEngineUrlScheme \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineurlscheme.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otimportcollectionwizard.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otimportcollectionwizard.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otindexedaction.cpp \
@@ -688,6 +703,7 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QMenu \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qmenu.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabWidget \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabBar \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMap \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMultiMap \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otmanual.cpp \
@@ -775,7 +791,6 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otsheetwidget.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTextEdit \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QDateEdit \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QFile \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otsimplenavwidget.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otsimplenavwidget.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otstyletable.cpp \

@@ -488,6 +488,8 @@ src/CMakeFiles/ot2.dir/otpotevent.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QMenu \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qmenu.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabWidget \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabBar \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtabbar.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMap \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMultiMap \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QEvent

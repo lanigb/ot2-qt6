@@ -535,6 +535,4 @@ src/CMakeFiles/ot2.dir/othtmllistview.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QList \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDebug \
  /home/alain/Qt/6.11.1/gcc_64/include/QtSql/QSqlError \
- /home/alain/Qt/6.11.1/gcc_64/include/QtSql/qsqlerror.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/QWebEngineSettings \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginesettings.h
+ /home/alain/Qt/6.11.1/gcc_64/include/QtSql/qsqlerror.h

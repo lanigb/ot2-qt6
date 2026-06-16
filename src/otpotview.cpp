@@ -91,7 +91,7 @@ QString OTPotView::buildCardHtml(const QSqlQuery& q)
     QString fn;
     OTUtils::getLastPotPic(id, fn);
     if (!fn.isEmpty())
-        imgHtml = "<img src='file://" + OTUtils::thumbDir + "/thu_" + fn + "' alt=''>";
+        imgHtml = "<img src='ot2img://thumb/thu_" + fn + "' alt=''>";
     else
         imgHtml = "<div class='no-img'>&#129332;</div>";
 

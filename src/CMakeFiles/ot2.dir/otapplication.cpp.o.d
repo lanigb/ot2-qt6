@@ -471,6 +471,33 @@ src/CMakeFiles/ot2.dir/otapplication.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QObject \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDate \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QList \
+ /home/alain/devel/ot2-qt6/src/otimageprovider.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/QWebEngineUrlSchemeHandler \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineurlschemehandler.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qtwebenginecoreglobal.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qtwebenginecore-config.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/QWebEngineUrlRequestJob \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineurlrequestjob.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qurl.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QBuffer \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbuffer.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMimeDatabase \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmimedatabase.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmimetype.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/QWebEngineUrlScheme \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineurlscheme.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/QWebEngineProfile \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineprofile.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginepermission.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qsslcertificate.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetworkglobal.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetwork-config.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetworkexports.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcryptographichash.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qssl.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QFlags \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/QWebEngineSettings \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginesettings.h \
  /home/alain/devel/ot2-qt6/src/otmainwindow.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QTranslator \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtranslator.h \
@@ -483,6 +510,8 @@ src/CMakeFiles/ot2.dir/otapplication.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QMenu \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qmenu.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabWidget \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabBar \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtabbar.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMap \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMultiMap \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QEvent \

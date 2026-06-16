@@ -1,0 +1,105 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "src",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-src-Debug-df0880aece6dc0110aba.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "src",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "ot2",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "ot2::@145eef247bfb46b6828c",
+					"jsonFile" : "target-ot2-Debug-4737b56b0b4c2b9a5a96.json",
+					"name" : "ot2",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ot2_autogen::@145eef247bfb46b6828c",
+					"jsonFile" : "target-ot2_autogen-Debug-084309182ec8ea747396.json",
+					"name" : "ot2_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ot2_autogen_timestamp_deps::@145eef247bfb46b6828c",
+					"jsonFile" : "target-ot2_autogen_timestamp_deps-Debug-384c26df2af9eeadf0b9.json",
+					"name" : "ot2_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ot2_qmlimportscan::@145eef247bfb46b6828c",
+					"jsonFile" : "target-ot2_qmlimportscan-Debug-f5895d86714d3efaec9e.json",
+					"name" : "ot2_qmlimportscan",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/alain/devel/ot2-qt6/build/Desktop_Qt_6_11_1-Debug",
+		"source" : "/home/alain/devel/ot2-qt6"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

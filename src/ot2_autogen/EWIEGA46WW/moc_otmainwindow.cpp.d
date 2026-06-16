@@ -184,10 +184,12 @@
   /home/alain/Qt/6.11.1/gcc_64/include/QtSql/qtsqlglobal.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QMainWindow \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QMenu \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabBar \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabWidget \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qmainwindow.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qmenu.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qsizepolicy.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtabbar.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtabwidget.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtwidgets-config.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtwidgetsexports.h \

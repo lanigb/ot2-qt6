@@ -155,6 +155,12 @@
 			null
 		],
 		[
+			"/home/alain/devel/ot2-qt6/src/otimageprovider.h",
+			"MU",
+			"EWIEGA46WW/moc_otimageprovider.cpp",
+			null
+		],
+		[
 			"/home/alain/devel/ot2-qt6/src/otimportcollectionwizard.h",
 			"MU",
 			"EWIEGA46WW/moc_otimportcollectionwizard.cpp",
@@ -597,6 +603,7 @@
 		[ "/home/alain/devel/ot2-qt6/src/othtmllistview.cpp", "MU", null ],
 		[ "/home/alain/devel/ot2-qt6/src/oticwizardpage1.cpp", "MU", null ],
 		[ "/home/alain/devel/ot2-qt6/src/oticwizardpage2.cpp", "MU", null ],
+		[ "/home/alain/devel/ot2-qt6/src/otimageprovider.cpp", "MU", null ],
 		[
 			"/home/alain/devel/ot2-qt6/src/otimportcollectionwizard.cpp",
 			"MU",

@@ -22,6 +22,7 @@
 #include "EWIEGA46WW/moc_othtmllistview.cpp"
 #include "EWIEGA46WW/moc_oticwizardpage1.cpp"
 #include "EWIEGA46WW/moc_oticwizardpage2.cpp"
+#include "EWIEGA46WW/moc_otimageprovider.cpp"
 #include "EWIEGA46WW/moc_otimportcollectionwizard.cpp"
 #include "EWIEGA46WW/moc_otindexedaction.cpp"
 #include "EWIEGA46WW/moc_otlinenavwidget.cpp"

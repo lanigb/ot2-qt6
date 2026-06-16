@@ -498,6 +498,8 @@ src/CMakeFiles/ot2.dir/otscalepicwidget.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QActionGroup \
  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qactiongroup.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabWidget \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QTabBar \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtabbar.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QList \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMap \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QMultiMap \

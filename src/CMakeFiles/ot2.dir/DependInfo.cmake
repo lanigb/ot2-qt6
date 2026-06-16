@@ -35,6 +35,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/alain/devel/ot2-qt6/src/othtmllistview.cpp" "src/CMakeFiles/ot2.dir/othtmllistview.cpp.o" "gcc" "src/CMakeFiles/ot2.dir/othtmllistview.cpp.o.d"
   "/home/alain/devel/ot2-qt6/src/oticwizardpage1.cpp" "src/CMakeFiles/ot2.dir/oticwizardpage1.cpp.o" "gcc" "src/CMakeFiles/ot2.dir/oticwizardpage1.cpp.o.d"
   "/home/alain/devel/ot2-qt6/src/oticwizardpage2.cpp" "src/CMakeFiles/ot2.dir/oticwizardpage2.cpp.o" "gcc" "src/CMakeFiles/ot2.dir/oticwizardpage2.cpp.o.d"
+  "/home/alain/devel/ot2-qt6/src/otimageprovider.cpp" "src/CMakeFiles/ot2.dir/otimageprovider.cpp.o" "gcc" "src/CMakeFiles/ot2.dir/otimageprovider.cpp.o.d"
   "/home/alain/devel/ot2-qt6/src/otimportcollectionwizard.cpp" "src/CMakeFiles/ot2.dir/otimportcollectionwizard.cpp.o" "gcc" "src/CMakeFiles/ot2.dir/otimportcollectionwizard.cpp.o.d"
   "/home/alain/devel/ot2-qt6/src/otindexedaction.cpp" "src/CMakeFiles/ot2.dir/otindexedaction.cpp.o" "gcc" "src/CMakeFiles/ot2.dir/otindexedaction.cpp.o.d"
   "/home/alain/devel/ot2-qt6/src/otindexedlistitem.cpp" "src/CMakeFiles/ot2.dir/otindexedlistitem.cpp.o" "gcc" "src/CMakeFiles/ot2.dir/otindexedlistitem.cpp.o.d"

@@ -1,8 +1,16 @@
 /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otfullsizepicview.cpp: /home/alain/devel/ot2-qt6/src/otfullsizepicview.h \
   /home/alain/devel/ot2-qt6/src/ot2_autogen/moc_predefs.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDir \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QFlags \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QJsonValue \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QList \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QObject \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QSizeF \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QString \
-  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QVariant \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QTemporaryFile \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QTextStream \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QUrl \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QWeakPointer \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/q17memory.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/q20bit.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/q20functional.h \
@@ -27,6 +35,9 @@
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbytearrayalgorithms.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbytearraylist.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qbytearrayview.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcalendar.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcborcommon.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcborvalue.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qchar.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcheckedint_impl.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcompare.h \
@@ -39,11 +50,18 @@
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcontainerinfo.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcontainertools_impl.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcontiguouscache.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcryptographichash.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdarwinhelpers.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdatastream.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdatetime.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdebug.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdir.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdirlisting.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qendian.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qexceptionhandling.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qfile.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qfiledevice.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qfileinfo.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qflags.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qfloat16.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qforeach.h \
@@ -58,9 +76,13 @@
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qiodevicebase.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qiterable.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qiterator.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsondocument.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsonparseerror.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qjsonvalue.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qlatin1stringview.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qline.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qlist.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qlocale.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qlogging.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmalloc.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qmap.h \
@@ -82,6 +104,7 @@
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qprocessordetection.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qrect.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qrefcount.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qregularexpression.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qscopedpointer.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qscopeguard.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qset.h \
@@ -114,9 +137,11 @@
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtcoreglobal.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtdeprecationdefinitions.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtdeprecationmarkers.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtemporaryfile.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtenvironmentvariables.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtextstream.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtformat_impl.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtimezone.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtmetamacros.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtnoop.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtpreprocessorsupport.h \
@@ -129,12 +154,13 @@
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qtypes.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qurl.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qutf8stringview.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/quuid.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qvariant.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qvarlengtharray.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qversiontagging.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qxptype_traits.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qyieldcpu.h \
-  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QAction \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QPageLayout \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qaction.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qbitmap.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qbrush.h \
@@ -147,37 +173,49 @@
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qicon.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qimage.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qkeysequence.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpagelayout.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpageranges.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpagesize.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpaintdevice.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpalette.h \
-  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpicture.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpixelformat.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpixmap.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpolygon.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qregion.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qrgb.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qrgba64.h \
-  /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qtextdocument.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qtgui-config.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qtguiexports.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qtguiglobal.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qtransform.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qwindowdefs.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qssl.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qsslcertificate.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetwork-config.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetworkexports.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qtnetworkglobal.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtSql/QSqlQuery \
   /home/alain/Qt/6.11.1/gcc_64/include/QtSql/qsqldatabase.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtSql/qsqlquery.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtSql/qtsql-config.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtSql/qtsqlexports.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtSql/qtsqlglobal.h \
-  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QGridLayout \
-  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QLabel \
-  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QVBoxLayout \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/QWebChannel \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qtwebchannelexports.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qwebchannel.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWebChannel/qwebchannelglobal.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qtwebenginecore-config.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qtwebenginecoreglobal.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineclientcertificateselection.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginedownloadrequest.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebengineframe.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginepage.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginepermission.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineCore/qwebenginequotarequest.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/QWebEngineView \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/qtwebenginewidgetsglobal.h \
+  /home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/qwebengineview.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QWidget \
-  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qboxlayout.h \
-  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qframe.h \
-  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qgridlayout.h \
-  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qlabel.h \
-  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qlayout.h \
-  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qlayoutitem.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qsizepolicy.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtwidgets-config.h \
   /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtwidgetsexports.h \
@@ -311,6 +349,7 @@
   /usr/include/c++/14/ext/numeric_traits.h \
   /usr/include/c++/14/ext/string_conversions.h \
   /usr/include/c++/14/ext/type_traits.h \
+  /usr/include/c++/14/filesystem \
   /usr/include/c++/14/functional \
   /usr/include/c++/14/initializer_list \
   /usr/include/c++/14/iosfwd \
