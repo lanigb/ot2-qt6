@@ -477,16 +477,6 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qcalendar.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QDate \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QRect \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otcheckbox.cpp \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otcheckbox.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QCheckBox \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qcheckbox.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractbutton.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QHBoxLayout \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qboxlayout.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qlayout.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qlayoutitem.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qgridlayout.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otchoosedefaultpic.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otchoosedefaultpic.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QDialog \
@@ -499,11 +489,16 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QGroupBox \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qgroupbox.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QHBoxLayout \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qboxlayout.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qlayout.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qlayoutitem.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qgridlayout.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QLabel \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QLineEdit \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qlineedit.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QPushButton \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qpushbutton.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractbutton.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QVBoxLayout \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QWidget \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otecwizardpage1.cpp \
@@ -513,6 +508,7 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QLineEdit \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QPushButton \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QVBoxLayout \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QHBoxLayout \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QFileDialog \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qfiledialog.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/qdir.h \
@@ -551,6 +547,7 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../oteditpicdlg.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/include/ui_editpicdlgtemp.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QCheckBox \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qcheckbox.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QComboBox \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QDateEdit \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qdatetimeedit.h \
@@ -586,17 +583,6 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/Qt/6.11.1/gcc_64/include/QtSql/QSqlQuery \
  /home/alain/Qt/6.11.1/gcc_64/include/QtSql/qsqlquery.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QVariant \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_oteventnavwidget.cpp \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../oteventnavwidget.h \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otabstractnavwidget.h \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/include/ui_eventnavwidget.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QIcon \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QSpinBox \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QToolButton \
- /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtoolbutton.h \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_oteventsummary.cpp \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../oteventsummary.h \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otlistviewitem.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_oteventtable.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../oteventtable.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otabstracttableview.h \
@@ -677,9 +663,6 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otimportcollectionwizard.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otindexedaction.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otindexedaction.h \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otlinenavwidget.cpp \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otlinenavwidget.h \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/include/ui_linenavwidget.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otlistviewitem.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otlistviewitem.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otloadimagethread.cpp \
@@ -712,7 +695,12 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otmiscprefpane.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otnavwidget.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otnavwidget.h \
+ /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otabstractnavwidget.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/include/ui_navwidget.h \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QIcon \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QSpinBox \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QToolButton \
+ /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qtoolbutton.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otneweventdlg.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otneweventdlg.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/include/ui_neweventdlg.h \
@@ -740,10 +728,6 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpathprefpane.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otpathprefpane.h \
  /home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QGroupBox \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpicdisplay.cpp \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otpicdisplay.h \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpicsummary.cpp \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otpicsummary.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpicturelistwidget.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otpicturelistwidget.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpicturetable.cpp \
@@ -755,12 +739,8 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otpixlabelnodistort.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpotevent.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otpotevent.h \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpothistorytopwidget.cpp \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otpothistorytopwidget.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpothistoryview.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otpothistoryview.h \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpotsummary.cpp \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otpotsummary.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpottable.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otpottable.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_otpotview.cpp \
@@ -797,24 +777,8 @@ src/CMakeFiles/ot2.dir/ot2_autogen/mocs_compilation.cpp.o: \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../otstyletable.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_ottableview.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../ottableview.h \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_ottreehistorytopwidget.cpp \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../ottreehistorytopwidget.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QContextMenuEvent \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qevent.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qeventpoint.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qvector2d.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qvectornd.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpointingdevice.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qinputdevice.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qscreen.h \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QRect \
- /home/alain/Qt/6.11.1/gcc_64/include/QtCore/QSize \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/QTransform \
- /home/alain/Qt/6.11.1/gcc_64/include/QtGui/qscreen_platform.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_ottreehistoryview.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../ottreehistoryview.h \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_ottreesummary.cpp \
- /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../ottreesummary.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_ottreetable.cpp \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/../../ottreetable.h \
  /home/alain/devel/ot2-qt6/src/ot2_autogen/EWIEGA46WW/moc_ottreeview.cpp \

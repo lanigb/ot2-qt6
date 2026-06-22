@@ -1,0 +1,3916 @@
+@startuml
+class "Ui_dbPrefPane" as C_0011422998336337802205
+class C_0011422998336337802205 {
++retranslateUi(QWidget * dbPrefPane) : void
++setupUi(QWidget * dbPrefPane) : void
+__
++dbEdit : QLineEdit *
++fileButton : QPushButton *
++filePath : QLineEdit *
++hboxLayout : QHBoxLayout *
++hboxLayout1 : QHBoxLayout *
++hboxLayout2 : QHBoxLayout *
++hboxLayout3 : QHBoxLayout *
++hboxLayout4 : QHBoxLayout *
++horizontalLayout : QHBoxLayout *
++hostEdit : QLineEdit *
++label : QLabel *
++label_4 : QLabel *
++label_5 : QLabel *
++label_6 : QLabel *
++label_7 : QLabel *
++layoutWidget : QWidget *
++mySqlGroupBox : QGroupBox *
++passEdit : QLineEdit *
++sqliteGroupBox : QGroupBox *
++userEdit : QLineEdit *
++vboxLayout : QVBoxLayout *
++vboxLayout1 : QVBoxLayout *
++widget : QWidget *
+}
+class "Ui::dbPrefPane" as C_0009328657461621906466
+class C_0009328657461621906466 {
+__
+}
+class "Ui::editPicDlgTemp" as C_0010806237910344705720
+class C_0010806237910344705720 {
+__
+}
+class "Ui::newTreeDlg" as C_0002634238883684829196
+class C_0002634238883684829196 {
+__
+}
+class "Ui::newPicDlgTemp" as C_0010468705259160644878
+class C_0010468705259160644878 {
+__
+}
+class "Ui::newEventDlg" as C_0016497120481256524355
+class C_0016497120481256524355 {
+__
+}
+class "Ui::LineNavWidget" as C_0018412552491959889903
+class C_0018412552491959889903 {
+__
+}
+class "Ui::EventNavWidget" as C_0008682225388935642099
+class C_0008682225388935642099 {
+__
+}
+class "Ui::NavWidget" as C_0001580677659159015879
+class C_0001580677659159015879 {
+__
+}
+class "Ui::NewPotDlg" as C_0015861217937035982923
+class C_0015861217937035982923 {
+__
+}
+class "OTDbPrefPane" as C_0009451583687794418403
+class C_0009451583687794418403 {
++OTDbPrefPane(QWidget * parent = nullptr) : void
++~OTDbPrefPane() : void
+..
+#checkAllTables(QSqlDatabase & db, bool & hasSome) : bool
++checkAndInitDbStructure(QSqlDatabase & db) : void
+#checkTable(QSqlDatabase & db, QString name) : bool
++dbPrefStatus(bool status) : void
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++slotChooseFile() : void
++slotMySqlChoosen() : void
++slotSqliteChoosen() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++validateData() : bool
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTDbPrefPane::QPrivateSignal" as C_0016468950625080525105
+class C_0016468950625080525105 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTPathPrefPane" as C_0008078009395574185298
+class C_0008078009395574185298 {
++OTPathPrefPane(QWidget * parent = nullptr) : void
++~OTPathPrefPane() : void
+..
+#checkCanWrite(QString path, bool silent = false) : bool
++graphEditButtonClickedSlot() : void
++imButtonClickedSlot() : void
++incButtonClickedSlot() : void
++metaObject() const : const QMetaObject *
++outButtonClickedSlot() : void
++pathOk(bool ok) : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++thumbButtonClickedSlot() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++validateData() : bool
+__
++editImDirButton : QPushButton *
++editThumbDirButton : QPushButton *
++graphEdit : QLineEdit *
++graphEditButton : QPushButton *
++graphicEditorBox : QGroupBox *
++imDirEdit : QLineEdit *
++incDirBox : QGroupBox *
++incDirButton : QPushButton *
++incDirEdit : QLineEdit *
++outDirBox : QGroupBox *
++outDirButton : QPushButton *
++outDirEdit : QLineEdit *
+{static} +staticMetaObject : const QMetaObject
++thumbDirEdit : QLineEdit *
+}
+class "OTPathPrefPane::QPrivateSignal" as C_0017427881029590952467
+class C_0017427881029590952467 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTMiscPrefPane" as C_0000370148579343690405
+class C_0000370148579343690405 {
++OTMiscPrefPane(QWidget * parent) : void
++~OTMiscPrefPane() : void
+..
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++writePrefs() : void
+__
++m_LangBox : QComboBox *
++m_OrigLang : int
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTMiscPrefPane::QPrivateSignal" as C_0014191497855066854316
+class C_0014191497855066854316 {
++QPrivateSignal() constexpr = default : void
+__
+}
+enum "TSortTree" as C_0015811914139583831551
+enum C_0015811914139583831551 {
+kSortTreeByName
+kSortTreeBySpeciesLName
+kSortTreeBySpeciesCName
+kSortTreeByDate
+}
+enum "TSortEvent" as C_0018332378260059559429
+enum C_0018332378260059559429 {
+kSortEventByTreeName
+kSortEventBySpeciesLName
+kSortEventBySpeciesCName
+kSortEventByDate
+}
+enum "TSortPic" as C_0010242330096984524220
+enum C_0010242330096984524220 {
+kSortPicByTitle
+kSortPicByFileName
+kSortPicByRefName
+kSortPicByDate
+}
+enum "TSortPot" as C_0012250763917131286669
+enum C_0012250763917131286669 {
+kSortPotByName
+kSortPotByPotter
+kSortPotByDate
+}
+enum "TViewEvent" as C_0009570798188238296832
+enum C_0009570798188238296832 {
+kAllEvents
+kTodoEvents
+kDoneEvents
+kImminentEvents
+}
+enum "TPicType" as C_0017978967318331465470
+enum C_0017978967318331465470 {
+kUnknownPicType
+kTreePicType
+kPotPicType
+kSpeciesPicType
+kStylePicType
+kUserPicType
+kKokufuPicType
+kOtherPicType
+}
+enum "TViewPic" as C_0001771831211398338653
+enum C_0001771831211398338653 {
+kAllPics
+kTreePics
+kPotPics
+}
+enum "TViewPot" as C_0000177994245254854398
+enum C_0000177994245254854398 {
+kAllPots
+kFreePots
+kInUsePots
+}
+enum "TEventKind" as C_0007648900543117689542
+enum C_0007648900543117689542 {
+kPruning
+kStructuralPruning
+kPotting
+kLayering
+kPinching
+kGrafting
+kDisease
+kTreatment
+kFertilization
+kSale
+kGift
+kAccident
+kJinShari
+kWiring
+kDefoliation
+kDeath
+kOther
+}
+enum "TOriginType" as C_0003894040657754896645
+enum C_0003894040657754896645 {
+kOPurchase
+kOGift
+kOLayering
+kOYamadori
+kOCutting
+kOSeedling
+kODerivation
+kOOther
+}
+enum "TDbType" as C_0014766482429178674463
+enum C_0014766482429178674463 {
+kUndefined
+kSqlite
+kMySql
+}
+enum "THistoryFilter" as C_0010216401654439345177
+enum C_0010216401654439345177 {
+kFilterHistoryAll
+kFilterHistoryEvents
+kFilterHistoryPictures
+}
+enum "TRefreshListView" as C_0010266222083801651341
+enum C_0010266222083801651341 {
+kTreeView
+kPicView
+kEventView
+kPotView
+}
+enum "TWizPageState" as C_0011585549761316093340
+enum C_0011585549761316093340 {
+kStarting
+kRunning
+kFinished
+}
+class "OTTreePeriod" as C_0001780256766684419594
+class C_0001780256766684419594 {
+__
++end : QDate
++start : QDate
++treeId : int
+}
+class "sImInfo" as C_0005277146074089694875
+class C_0005277146074089694875 {
+__
++m_Orig : QImage
++m_Path : QString
++m_Resized : QImage
++m_Thumb : QImage
+}
+class "QList<OTTreePeriod>" as C_0014935846521745472642
+class C_0014935846521745472642 {
+__
+}
+class "OTUtils" as C_0015860526181207907120
+class C_0015860526181207907120 {
+-OTUtils() : void
+-~OTUtils() : void
+..
+{static} +buildTreeAncestors(QList<OTTreePeriod> & ancestors, int treeId) : void
+{static} +checkFreeFileName(QString name) : bool
+{static} +checkFreeTreeName(QString name) : bool
+{static} +cleanString(QString & s) : void
+{static} +generatePotEvent(int potId, int treeId, QString done_date) : void
+{static} +getCommonSpeciesOfTree(int treeId, QString & name) : void
+{static} +getEventTarget(int eventId) : int
+{static} +getEventTypeName(int type, QString & name) : void
+{static} +getFullSpeciesOfTree(int treeId, QString & name) : void
+{static} +getLastPotPic(int potId, QString & file_name) : void
+{static} +getLastTreePic(int treeId, QString & file_name) : int
+{static} +getLastTreePicId(int treeId) : int
+{static} +getLatinSpeciesOfTree(int treeId, QString & name) : void
+{static} +getMainWindow() : OTMainWindow *
+{static} +getOrigin(int oId, QString & name) : void
+{static} +getPicName(int picId) : QString
+{static} +getPicRefName(int picKind, int refId, QString & name) : void
+{static} +getPicTargetAndType(int picId, int & tId, TPicType & type) : void
+{static} +getPotName(int pId, QString & name) : void
+{static} +getPotShape(int sId, QString & name) : void
+{static} +getSpeciesCommonName(int spId, QString & name) : void
+{static} +getSpeciesFullName(int spId, QString & name) : void
+{static} +getSpeciesIdOfTree(int treeId) : int
+{static} +getSpeciesLatinName(int spId, QString & name) : void
+{static} +getStatusString(int sId, QString & name) : void
+{static} +getStyle(int stId, QString & name, bool withOtherLang = false) : void
+{static} +getTreeId(QString name) : int
+{static} +getTreeName(int myTreeId, QString & name) : void
+{static} +getTreeNum(int id) : int
+{static} +insertAllPotChoice(QComboBox * pBox) : void
+{static} +insertEventTypeChoice(QComboBox * pBox, bool forNavWidget = false) : void
+{static} +insertLangChoice(QComboBox * pBox) : void
+{static} +insertOriginTreeChoice(QComboBox * pBox) : void
+{static} +insertOriginTypeChoice(QComboBox * pBox) : void
+{static} +insertPhotoTypeChoice(QComboBox * pBox, bool mustChoose = false) : void
+{static} +insertPotChoice(QComboBox * pBox) : void
+{static} +insertShapeChoice(QComboBox * pBox) : void
+{static} +insertSpeciesChoice(QComboBox * pBox) : void
+{static} +insertStyleChoice(QComboBox * pBox) : void
+{static} +insertTreeType(QComboBox * pBox, bool fromStart = true) : void
+{static} +setLastCommit() : void
+{static} +updatePhotoList(QComboBox * pBox, int photoType) : void
+__
+{static} +choosenLang : QString
+{static} +coreNum : int
+{static} +dbConnected : bool
+{static} +dbName : QString
+{static} +dbPath : QString
+{static} +dbType : TDbType
+{static} +dbVersion : int
+{static} +eventAsc : bool
+{static} +eventKind : int
+{static} +eventNum : int
+{static} +eventSort : int
+{static} +eventStart : int
+{static} +eventType : int
+{static} +exportedDate : QDateTime
+{static} +graphicEditor : QString
+{static} +helpApps : bool
+{static} +hostName : QString
+{static} +imDir : QString
+{static} +lang : QString
+{static} +lastCommitted : QDateTime
+{static} +mainViewGeom : QRect
+{static} +password : QString
+{static} +pathPrefs : bool
+{static} +picAsc : bool
+{static} +picDisplayMaxHeight : int
+{static} +picIncDir : QString
+{static} +picNum : int
+{static} +picOutDir : QString
+{static} +picSort : int
+{static} +picStart : int
+{static} +picType : int
+{static} +potAsc : bool
+{static} +potNum : int
+{static} +potSort : int
+{static} +potStart : int
+{static} +potType : int
+{static} +prefVersion : int
+{static} +rSize1 : int
+{static} +rSize2 : int
+{static} +rSize3 : int
+{static} +rSize4 : int
+{static} +rSize5 : int
+{static} +rSize6 : int
+{static} +rwSize : int
+{static} +rwTolerance : int
+{static} +styleLang : QString
+{static} +thumbDir : QString
+{static} +topWidgetPicMaxHeight : int
+{static} +treeAsc : bool
+{static} +treeNum : int
+{static} +treeSort : int
+{static} +treeStart : int
+{static} +treeType : int
+{static} +useGraphicEditor : bool
+{static} +useIniFile : bool
+{static} +usePicIncDir : bool
+{static} +usePicOutDir : bool
+{static} +userName : QString
+}
+class "OTPrefDlg" as C_0007963803598862976328
+class C_0007963803598862976328 {
++OTPrefDlg(QWidget * parent = nullptr) : void
++~OTPrefDlg() : void
+..
++accept() : void
+#fillDbValues() : void
+#fillPathValues() : void
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#setupDbPane() : void
+#setupPathPane() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
++HSpace : QSpacerItem *
++cancelButton : QPushButton *
++dbPrefPane : OTDbPrefPane *
++layout1 : QHBoxLayout *
++miscPrefPane : OTMiscPrefPane *
++okButton : QPushButton *
++pathPrefPane : OTPathPrefPane *
++resizingPane : OTResizingPref *
+{static} +staticMetaObject : const QMetaObject
++tabWidget : QTabWidget *
+}
+class "OTPrefDlg::QPrivateSignal" as C_0003773062555160192066
+class C_0003773062555160192066 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTApplication" as C_0006580768245992385588
+class C_0006580768245992385588 {
++OTApplication(int argc, char ** argv) : void
++~OTApplication() : void
+..
++addBSTable() : bool
++addDutch() : bool
+#addDutchContent() : void
+#addDutchStructure() : void
++addSpanish() : bool
+#addSpanishContent() : void
+#addSpanishStructure() : void
+#checkAllTables(QSqlDatabase & db, bool & hasSome) : bool
++checkDbVersion() : void
+#checkTable(QSqlDatabase & db, QString name) : bool
++connectionChanged(bool) : void
++getDefaultDbConnexion() : QSqlDatabase
++loadTranslator() : void
++metaObject() const : const QMetaObject *
++openDefaultDatabase() : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++readSettings() : void
++setDefaultDbConnexion(QSqlDatabase db) : void
++showHelp(const QString & helpPage, const QString & anchor = QString()) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++writeSettings() : void
+__
+#defaultDb : QSqlDatabase
+#failedNumber : int
++otetsudaiqt : OTMainWindow *
+{static} +staticMetaObject : const QMetaObject
++tor : QTranslator *
+}
+class "OTApplication::QPrivateSignal" as C_0001641767934501346250
+class C_0001641767934501346250 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "QList<QSpinBox *>" as C_0000660388202866983644
+class C_0000660388202866983644 {
+__
+}
+class "OTResizingPref" as C_0005504080580630969842
+class C_0005504080580630969842 {
++OTResizingPref(QWidget * parent = nullptr) : void
++~OTResizingPref() : void
+..
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++sort() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
++m_DefaultExport : QSpinBox *
++m_DefautTolerance : QSpinBox *
++m_SpinList : QList<QSpinBox *>
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTResizingPref::QPrivateSignal" as C_0017721753373558216338
+class C_0017721753373558216338 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "QComboBox" as C_0005475568053934269922
+class C_0005475568053934269922 {
+__
+}
+class "QProcess" as C_0006285513791087927837
+class C_0006285513791087927837 {
+__
+}
+class "QHBoxLayout" as C_0006974586090322328594
+class C_0006974586090322328594 {
+__
+}
+class "QTabWidget" as C_0009629298219316237426
+class C_0009629298219316237426 {
+__
+}
+class "QTimer" as C_0009680095602480678080
+class C_0009680095602480678080 {
+__
+}
+class "QSpacerItem" as C_0010034673182737959987
+class C_0010034673182737959987 {
+__
+}
+class "QPushButton" as C_0012212393180388198131
+class C_0012212393180388198131 {
+__
+}
+class "OTMainWindow" as C_0012958471149463907653
+class C_0012958471149463907653 {
++OTMainWindow(QWidget * parent = nullptr, Qt::WindowFlags flags = = {}) : void
++~OTMainWindow() : void
+..
+-checkConfig() : void
++checkPrefs() : void
++closeCurrentTab(bool) : void
++closeCurrentTab() : void
++closeView(QWidget * w) : void
+#createHtmlFiles(QList<int> treeList, QString siteRoot, QString imgFile, bool useStyleSheet) : void
+#customEvent(QEvent * event) : void
++eventDisplayViewNewTab(int recordId) : void
+#exportPicturesForHtml(int picSize, QList<int> treeList, QString siteRoot) : void
++exportToRemovableMediaSlot() : void
++fileMenuShowSlot() : void
+#getTreeIdList() : QList<int>
+#handlePicEvent(OTPicEvent * e) : void
+#handlePotEvent(OTPotHEvent * e) : void
+#handleTreeEvent(OTTreeEvent * e) : void
+#handleTreeHistoryEvent(OTUpdateTreeHistoryEvent * e) : void
++importFromRemovableMediaSlot() : void
+-initActions() : void
+-initMenuBar() : void
++launchConfigWizard() : void
++metaObject() const : const QMetaObject *
++newEventSlot() : void
++newPictureSlot() : void
++newPotSlot() : void
++newSheetSlot() : void
++newTreeSlot() : void
++openSheetSlot(int sheetId) : void
++picFullSizeNewTab(int recordId) : void
++potHistoryNewTab(int recordId) : void
++potViewUpdateAfterPicUpdate(int treeId) : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++resizeAndExportPicture(int picId, bool useOriginal = true) : void
+#resizeEvent(QResizeEvent * event) : void
++runWizardSlot() : void
++setCurrentTabName(QString newName) : void
++setSheetMap(int sheetId, OTSheetWidget * w) : void
++slotAddSpecies() : void
++slotExportToHtml() : void
++slotFilePrint() : void
++slotFileQuit() : void
++slotMainPref() : void
++slotManageEventTypes() : void
++slotManagePhotoTypes() : void
++slotManagePotShapes() : void
++slotManageThumbnails() : void
++slotManageTreeStyles() : void
++slotManageTreeTypes() : void
++slotSeeAbout() : void
++slotSeeManual() : void
++tabChangedSlot(int) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++transmitEvent(QEvent * e) : void
++treeHistoryNewTab(int recordId) : void
+#updateCloseTabButton() : void
++updateEventTypes() : void
++updatePictureTypes() : void
++updateSheetList() : void
++updateTreeTypes() : void
+__
+-closeTab : QAction *
+-exportToHtml : QAction *
+-exportToRemovableMedia : QAction *
+-filePrint : QAction *
+-fileQuit : QAction *
+-fileToolbar : QToolBar *
+-helpAboutApp : QAction *
+-importFromRemovableMedia : QAction *
+-m_ConnectSettingsSeemOk : bool
+-m_EventDisplayViewList : QMultiMap<int,OTEventDisplayView *>
+-m_EventView : OTEventView *
+-m_HistoryList : QMultiMap<int,OTTreeHistoryView *>
+#m_NFixedTabs : int
+-m_PicView : OTPicView *
+-m_PicViewList : QMultiMap<int,OTFullSizePicView *>
+-m_PotView : OTPotView *
+-m_PotViewList : QMultiMap<int,OTPotHistoryView *>
+-m_SheetList : QMap<int,OTSheetWidget *>
+-m_SheetView : OTSheetList *
+#m_TabWidget : QTabWidget *
+-m_TreeView : OTTreeView *
+-mainPref : QAction *
+-manageEventTypes : QAction *
+-managePhotoTypes : QAction *
+-managePotShapes : QAction *
+-manageSpecies : QAction *
+-manageThumbnails : QAction *
+-manageTreeStyles : QAction *
+-manageTreeTypes : QAction *
+-newEvent : QAction *
+-newPicture : QAction *
+-newPot : QAction *
+-newSheet : QAction *
+-newTree : QAction *
+-pBotanicalDataMenu : QMenu *
+-pDatabaseMenu : QMenu *
+-pEditMenu : QMenu *
+-pFileMenu : QMenu *
+-pHelpMenu : QMenu *
+-pToolMenu : QMenu *
+-pViewMenu : QMenu *
+-pWindowMenu : QMenu *
+-runWizard : QAction *
+-seeAbout : QAction *
+-seeManual : QAction *
+{static} +staticMetaObject : const QMetaObject
+-viewStatusBar : QAction *
+-viewToolBar : QAction *
+-windowAction : QActionGroup *
+-windowCascade : QAction *
+-windowNewWindow : QAction *
+-windowTile : QAction *
+}
+class "QSpinBox" as C_0014221582055846323125
+class C_0014221582055846323125 {
+__
+}
+class "QTranslator" as C_0015579113509255719120
+class C_0015579113509255719120 {
+__
+}
+class "QList<QWidget *>" as C_0010626946153887841159
+class C_0010626946153887841159 {
+__
+}
+class "OTListViewItem" as C_0003719599131611608314
+class C_0003719599131611608314 {
++OTListViewItem(QWidget * parent, int recordId) : void
++~OTListViewItem() : void
+..
+#checkBeginRow(int col) : QString
+#checkEndRow(int & col, int colNum) : QString
++exportToHtml(QString imDir, QPrinter * pr = 0) : QString
+#fillValues() : void
+#finishRow(int col, int colNum) : QString
++getRecordId() : int
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#readText(QWidget * w) : QString
++reload() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++update() : void
+__
+#m_LabelList : QList<QWidget *>
+#m_RecordId : int
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTListViewItem::QPrivateSignal" as C_0008038693502935191652
+class C_0008038693502935191652 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTPixLabelNoDistort" as C_0008878619518514402920
+class C_0008878619518514402920 {
++OTPixLabelNoDistort(QWidget * parent = 0) : void
++~OTPixLabelNoDistort() : void
+..
++getPicSize() : QSize
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#resizeEvent(QResizeEvent * event) : void
+#resizeLabel() : void
++setPixmap(const QPixmap &) : void
++setText(const QString &) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_Label : QLabel *
+#m_PixHeight : int
+#m_PixWidth : int
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTPixLabelNoDistort::QPrivateSignal" as C_0006071305055877924327
+class C_0006071305055877924327 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTPicSummary" as C_0007032637327632411314
+class C_0007032637327632411314 {
++OTPicSummary(QWidget * parent, int recordId, TSortPic sort) : void
++~OTPicSummary() : void
+..
+#contextMenuEvent(QContextMenuEvent * e) : void
++deletePicSlot() : void
++editPicSlot() : void
+#fillValues() : void
++metaObject() const : const QMetaObject *
+#mouseDoubleClickEvent(QMouseEvent * event) : void
++picFullSizeSig(int value) : void
++picFullSizeSlot() : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++resizePicSlot() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#deletePic : QAction *
+#editPic : QAction *
+#m_Date : QLabel *
+#m_Layout : QGridLayout *
+#m_PicLabel : OTPixLabelNoDistort *
+#m_Title : QLabel *
+#picFullSize : QAction *
+#resizePic : QAction *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTPicSummary::QPrivateSignal" as C_0014206086112239898421
+class C_0014206086112239898421 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "Ui_editPicDlgTemp" as C_0013025243795687575815
+class C_0013025243795687575815 {
++retranslateUi(QDialog * editPicDlgTemp) : void
++setupUi(QDialog * editPicDlgTemp) : void
+__
++Type : QLabel *
++acceptButton : QPushButton *
++buttonGroup : QGroupBox *
++cancelButton : QPushButton *
++checkBox : QCheckBox *
++chooseFileButton : QPushButton *
++dateEdit : QDateEdit *
++filenameEdit : QLineEdit *
++filenameLabel : QLabel *
++gridLayout : QGridLayout *
++gridLayout1 : QGridLayout *
++hboxLayout : QHBoxLayout *
++hboxLayout1 : QHBoxLayout *
++layoutWidget : QWidget *
++noResizeButton : QRadioButton *
++noteEdit : QTextEdit *
++picLabel : OTPixLabelNoDistort *
++referenceBox : QComboBox *
++referenceLabel : QLabel *
++resize3Button : QRadioButton *
++resize4Button : QRadioButton *
++resize5Button : QRadioButton *
++resize6Button : QRadioButton *
++resize8Button : QRadioButton *
++spacerItem : QSpacerItem *
++textLabel23 : QLabel *
++textLabel27 : QLabel *
++titleEdit : QLineEdit *
++titleLabel : QLabel *
++typeBox : QComboBox *
+}
+class "QList<QString>" as C_0008375322064658753815
+class C_0008375322064658753815 {
+__
+}
+class "QList<OTNewPicBox *>" as C_0000954893008049710980
+class C_0000954893008049710980 {
+__
+}
+class "QList<sImInfo>" as C_0016445425584835902696
+class C_0016445425584835902696 {
+__
+}
+class "OTPictureListWidget" as C_0009202350559911312056
+class C_0009202350559911312056 {
++OTPictureListWidget(QWidget * parent = 0) : void
++~OTPictureListWidget() : void
+..
++addPictureList(QStringList & picList) : void
++allTitleSet() : bool
++canSetDefault(bool state) : void
++checkBoxClicked(OTNewPicBox * sender) : void
++commitOnePicture(int picIndex, QString date, int type, int ref, int resize) : void
++commitPictures(QDate date, int type, int ref, int resize) : void
+#computeResize(int resize) : int
++fileCommitted(QString fileName) : void
++fileNameList() : QStringList
++hasPicture() : bool
++init() : void
++metaObject() const : const QMetaObject *
++oneTitleChanged() : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++removePicBox(OTNewPicBox * box) : void
++slotTitleChanged() : void
++slotUpdatePicInfo(sImInfo info) : void
++thumbResizingEnded() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_Bg : QWidget *
+#m_InitialSize : int
+#m_Layout : QHBoxLayout *
+#m_PicInfo : QList<sImInfo>
+#m_Wait : bool
+#m_WidgetList : QList<OTNewPicBox *>
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTPictureListWidget::QPrivateSignal" as C_0015090062110488474095
+class C_0015090062110488474095 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTEditPicDlg" as C_0017010118801115997448
+class C_0017010118801115997448 {
++OTEditPicDlg(int picId, QWidget * parent = 0) : void
++~OTEditPicDlg() : void
+..
++accept() : void
++canAcceptSlot() : void
++checkTypeSlot() : void
++execAndProceed() : int
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_CheckedButton : int
+#m_FileOk : bool
+#m_PicId : int
+#m_PicType : int
+#m_RefItem : int
+#m_WasDefault : bool
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTEditPicDlg::QPrivateSignal" as C_0017065053219223391001
+class C_0017065053219223391001 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTPicEvent" as C_0018177727117847201049
+class C_0018177727117847201049 {
++OTPicEvent(int picId, int tId, TPicType picType, Type type = (Type)1000) : void
++~OTPicEvent() : void
+..
++picId() : int
++picType() : TPicType
++targetId() : int
+__
+#m_PicId : int
+#m_TargetId : int
+#m_Type : TPicType
+}
+class "OTPicUpdateEvent" as C_0004472035223809755006
+class C_0004472035223809755006 {
++OTPicUpdateEvent(int picId, int tId, TPicType type) : void
++~OTPicUpdateEvent() : void
+__
+}
+class "OTPicDeleteEvent" as C_0000397989916448964743
+class C_0000397989916448964743 {
++OTPicDeleteEvent(int picId, int tId, TPicType type) : void
++~OTPicDeleteEvent() : void
+__
+}
+class "OTPicAddEvent" as C_0008464288436836286715
+class C_0008464288436836286715 {
++OTPicAddEvent(int picNum, int picId, int tId, TPicType picType) : void
++~OTPicAddEvent() : void
+..
++picNum() : int
+__
+#m_PicNum : int
+}
+class "QFlags<Qt::WindowType>" as C_0002296006664540731606
+class C_0002296006664540731606 {
+__
+}
+class "QList<int>" as C_0013668956055875038006
+class C_0013668956055875038006 {
+__
+}
+class "QMap<int,OTSheetWidget *>" as C_0003062517925712468997
+class C_0003062517925712468997 {
+__
+}
+class "QMultiMap<int,OTTreeHistoryView *>" as C_0010116575595255967387
+class C_0010116575595255967387 {
+__
+}
+class "QMultiMap<int,OTPotHistoryView *>" as C_0008291543517836957097
+class C_0008291543517836957097 {
+__
+}
+class "QMultiMap<int,OTFullSizePicView *>" as C_0013042419497094779835
+class C_0013042419497094779835 {
+__
+}
+class "QMultiMap<int,OTEventDisplayView *>" as C_0016570665533959472086
+class C_0016570665533959472086 {
+__
+}
+class "OTMainWindow::QPrivateSignal" as C_0005037910789826231111
+class C_0005037910789826231111 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "fileException" as C_0013964469147854302583
+class C_0013964469147854302583 {
+__
+}
+class "localInstallationFolderErr" as C_0004156824251912383828
+class C_0004156824251912383828 {
+__
+}
+class "userCancel" as C_0012866080820498166620
+class C_0012866080820498166620 {
+__
+}
+class "OTDbErr" as C_0017420900719185101456
+class C_0017420900719185101456 {
+__
+}
+class "OTDbCorruptedErr" as C_0009847347032682084271
+class C_0009847347032682084271 {
+__
+}
+class "OTDbCantOpenErr" as C_0013504131389858299036
+class C_0013504131389858299036 {
+__
+}
+class "OTDbCantInitErr" as C_0016158196824692371945
+class C_0016158196824692371945 {
+__
+}
+class "OTNoDbPathErr" as C_0014969440808092568767
+class C_0014969440808092568767 {
+__
+}
+class "OTDbMoreRecent" as C_0002004366938829823781
+class C_0002004366938829823781 {
+__
+}
+class "OTIncompatibleDb" as C_0000919905861666939686
+class C_0000919905861666939686 {
+__
+}
+class "OTCantUpdateDb" as C_0016265221647417590720
+class C_0016265221647417590720 {
+__
+}
+class "OTUnknowDbErr" as C_0000886459692581969616
+class C_0000886459692581969616 {
+__
+}
+class "OTDbHasOtherTablesErr" as C_0007105829355455201894
+class C_0007105829355455201894 {
+__
+}
+class "OTDbEmptyErr" as C_0012634317110531270299
+class C_0012634317110531270299 {
+__
+}
+class "OTDbFailedQueryErr" as C_0008750757185391809278
+class C_0008750757185391809278 {
+__
+}
+class "OTEventView" as C_0000729637592070777958
+class C_0000729637592070777958 {
++OTEventView(QWidget * parent = nullptr) : void
++~OTEventView() : void
+..
+#buildCardHtml(const QSqlQuery & q) : QString
++canPrint() : bool
+#getQuerySentence() : QString
++metaObject() const : const QMetaObject *
++newRecordSlot() : void
+-onCloseEvent(int id) : void
+-onDelete(int id) : void
+-onEdit(int id) : void
+-onOpenTab(int id) : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#setupNavWidget() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTResizerObject" as C_0003499465546831980885
+class C_0003499465546831980885 {
++OTResizerObject(int newW, int newH, bool fast, QObject * parent) : void
++~OTResizerObject() : void
+..
++addImages(QList<sImInfo> * list) : void
++addPath(QString newPath) : void
++finished() : void
++getPicInfoList() : QList<sImInfo> *
++metaObject() const : const QMetaObject *
++oneLoadingThreadEnded() : void
++oneResizingThreadEnded() : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++startLoad() : void
++startResize() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_Fast : bool
+#m_FinishedTNum : int
+#m_IncomingPix : QList<QImage>
+#m_Mut : QMutex
+#m_NewH : int
+#m_NewW : int
+#m_NextTIndex : int
+#m_PathList : QStringList
+#m_PicInfoList : QList<sImInfo>
+#m_ResizedPix : QList<QImage>
+#m_RunningTNum : int
+#m_ThreadList : QList<QThread *>
+#m_ThreadNum : int
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTTreeHistoryView" as C_0005027723118120207495
+class C_0005027723118120207495 {
++OTTreeHistoryView(int treeId, QWidget * parent = nullptr) : void
++~OTTreeHistoryView() : void
+..
+-buildHtml() : QString
++buildNavWidget() : void
+-buildTimelineSection() : QString
+-buildTreeInfoSection() : QString
++canPrint() : bool
++dbChangedSlot(bool status) : void
++getRecordId() : int
+-getWhereClause1() : QString
+-getWhereClause2() : QString
+-htmlFooter() : QString
+-htmlHeader() : QString
++loadPage() : void
++metaObject() const : const QMetaObject *
+-onEditTree() : void
+-onNewEvent() : void
+-onNewPicture() : void
+-onPicFullSize(int picId) : void
++picFullSizeNewTabSig(int picId) : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+-m_Bridge : OTTreeHistoryBridge *
+-m_Channel : QWebChannel *
+-m_FilterBox : QComboBox *
+-m_FilterIndex : int
+-m_RecordId : int
+-m_TempFile : QTemporaryFile *
+-m_TreeAncestors : QList<OTTreePeriod>
+-m_WebView : QWebEngineView *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTPotView" as C_0006761561849560241525
+class C_0006761561849560241525 {
++OTPotView(QWidget * parent = nullptr) : void
++~OTPotView() : void
+..
+#buildCardHtml(const QSqlQuery & q) : QString
+#getQuerySentence() : QString
++metaObject() const : const QMetaObject *
++newRecordSlot() : void
+-onAddPic(int id) : void
+-onDelete(int id) : void
+-onEdit(int id) : void
+-onOpenTab(int id) : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#setupNavWidget() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTPotHEvent" as C_0006957544931699730721
+class C_0006957544931699730721 {
++OTPotHEvent(int potId, Type type = (Type)1030) : void
++~OTPotHEvent() : void
+..
++potId() : int
+__
+#m_PotId : int
+}
+class "OTTreeEvent" as C_0007040132032702260322
+class C_0007040132032702260322 {
++OTTreeEvent(int treeId, Type type = (Type)1020) : void
++~OTTreeEvent() : void
+..
++treeId() : int
+__
+#m_TreeId : int
+}
+abstract "OTHtmlListView" as C_0010211106738536759057
+abstract C_0010211106738536759057 {
++OTHtmlListView(QWidget * parent = nullptr) : void
++~OTHtmlListView() : void
+..
+{abstract} #buildCardHtml(const QSqlQuery & q) = 0 : QString
+#buildFullHtml() : QString
++buildNavWidget() : void
++canPrint() : bool
++dbChangedSlot(bool) : void
+{abstract} #getQuerySentence() = 0 : QString
+#htmlFooter() : QString
+#htmlHeader() : QString
++loadPage() : void
++metaObject() const : const QMetaObject *
++newRecordSlot() : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++reinitNavWidget() : void
+{abstract} #setupNavWidget() = 0 : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_Bridge : OTListBridge *
+#m_Channel : QWebChannel *
+#m_NavWidget : OTSimpleNavWidget *
+#m_NewButton : QPushButton *
+#m_TempFile : QTemporaryFile *
+#m_WebView : QWebEngineView *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTPicView" as C_0010759746971638331437
+class C_0010759746971638331437 {
++OTPicView(QWidget * parent = nullptr) : void
++~OTPicView() : void
+..
+#buildCardHtml(const QSqlQuery & q) : QString
+#getQuerySentence() : QString
++metaObject() const : const QMetaObject *
++newRecordSlot() : void
+-onDelete(int id) : void
+-onEdit(int id) : void
+-onOpenTab(int id) : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#setupNavWidget() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTSheetWidget" as C_0011470310723418464941
+class C_0011470310723418464941 {
++OTSheetWidget(QWidget * parent = 0) : void
++OTSheetWidget(int id, QWidget * parent = 0) : void
++~OTSheetWidget() : void
+..
++canPrint() : bool
++deleteSlot() : void
++doPrint() : void
++exportSlot() : void
+#exportToHtml(int width = 800) : QString
++getOldSpeciesId() : int
++getSheetId() : int
++getSpeciesId() : int
++htmlExportSlot() : void
++importSlot() : void
++init() : void
+#initMenuActions() : void
+#initSpeciesActions(QMenu * menu, QString genus) : void
+#initVarietyActions(QMenu * menu, QString genus, QString species) : void
+#makeConnections() : void
+#manageSpecies(QString genus, QString species, QString variety, QString common) : void
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#read(QFile * file) : void
+#resizeEvent(QResizeEvent * event) : void
++revertSlot() : void
++setDirtySlot() : void
++setSheetMap(int sheetId, OTSheetWidget * w) : void
++setSpeciesSlot(int id) : void
+#setValues() : void
+#setupUi() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+#tryReadBudSheet(QString s) : bool
+#updateButtons() : void
++updateSheetMap(int sheetId, OTSheetWidget * w) : void
++validSlot() : void
+#write(QFile * file) : void
+__
+#m_Bg : QWidget *
+#m_Care : QTextEdit *
+#m_ChooseSpecies : QPushButton *
+#m_CommonName : QLineEdit *
+#m_CreationDate : QDateEdit *
+#m_Delete : QPushButton *
+#m_Dirty : bool
+#m_Esthetics : QTextEdit *
+#m_Export : QPushButton *
+#m_Generalities : QTextEdit *
+#m_Genus : QLineEdit *
+#m_Import : QPushButton *
+#m_Line : QFrame *
+#m_Menu : QMenu *
+#m_Misc : QTextEdit *
+#m_ModifDate : QDateEdit *
+#m_New : bool
+#m_OldSpeciesId : int
+#m_Phyto : QTextEdit *
+#m_Propagation : QTextEdit *
+#m_Revert : QPushButton *
+#m_SheetId : int
+#m_Species : QLineEdit *
+#m_SpeciesId : int
+#m_USDA : QSpinBox *
+#m_Valid : QPushButton *
+#m_Variety : QLineEdit *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTSheetList" as C_0013912967443304849519
+class C_0013912967443304849519 {
++OTSheetList(QWidget * parent = 0) : void
++~OTSheetList() : void
+..
++dbChangedSlot(bool status) : void
++itemDoubleClicked() : void
++load() : void
++makeConnections(OTMainWindow * w) : void
++metaObject() const : const QMetaObject *
++openSheet(int sheetId) : void
++openSheet(QList<int> idList) : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_ListBox : QListWidget *
+#m_NewButton : QPushButton *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTTreeView" as C_0014111134969277286202
+class C_0014111134969277286202 {
++OTTreeView(QWidget * parent = nullptr) : void
++~OTTreeView() : void
+..
+#buildCardHtml(const QSqlQuery & q) : QString
++canPrint() : bool
+#getQuerySentence() : QString
++metaObject() const : const QMetaObject *
++newRecordSlot() : void
+-onAddEvent(int id) : void
+-onAddPic(int id) : void
+-onDelete(int id) : void
+-onEdit(int id) : void
+-onOpenTab(int id) : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++reinitNavWidget() : void
+#setupNavWidget() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTUpdateTreeHistoryEvent" as C_0014141279037224326540
+class C_0014141279037224326540 {
++OTUpdateTreeHistoryEvent(int eventId, int treeId, Type type = (Type)1010) : void
++~OTUpdateTreeHistoryEvent() : void
+..
++eventId() : int
++treeId() : int
+__
+#m_EventId : int
+#m_TreeId : int
+}
+class "OTNewPicBox" as C_0014166757705599443785
+class C_0014166757705599443785 {
++OTNewPicBox(QString path, TPicType type = kUnknownPicType, QWidget * parent = 0) : void
++~OTNewPicBox() : void
+..
++boxClicked(OTNewPicBox * sender) : void
+#contextMenuEvent(QContextMenuEvent * e) : void
++deleteMe(OTNewPicBox *) : void
++isDefault() : bool
++metaObject() const : const QMetaObject *
++notes() : QString
++picFileChanged(sImInfo) : void
++pixPath() : QString
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++setPixmap(QImage img) : void
++showDefault(bool state) : void
++slotCheckBoxClicked() : void
++slotEditPic() : void
++slotFileChanged(QString s) : void
++slotRemovePic() : void
++slotSetDefault() : void
++slotTitleChanged() : void
++timerSlot() : void
++title() : QString
++titleChanged() : void
++titleSet() : bool
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++updateCheckbox(OTNewPicBox * box) : void
+__
+#m_Box : QCheckBox *
+#m_EditPic : QAction *
+#m_FileSize : qint64
+#m_Notes : QTextEdit *
+#m_PixLabel : OTPixLabelNoDistort *
+#m_PixPath : QString
+#m_RemovePic : QAction *
+#m_SetDefault : QLabel *
+#m_Timer : QTimer *
+#m_Title : QLineEdit *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTECWizardPage2" as C_0014200603026059428073
+class C_0014200603026059428073 {
++OTECWizardPage2(QWidget * parent = nullptr) : void
++~OTECWizardPage2() : void
+..
+#copyFolderContent(QString dirPath, QString siteRoot, QString msg) : void
+#createRunFolderForRmMedia(QString siteRoot) : void
+#customEvent(QEvent * e) : void
+#exportDbForRmMedia(QString siteRoot) : void
+#exportIniFileForRmMedia(QString siteRoot) : void
+#exportPictureForRmMedia(QString siteRoot) : void
++getState() : TWizPageState
++initializePage() : void
++isComplete() const : bool
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#recursifCopyFolderContent(QString dirPath, QString localRoot) : void
+#rollBack() : void
++stop() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_Bar : QProgressBar *
+#m_Cancel : bool
+#m_DirList : QStringList
+#m_FileList : QStringList
+#m_Messages : QLabel *
+#m_State : TWizPageState
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTFullSizePicView" as C_0016990698768142099276
+class C_0016990698768142099276 {
++OTFullSizePicView(int recordId, QWidget * parent = nullptr) : void
++~OTFullSizePicView() : void
+..
+-buildHtml() : QString
++getRecordId() : int
+-loadPage() : void
++metaObject() const : const QMetaObject *
++picDelSlot() : void
++picEditSlot() : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++update() : void
+__
+-m_Bridge : OTFullSizeBridge *
+-m_Channel : QWebChannel *
+-m_RecordId : int
+-m_TempFile : QTemporaryFile *
+-m_WebView : QWebEngineView *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTEventDisplayView" as C_0017179776166332407599
+class C_0017179776166332407599 {
++OTEventDisplayView(int recordId, QWidget * parent = nullptr) : void
++~OTEventDisplayView() : void
+..
+#contextMenuEvent(QContextMenuEvent * e) : void
++eventDelSlot() : void
++eventEditSlot() : void
++fillValues() : void
++getRecordId() : int
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#box : QVBoxLayout *
+#delEvent : QAction *
+#doneL : QLabel *
+#editEvent : QAction *
+#m_RecordId : int
+#notesL : QLabel *
+#plannedL : QLabel *
+#potL : QLabel *
+{static} +staticMetaObject : const QMetaObject
+#treeL : QLabel *
+#typeL : QLabel *
+}
+class "OTPotHistoryView" as C_0017614140950615161771
+class C_0017614140950615161771 {
++OTPotHistoryView(int recordId, QWidget * parent = nullptr) : void
++~OTPotHistoryView() : void
+..
+-buildHtml() : QString
++buildNavWidget() : void
+-buildPotInfoSection() : QString
+-buildTimelineSection() : QString
++canPrint() : bool
++dbChangedSlot(bool status) : void
++getRecordId() : int
+-getWhereClause1() : QString
+-getWhereClause2() : QString
+-htmlFooter() : QString
+-htmlHeader() : QString
++loadPage() : void
++metaObject() const : const QMetaObject *
+-onEditPot() : void
+-onNewPicture() : void
+-onOpenTreeHistory(int treeId) : void
+-onPicFullSize(int picId) : void
++picFullSizeNewTabSig(int picId) : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++treeHistoryNewTabSig(int treeId) : void
+__
+-m_Bridge : OTPotHistoryBridge *
+-m_Channel : QWebChannel *
+-m_FilterBox : QComboBox *
+-m_FilterIndex : int
+-m_RecordId : int
+-m_TempFile : QTemporaryFile *
+-m_WebView : QWebEngineView *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTIndexedListItem" as C_0008339636034623410763
+class C_0008339636034623410763 {
++OTIndexedListItem(int index, QListWidget * listbox, const QString & text = QString()) : void
++~OTIndexedListItem() : void
+..
++getIndex() : const int
+__
+#m_Index : int
+}
+class "OTResizingThread" as C_0004895890599096668249
+class C_0004895890599096668249 {
++OTResizingThread(QObject * parent) : void
++OTResizingThread(sImInfo info, int newW, int newH, bool fast, QObject * parent) : void
++~OTResizingThread() : void
+..
++init(sImInfo info, int newW, int newH, bool fast, bool mkThumb) : void
+#run() : void
+__
+#m_Fast : bool
++m_Info : sImInfo
+#m_MakeThumb : bool
+#m_NewH : int
+#m_NewW : int
+}
+class "OTImageProvider" as C_0013050807480610167359
+class C_0013050807480610167359 {
++OTImageProvider(QObject * parent = nullptr) : void
+..
+{static} -guessMime(const QString & fname) : QString
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} -readFile(const QString & path) : QByteArray
+{static} -readPicFromDb(int photoId, bool thumb, QString & mimeType) : QByteArray
++requestStarted(QWebEngineUrlRequestJob * job) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTImageProvider::QPrivateSignal" as C_0011620924457700486779
+class C_0011620924457700486779 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTRegisterImageScheme_ctor_function_ctor_class_" as C_0005222464926279406766
+class C_0005222464926279406766 {
++OTRegisterImageScheme_ctor_function_ctor_class_() : void
+__
+}
+class "QList<QList<QString>>" as C_0007125984117351360434
+class C_0007125984117351360434 {
+__
+}
+class "OTAbstractTableView" as C_0017364251888537349916
+class C_0017364251888537349916 {
++OTAbstractTableView(int fieldNum, QWidget * parent) : void
++~OTAbstractTableView() : void
+..
++addRow() : void
+#canDeleteSentence(int id) : QString
++commitChanges() : bool
+#countString() : QString
++countTotalResults() : int
+#deleteSentence(int row) : QString
++dispatchEventSlot(int, int) : void
+#emptyFirstCellString() : QString
+#fillContent() : void
++init() : void
+#insertNewRow(int row) : void
+#insertSentence(int row) : QString
++metaObject() const : const QMetaObject *
+#minId() : int
++noEmptyFirstCell() : bool
+#prepareCommit() : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#selectRowString() : QString
+#setHeaders() : void
+#setupUi() : void
+#toolTipStr() : QString
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+#updateGUI() : void
+#updateOldRow(int row) : void
+#updateSentence(int row) : QString
+__
+#m_Bg : QTableWidget *
+#m_FieldNum : int
+#m_InitialContent : QList<QStringList>
+#m_NewRowNum : int
+#m_OldRowNum : int
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTAbstractTableView::QPrivateSignal" as C_0017367641787941851338
+class C_0017367641787941851338 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTImportCollectionWizard" as C_0014274818453132985732
+class C_0014274818453132985732 {
++OTImportCollectionWizard(QWidget * parent = nullptr) : void
++~OTImportCollectionWizard() : void
+..
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++reject() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_Page2 : OTICWizardPage2 *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTImportCollectionWizard::QPrivateSignal" as C_0012500840998947032328
+class C_0012500840998947032328 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTICWizardPage1" as C_0013737901211536281603
+class C_0013737901211536281603 {
++OTICWizardPage1(QWidget * parent = nullptr) : void
++~OTICWizardPage1() : void
+..
++chooseLocationSlot() : void
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++validatePage() : bool
+__
+#pathEdit : QLineEdit *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTICWizardPage1::QPrivateSignal" as C_0011296757296837601037
+class C_0011296757296837601037 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTIDummyEvent" as C_0006718685388962082156
+class C_0006718685388962082156 {
++OTIDummyEvent() : void
++~OTIDummyEvent() : void
+__
+}
+class "sMovedFile" as C_0006004936777324672519
+class C_0006004936777324672519 {
+__
++m_NewName : QString
++m_OldName : QString
+}
+class "QList<sMovedFile>" as C_0003711719913152744756
+class C_0003711719913152744756 {
+__
+}
+class "OTICWizardPage2" as C_0016180000301601061445
+class C_0016180000301601061445 {
++OTICWizardPage2(QWidget * parent = nullptr) : void
++~OTICWizardPage2() : void
+..
+#allInOneFolder() : bool
+#backupCollection() : void
+#backupFile(QString path) : void
+#backupFolder(QString path) : void
+#copyCollection() : void
+#copyFolderContent(QString sourceDir, QString targetDir, QString msg) : void
+#customEvent(QEvent * e) : void
++getState() : TWizPageState
++initializePage() : void
++isComplete() const : bool
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#rollBack() : void
++stop() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_AllInOne : bool
+#m_Bar : QProgressBar *
+#m_Cancel : bool
+#m_Messages : QLabel *
+#m_MovedDir : QList<sMovedFile>
+#m_MovedFile : QList<sMovedFile>
+#m_RemoveDirList : QStringList
+#m_RemoveFileList : QStringList
+#m_State : TWizPageState
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTICWizardPage2::QPrivateSignal" as C_0005042727889828814821
+class C_0005042727889828814821 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTTreeHistoryBridge" as C_0007275702324297566827
+class C_0007275702324297566827 {
++OTTreeHistoryBridge(QObject * parent = nullptr) : void
+..
++editTree() : void
++editTreeRequested() : void
++metaObject() const : const QMetaObject *
++newEvent() : void
++newEventRequested() : void
++newPicture() : void
++newPictureRequested() : void
++picFullSize(int picId) : void
++picFullSizeRequested(int picId) : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTTreeHistoryBridge::QPrivateSignal" as C_0005969613272439915175
+class C_0005969613272439915175 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTTreeHistoryView::QPrivateSignal" as C_0000733467871831687960
+class C_0000733467871831687960 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "Ui_newTreeDlg" as C_0014642538272382316285
+class C_0014642538272382316285 {
++retranslateUi(QDialog * newTreeDlg) : void
++setupUi(QDialog * newTreeDlg) : void
+__
++Type : QLabel *
++acceptButton : QPushButton *
++ageSpin : QSpinBox *
++cancelButton : QPushButton *
++choosePicture : QPushButton *
++dateEdit : QDateEdit *
++gridLayout : QGridLayout *
++gridLayout1 : QGridLayout *
++gridLayout2 : QGridLayout *
++groupBox1 : QGroupBox *
++hboxLayout : QHBoxLayout *
++layoutWidget : QWidget *
++layoutWidget_2 : QWidget *
++layoutWidget_3 : QWidget *
++layoutWidget_4 : QWidget *
++layoutWidget_5 : QWidget *
++nameEdit : QLineEdit *
++noteEdit : QTextEdit *
++numberSpin : QSpinBox *
++originBox : QComboBox *
++originTreeBox : QComboBox *
++originTreeLabel : QLabel *
++placeEdit : QLineEdit *
++priceSpin : QSpinBox *
++saleEdit : QLineEdit *
++spacerItem : QSpacerItem *
++spacerItem1 : QSpacerItem *
++spacerItem2 : QSpacerItem *
++spacerItem3 : QSpacerItem *
++spacerItem4 : QSpacerItem *
++spacerItem5 : QSpacerItem *
++spacerItem6 : QSpacerItem *
++speciesBox : QComboBox *
++styleBox : QComboBox *
++textLabel16 : QLabel *
++textLabel17 : QLabel *
++textLabel17_2 : QLabel *
++textLabel18 : QLabel *
++textLabel19 : QLabel *
++textLabel21 : QLabel *
++textLabel22 : QLabel *
++textLabel23 : QLabel *
++textLabel24 : QLabel *
++textLabel25 : QLabel *
++textLabel27 : QLabel *
++treePic : OTPixLabelNoDistort *
++treeType : QComboBox *
++vboxLayout : QVBoxLayout *
++widget : QWidget *
++widget_2 : QWidget *
++widget_3 : QWidget *
++widget_4 : QWidget *
++widget_5 : QWidget *
++widget_6 : QWidget *
++widget_7 : QWidget *
++widget_8 : QWidget *
+}
+class "OTNewTreeDlg" as C_0001327316342953649494
+class C_0001327316342953649494 {
++OTNewTreeDlg(OperMode mode = NewTree, QWidget * parent = 0) : void
++OTNewTreeDlg(int treeId, OperMode mode = EditTree, QWidget * parent = 0) : void
++~OTNewTreeDlg() : void
+..
+#checkAcceptButton() : void
++checkDateSlot() : void
++checkNameSlot() : void
++checkOriginSlot() : void
++checkOriginTreeSlot() : void
++checkSpeciesSlot() : void
++checkStyleSlot() : void
++checkTypeSlot() : void
++choosePicSlot() : void
+#disableEditing() : void
++execAndProceed() : int
+-init() : void
++metaObject() const : const QMetaObject *
++openPicWithFinderSlot() : void
++picContextMenuSlot(const QPoint & globalPos) : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++reactToOriginSlot() : void
++revealPicInFinderSlot() : void
+#setEditValues() : void
+-setShowPic(int photoId) : void
+#setUpComboBoxes() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_BgRed : bool
+#m_CanHaveOriginTree : bool
++m_DefaultPic : int
+#m_Mode : OperMode
+#m_NameOk : bool
+#m_OriginTreeOk : bool
+#m_PicModified : bool
++m_ShowPic : int
+#m_SpeciesOk : bool
+#m_TreeId : int
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTNewTreeDlg::QPrivateSignal" as C_0010781029884372852766
+class C_0010781029884372852766 {
++QPrivateSignal() constexpr = default : void
+__
+}
+enum "OTNewTreeDlg::OperMode" as C_0009930239730765920299
+enum C_0009930239730765920299 {
+NewTree
+EditTree
+DeleteTree
+SearchTree
+}
+class "Ui_newPicDlgTemp" as C_0008513582856838822975
+class C_0008513582856838822975 {
++retranslateUi(QDialog * newPicDlgTemp) : void
++setupUi(QDialog * newPicDlgTemp) : void
+__
++Type : QLabel *
++acceptButton : QPushButton *
++buttonGroup : QGroupBox *
++cancelButton : QPushButton *
++chooseFileButton : QPushButton *
++dateEdit : QDateEdit *
++gridLayout : QGridLayout *
++gridLayout1 : QGridLayout *
++hboxLayout : QHBoxLayout *
++hboxLayout1 : QHBoxLayout *
++layoutWidget : QWidget *
++layoutWidget1 : QWidget *
++m_PictureList : OTPictureListWidget *
++noResizeButton : QRadioButton *
++referenceBox : QComboBox *
++referenceLabel : QLabel *
++resize3Button : QRadioButton *
++resize4Button : QRadioButton *
++resize5Button : QRadioButton *
++resize6Button : QRadioButton *
++resize8Button : QRadioButton *
++spacerItem : QSpacerItem *
++spacerItem1 : QSpacerItem *
++textLabel23 : QLabel *
++typeBox : QComboBox *
++vboxLayout : QVBoxLayout *
+}
+class "OTNewPicDlg" as C_0002483206062092681462
+class C_0002483206062092681462 {
++OTNewPicDlg(TPicType picType = kUnknownPicType, int refId = 0, QWidget * parent = 0) : void
++~OTNewPicDlg() : void
+..
++accept() : void
++canAcceptSlot() : void
++checkTypeSlot() : void
++chooseFileSlot() : void
++committedFile(QString fileName) : void
++execAndProceed() : int
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++resizeButton() : int
++resizeCheckSlot(int buttonId) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_CheckedButton : int
+#m_CommittedFiles : QStringList
+#m_FileNames : QStringList
+#m_FileOk : bool
+#m_Notes : QStringList
+#m_PicType : int
+#m_RefItem : int
+#m_Titles : QStringList
+#m_ToCommitFiles : QStringList
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTNewPicDlg::QPrivateSignal" as C_0011230408074845515799
+class C_0011230408074845515799 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "Ui_newEventDlg" as C_0017974993675189667678
+class C_0017974993675189667678 {
++retranslateUi(QDialog * newEventDlg) : void
++setupUi(QDialog * newEventDlg) : void
+__
++buttonCancel : QPushButton *
++buttonOk : QPushButton *
++doneCheckBox : QGroupBox *
++doneEdit : QDateEdit *
++eventType : QComboBox *
++gridLayout : QGridLayout *
++gridLayout1 : QGridLayout *
++hboxLayout : QHBoxLayout *
++hboxLayout1 : QHBoxLayout *
++hboxLayout2 : QHBoxLayout *
++hboxLayout3 : QHBoxLayout *
++hboxLayout4 : QHBoxLayout *
++label : QLabel *
++layoutWidget : QWidget *
++layoutWidget_2 : QWidget *
++noteEdit : QTextEdit *
++plannedEdit : QDateEdit *
++potChoice : QComboBox *
++spacerItem : QSpacerItem *
++textLabel1 : QLabel *
++textLabel2 : QLabel *
++textLabel3 : QLabel *
++textLabel4 : QLabel *
++textLabel5 : QLabel *
++treeListBox : QListWidget *
++vboxLayout : QVBoxLayout *
++vboxLayout1 : QVBoxLayout *
++vboxLayout2 : QVBoxLayout *
++widget : QWidget *
++widget_2 : QWidget *
++widget_4 : QWidget *
++widget_5 : QWidget *
++widget_6 : QWidget *
+}
+class "OTNewEventDlg" as C_0007443872134507425559
+class C_0007443872134507425559 {
++OTNewEventDlg(int eventId = 0, int forTreeId = 0, QWidget * parent = 0) : void
++~OTNewEventDlg() : void
+..
++canAccept() : void
++execAndProceed() : int
+#initListBox() : void
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#selectTree(int treeId) : void
++selectedTreeNum() : int
+#setGuiValues() : void
++testReact() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++updateGuiItemSlot() : void
+__
+#m_EventId : int
+#m_treeId : int
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTNewEventDlg::QPrivateSignal" as C_0005685263726782891813
+class C_0005685263726782891813 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTEventDisplay" as C_0001185948639858506570
+class C_0001185948639858506570 {
++OTEventDisplay(QWidget * parent, int recordId) : void
++~OTEventDisplay() : void
+..
+#contextMenuEvent(QContextMenuEvent * e) : void
++deleteEventSlot() : void
++editEventSlot() : void
++exportToHtml(QString imDir, QPrinter * pr = 0) : QString
+#fillValues() : void
++metaObject() const : const QMetaObject *
++openPotHistorySlot() : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#deleteEvent : QAction *
+#editEvent : QAction *
+#layout : QGridLayout *
+#m_Frame : QFrame *
+#m_PotId : int
+#mainLayout : QVBoxLayout *
+#openPot : QAction *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTEventDisplay::QPrivateSignal" as C_0008377740615712768828
+class C_0008377740615712768828 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTUpdateTreeEventEvent" as C_0001276249829505617273
+class C_0001276249829505617273 {
++OTUpdateTreeEventEvent(int eventId, int treeId, Type type = (Type)1011) : void
++~OTUpdateTreeEventEvent() : void
+__
+}
+class "OTDeleteTreeEventEvent" as C_0001882917220262954603
+class C_0001882917220262954603 {
++OTDeleteTreeEventEvent(int eventId, int treeId, Type type = (Type)1012) : void
++~OTDeleteTreeEventEvent() : void
+__
+}
+class "OTAddTreeEventEvent" as C_0012913745682133972929
+class C_0012913745682133972929 {
++OTAddTreeEventEvent(Type type = (Type) 1013) : void
++~OTAddTreeEventEvent() : void
+..
++addRecord(int targetId) : void
++eventNum() : int
++targetAt(int i) : int
+__
+#m_Records : QList<int>
+}
+class "QFrame" as C_0015893531513923793986
+class C_0015893531513923793986 {
+__
+}
+class "OTSimpleNavWidget" as C_0007541786607953798769
+class C_0007541786607953798769 {
++OTSimpleNavWidget(QWidget * parent = nullptr) : void
+..
++fillValues(int type, int sort, int, int, bool) : void
++getSortBox() : QComboBox *
++getWhatBox() : QComboBox *
++metaObject() const : const QMetaObject *
++modified() : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+-m_SortBox : QComboBox *
+-m_WhatBox : QComboBox *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTSimpleNavWidget::QPrivateSignal" as C_0001374519334466251720
+class C_0001374519334466251720 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTListBridge" as C_0005186320683649283853
+class C_0005186320683649283853 {
++OTListBridge(QObject * parent = nullptr) : void
+..
++addEvent(int id) : void
++addEventRequested(int id) : void
++addPic(int id) : void
++addPicRequested(int id) : void
++closeEventRequested(int id) : void
++closeEvt(int id) : void
++del(int id) : void
++deleteRequested(int id) : void
++edit(int id) : void
++editRequested(int id) : void
++metaObject() const : const QMetaObject *
++openTab(int id) : void
++openTabRequested(int id) : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTListBridge::QPrivateSignal" as C_0014512259581912151909
+class C_0014512259581912151909 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTHtmlListView::QPrivateSignal" as C_0005539780559708504092
+class C_0005539780559708504092 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTEventView::QPrivateSignal" as C_0005375320671465285959
+class C_0005375320671465285959 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTEventTable" as C_0017043110720928767424
+class C_0017043110720928767424 {
++OTEventTable(QWidget * parent) : void
++~OTEventTable() : void
+..
+#canDeleteSentence(int id) : QString
+#countString() : QString
+#deleteSentence(int row) : QString
+#emptyFirstCellString() : QString
+#insertSentence(int row) : QString
++metaObject() const : const QMetaObject *
+#minId() : int
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#selectRowString() : QString
+#setHeaders() : void
+#toolTipStr() : QString
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+#updateSentence(int row) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTEventTable::QPrivateSignal" as C_0015879770946439830385
+class C_0015879770946439830385 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTHomeWidget" as C_0011882915047728096707
+class C_0011882915047728096707 {
++OTHomeWidget(QWidget * parent = 0) : void
++~OTHomeWidget() : void
+..
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTHomeWidget::QPrivateSignal" as C_0017392914670632336154
+class C_0017392914670632336154 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTEndWidget" as C_0017068617409956487703
+class C_0017068617409956487703 {
++OTEndWidget(QWidget * parent = 0) : void
++~OTEndWidget() : void
+..
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTEndWidget::QPrivateSignal" as C_0011544073424300301696
+class C_0011544073424300301696 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTPrefWizard" as C_0005462066621428077816
+class C_0005462066621428077816 {
++OTPrefWizard(QWidget * parent = nullptr) : void
++~OTPrefWizard() : void
+..
++accept() : void
+#checkAndInitDbStructure(QSqlDatabase & db) : void
+#createDirs() : void
+#doInit() : void
++doNextSlot() : void
++doPreviousSlot() : void
+#initDb() : void
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#setPrefsVariables() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
++cancelButton : QPushButton *
++dbName : QString
++dbPath : QString
++dbType : TDbType
++finishButton : QPushButton *
+#home : QWidget *
++hostName : QString
++imDir : QString
+#m_Stack : QStackedWidget *
++nextButton : QPushButton *
++password : QString
++picIncDir : QString
++picOutDir : QString
++previousButton : QPushButton *
+#setUp : OTSetupWidget *
+{static} +staticMetaObject : const QMetaObject
++thumbDir : QString
++usePicIncDir : bool
++usePicOutDir : bool
++userName : QString
+}
+class "OTPrefWizard::QPrivateSignal" as C_0014503360202510883709
+class C_0014503360202510883709 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTSetupWidget" as C_0009358488984082392616
+class C_0009358488984082392616 {
++OTSetupWidget(QWidget * parent) : void
++~OTSetupWidget() : void
+..
+#checkData() : bool
++dirNameChanged(const QString & text) : void
++dirPathChanged() : void
++enableFinish(bool) : void
++graphEditorChanged() : void
++graphHelp() : void
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++useGraphToggled(bool) : void
+__
+#chooseDirPath : QPushButton *
+#chooseGraphPath : QPushButton *
+#dirName : QLineEdit *
+#dirNameOk : bool
+#dirPath : QLineEdit *
+#dirPathOk : bool
+#graphEditorOk : bool
+#graphPath : QLineEdit *
+{static} +staticMetaObject : const QMetaObject
+#useGraph : QGroupBox *
+}
+class "OTSetupWidget::QPrivateSignal" as C_0000634785940444026983
+class C_0000634785940444026983 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "QGroupBox" as C_0002663572858389288706
+class C_0002663572858389288706 {
+__
+}
+class "QLineEdit" as C_0005011033231925861129
+class C_0005011033231925861129 {
+__
+}
+class "QStackedWidget" as C_0010961314842418363583
+class C_0010961314842418363583 {
+__
+}
+class "OTManual" as C_0006601705485256952149
+class C_0006601705485256952149 {
++OTManual(QWidget * parent = 0) : void
++~OTManual() : void
+..
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTManual::QPrivateSignal" as C_0016093128138824801334
+class C_0016093128138824801334 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTResizingWizard" as C_0000102958846111293038
+class C_0000102958846111293038 {
++OTResizingWizard(int picId, bool useOriginal = true, QWidget * parent = nullptr) : void
++~OTResizingWizard() : void
+..
++choosePath() : void
+#computeRatios() : void
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#setupUi() : void
++startRun() : void
++threadDone() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_Cancel : QPushButton *
+#m_Choose : QPushButton *
+#m_Current : double
+#m_CurrentError : double
+#m_CurrentErrorL : QLabel *
+#m_CurrentSize : int
+#m_CurrentSizeL : QLabel *
+#m_GoOn : bool
+#m_Inf : double
+#m_NewPathEdit : QLineEdit *
+#m_Orig : QImage
+#m_OriginalPath : QString
+#m_PicId : int
+#m_Run : QPushButton *
+#m_StartHeight : int
+#m_StartWidth : int
+#m_Sup : double
+#m_TargetSize : QSpinBox *
+#m_Thread : OTResizingThread *
+#m_Tolerance : QSpinBox *
+#m_UseOriginal : bool
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTResizingWizard::QPrivateSignal" as C_0009564208426855158926
+class C_0009564208426855158926 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTTableView" as C_0015159561022786634276
+class C_0015159561022786634276 {
++OTTableView(QWidget * parent) : void
++~OTTableView() : void
+..
+#canDeleteSentence(int id) : QString
+#countString() : QString
+#deleteSentence(int row) : QString
++dispatchEventSlot(int, int) : void
+#emptyFirstCellString() : QString
+#genusChanged(int row) : void
+#insertSentence(int row) : QString
++metaObject() const : const QMetaObject *
+#prepareCommit() : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#selectRowString() : QString
+#setHeaders() : void
+#speciesChanged(int row) : void
+#toolTipStr() : QString
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+#updateSentence(int row) : QString
+__
+#m_Initialized : bool
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTTableView::QPrivateSignal" as C_0017939485421626895823
+class C_0017939485421626895823 {
++QPrivateSignal() constexpr = default : void
+__
+}
+enum "TEditType" as C_0013685624505691971361
+enum C_0013685624505691971361 {
+kEditSpecies
+kEditEvents
+kEditTrees
+kEditPictures
+kEditPotShapes
+kEditTreeStyles
+}
+class "OTNewSpeciesDlg" as C_0010646007415556181866
+class C_0010646007415556181866 {
++OTNewSpeciesDlg(QWidget * parent = 0, TEditType type = kEditSpecies) : void
++~OTNewSpeciesDlg() : void
+..
++accept() : void
++addSpeciesSlot() : void
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#addButton : QPushButton *
+#cancelButton : QPushButton *
+#m_SpeciesIndex : int
+#m_View : OTAbstractTableView *
+#okButton : QPushButton *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTNewSpeciesDlg::QPrivateSignal" as C_0007872629241390204369
+class C_0007872629241390204369 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTPictureTable" as C_0011292015696718335521
+class C_0011292015696718335521 {
++OTPictureTable(QWidget * parent) : void
++~OTPictureTable() : void
+..
+#canDeleteSentence(int id) : QString
+#countString() : QString
+#deleteSentence(int row) : QString
+#emptyFirstCellString() : QString
+#insertSentence(int row) : QString
++metaObject() const : const QMetaObject *
+#minId() : int
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#selectRowString() : QString
+#setHeaders() : void
+#toolTipStr() : QString
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+#updateGUI() : void
+#updateSentence(int row) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTPictureTable::QPrivateSignal" as C_0013887556544691282312
+class C_0013887556544691282312 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTTreeTable" as C_0000756393496744468007
+class C_0000756393496744468007 {
++OTTreeTable(QWidget * parent) : void
++~OTTreeTable() : void
+..
+#canDeleteSentence(int id) : QString
+#countString() : QString
+#deleteSentence(int row) : QString
+#emptyFirstCellString() : QString
+#insertSentence(int row) : QString
++metaObject() const : const QMetaObject *
+#minId() : int
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#selectRowString() : QString
+#setHeaders() : void
+#toolTipStr() : QString
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+#updateGUI() : void
+#updateSentence(int row) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTTreeTable::QPrivateSignal" as C_0000577297893329929600
+class C_0000577297893329929600 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTPotTable" as C_0002700800329703228170
+class C_0002700800329703228170 {
++OTPotTable(QWidget * parent) : void
++~OTPotTable() : void
+..
+#canDeleteSentence(int id) : QString
+#countString() : QString
+#deleteSentence(int row) : QString
+#emptyFirstCellString() : QString
+#insertSentence(int row) : QString
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#selectRowString() : QString
+#setHeaders() : void
+#toolTipStr() : QString
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+#updateSentence(int row) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTPotTable::QPrivateSignal" as C_0001689371731746365865
+class C_0001689371731746365865 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTStyleTable" as C_0018285339656450138608
+class C_0018285339656450138608 {
++OTStyleTable(QWidget * parent) : void
++~OTStyleTable() : void
+..
+#canDeleteSentence(int id) : QString
+#countString() : QString
+#deleteSentence(int row) : QString
+#emptyFirstCellString() : QString
+#insertSentence(int row) : QString
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#selectRowString() : QString
+#setHeaders() : void
+#toolTipStr() : QString
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+#updateSentence(int row) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTStyleTable::QPrivateSignal" as C_0017774984141838675465
+class C_0017774984141838675465 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "QScrollArea" as C_0005531123652104988146
+class C_0005531123652104988146 {
+__
+}
+class "OTSpeciesRow" as C_0006523886259209231769
+class C_0006523886259209231769 {
+__
+}
+class "QLabel" as C_0010243902860537568452
+class C_0010243902860537568452 {
+__
+}
+abstract "OTAbstractNavWidget" as C_0016784971897587310287
+abstract C_0016784971897587310287 {
++OTAbstractNavWidget(QWidget * parent = 0) : void
++~OTAbstractNavWidget() : void
+..
++eventKind() : int
+{abstract} +fillValues(int type, int sort, int range, int start, bool asc) = 0 : void
+{abstract} +getSortBox() = 0 : QComboBox *
+{abstract} +getStartBox() = 0 : QSpinBox *
+{abstract} +getWhatBox() = 0 : QComboBox *
+{abstract} +incRange(int steps = 1) = 0 : void
++metaObject() const : const QMetaObject *
+{abstract} +orderAsc() = 0 : bool
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{abstract} +range() = 0 : int
+{abstract} +setMaxValue(int value) = 0 : void
+{abstract} +startBoxValue() = 0 : int
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTAbstractNavWidget::QPrivateSignal" as C_0015358672222465959362
+class C_0015358672222465959362 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "Ui_LineNavWidget" as C_0005816086389251591106
+class C_0005816086389251591106 {
++retranslateUi(QWidget * LineNavWidget) : void
++setupUi(QWidget * LineNavWidget) : void
+__
++backButton : QToolButton *
++endButton : QToolButton *
++hboxLayout : QHBoxLayout *
++hboxLayout1 : QHBoxLayout *
++label_2_2 : QLabel *
++label_3 : QLabel *
++label_4 : QLabel *
++label_5 : QLabel *
++layoutWidget : QWidget *
++nextButton : QToolButton *
++orderButton : QToolButton *
++rangeBox : QSpinBox *
++sortBox : QComboBox *
++startBox : QSpinBox *
++startButton : QToolButton *
++whatBox : QComboBox *
+}
+class "OTLineNavWidget" as C_0006868452156674165486
+class C_0006868452156674165486 {
++OTLineNavWidget(QWidget * parent = 0) : void
++~OTLineNavWidget() : void
+..
+#changeOrderPix() : void
++changeOrderSlot() : void
++fillValues(int type, int sort, int range, int start, bool asc) : void
++getSortBox() : QComboBox *
++getStartBox() : QSpinBox *
++getWhatBox() : QComboBox *
++goBackSlot() : void
++goEndSlot() : void
++goNextSlot() : void
++goStartSlot() : void
++incRange(int steps = 1) : void
++metaObject() const : const QMetaObject *
++modified() : void
++mustEmitSlot() : void
++orderAsc() : bool
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++range() : int
++rangeBoxChangedSlot() : void
+#resizeEvent(QResizeEvent * event) : void
++setEnabledBack(bool enabled) : void
++setEnabledForward(bool enabled) : void
++setMaxValue(int value) : void
++startBoxChangedSlot() : void
++startBoxValue() : int
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++value() : int
++whatBoxChangedSlot() : void
++whatBoxIndex() : int
+__
+#m_MaxValue : int
+#m_SortOrder : bool
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTLineNavWidget::QPrivateSignal" as C_0010800073201571730138
+class C_0010800073201571730138 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTAddPotHEvent" as C_0018041497627179591372
+class C_0018041497627179591372 {
++OTAddPotHEvent(int potId) : void
++~OTAddPotHEvent() : void
+__
+}
+class "OTUpdatePotHEvent" as C_0013501548460482656633
+class C_0013501548460482656633 {
++OTUpdatePotHEvent(int potId) : void
++~OTUpdatePotHEvent() : void
+__
+}
+class "OTDelPotHEvent" as C_0008961725299149101400
+class C_0008961725299149101400 {
++OTDelPotHEvent(int potId) : void
++~OTDelPotHEvent() : void
+..
++addPicId(int i) : void
++addTreeId(int i) : void
++picIdAt(int i) : int
++picNum() : int
++treeIdAt(int i) : int
++treeNum() : int
+__
+#m_PicIds : QList<int>
+#m_TreeIds : QList<int>
+}
+class "Ui_EventNavWidget" as C_0008397914312921005715
+class C_0008397914312921005715 {
++retranslateUi(QWidget * EventNavWidget) : void
++setupUi(QWidget * EventNavWidget) : void
+__
++backButton : QToolButton *
++endButton : QToolButton *
++gridLayout : QGridLayout *
++hboxLayout : QHBoxLayout *
++kindBox : QComboBox *
++label : QLabel *
++label_2 : QLabel *
++label_2_2 : QLabel *
++label_3 : QLabel *
++label_4 : QLabel *
++label_5 : QLabel *
++layoutWidget : QWidget *
++nextButton : QToolButton *
++orderButton : QToolButton *
++rangeBox : QSpinBox *
++sortBox : QComboBox *
++startBox : QSpinBox *
++startButton : QToolButton *
++whatBox : QComboBox *
+}
+class "OTEventNavWidget" as C_0001798349481862912617
+class C_0001798349481862912617 {
++OTEventNavWidget(QWidget * parent = nullptr) : void
++~OTEventNavWidget() : void
+..
+#changeOrderPix() : void
++changeOrderSlot() : void
++eventKind() : int
++fillValues(int type, int sort, int range, int start, bool asc) : void
++getKindBox() : QComboBox *
++getSortBox() : QComboBox *
++getStartBox() : QSpinBox *
++getWhatBox() : QComboBox *
++goBackSlot() : void
++goEndSlot() : void
++goNextSlot() : void
++goStartSlot() : void
++incRange(int steps = 1) : void
++kindBoxChangedSlot() : void
++metaObject() const : const QMetaObject *
++modified() : void
++mustEmitSlot() : void
++orderAsc() : bool
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++range() : int
++rangeBoxChangedSlot() : void
+#resizeEvent(QResizeEvent * event) : void
++setEnabledBack(bool enabled) : void
++setEnabledForward(bool enabled) : void
++setMaxValue(int value) : void
++startBoxChangedSlot() : void
++startBoxValue() : int
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++value() : int
++whatBoxChangedSlot() : void
++whatBoxIndex() : int
+__
+#m_MaxValue : int
+#m_SortOrder : bool
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTEventNavWidget::QPrivateSignal" as C_0008233145949864337367
+class C_0008233145949864337367 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTCheckBox" as C_0004681548269774753393
+class C_0004681548269774753393 {
++OTCheckBox(QWidget * parent) : void
++~OTCheckBox() : void
+..
++boxStateChanged(int state) : void
++hideBox() : void
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#resizeEvent(QResizeEvent *) : void
++setChecked(bool) : void
++stateChanged(int state) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_Box : QCheckBox *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTCheckBox::QPrivateSignal" as C_0014075246379232785037
+class C_0014075246379232785037 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTTreeHistoryTopWidget" as C_0004641332338685100389
+class C_0004641332338685100389 {
++OTTreeHistoryTopWidget(QWidget * parent, int recordId) : void
++~OTTreeHistoryTopWidget() : void
+..
+#buildAncestorString() : QString
+#computeSizeForPrinting(QPrinter * pr) : QSize
+#contextMenuEvent(QContextMenuEvent * e) : void
++exportToHtml(QString imDir, QPrinter * pr = 0) : QString
++fillValues() : void
++metaObject() const : const QMetaObject *
++newEventSlot() : void
++newPictureSlot() : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++treeEditSlot() : void
+__
+#HLayout : QHBoxLayout *
+#VLayout : QVBoxLayout *
+#m_Frame : QFrame *
+#m_PixLabel : OTPixLabelNoDistort *
+#mainLayout : QVBoxLayout *
+#newEvent : QAction *
+#newPicture : QAction *
+{static} +staticMetaObject : const QMetaObject
+#treeEdit : QAction *
+}
+class "OTTreeHistoryTopWidget::QPrivateSignal" as C_0008753300630880763288
+class C_0008753300630880763288 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "QFlags<Qt::Orientation>" as C_0008086986453811362695
+class C_0008086986453811362695 {
+__
+}
+class "QList<QLayoutItem *>" as C_0007536766062617640391
+class C_0007536766062617640391 {
+__
+}
+class "OTFlowLayout" as C_0015206428772284069665
+class C_0015206428772284069665 {
++OTFlowLayout(QWidget * parent, int margin = 8, int hSpacing = 8, int vSpacing = 8) : void
++OTFlowLayout(int margin = 8, int hSpacing = 8, int vSpacing = 8) : void
++~OTFlowLayout() : void
+..
++addItem(QLayoutItem * item) : void
++count() const : int
+-doLayout(const QRect & rect, bool testOnly) const : int
++expandingDirections() const : Qt::Orientations
++hasHeightForWidth() const : bool
++heightForWidth(int) const : int
++horizontalSpacing() const : int
++itemAt(int index) const : QLayoutItem *
++minimumSize() const : QSize
++setGeometry(const QRect & rect) : void
++sizeHint() const : QSize
+-smartSpacing(QStyle::PixelMetric pm) const : int
++takeAt(int index) : QLayoutItem *
++verticalSpacing() const : int
+__
+-itemList : QList<QLayoutItem *>
+-m_hSpace : int
+-m_vSpace : int
+}
+class "QList<OTListViewItem *>" as C_0007120283685576644899
+class C_0007120283685576644899 {
+__
+}
+class "OTListView" as C_0009801949428267086324
+class C_0009801949428267086324 {
++OTListView(QWidget * parent = nullptr) : void
++~OTListView() : void
+..
++asc() : bool
+#buildBottomWidget() : OTListViewItem *
++buildNavWidget() : void
+#buildRecordWidget(const QSqlQuery & q) : QWidget *
+#buildTopWidget() : OTListViewItem *
++canPrint() : bool
+#checkBeginRow(int col) : QString
+#checkEndRow(int & col, int colNum) : QString
++checkItems(int itemsId) : void
+#countTotalRecords() : int
++dbChangedSlot(bool status) : void
+#deleteAllRows() : void
++doPrint() : void
++eventKind() : int
+#exportToHtml() : QString
+#finishRow(int col, int colNum) : QString
+#getFromClause() : QString
+#getImDir() : QString
+#getLimitClause() : QString
+#getOrderClause() : QString
+#getQuerySentence() : QString
+#getSelectClause() : QString
+#getTotalRecords() : int
+#getWhereClause() : QString
++incNav(int steps = 1) : void
+#initNavWidget() : void
++loadForHtml(QString imDir, QPrinter * pr = 0, int colNum = 1) : QString
++loadPage() : void
++metaObject() const : const QMetaObject *
++newRecordSlot() : void
++num() : int
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#resizeEvent(QResizeEvent * event) : void
+#setTotalRecords(int n) : void
++sort() : int
++start() : int
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++type() : int
+__
+-m_IsLoading : bool
+#m_ItemList : QList<OTListViewItem *>
+#m_Layout : OTFlowLayout *
+#m_NavWidget : OTAbstractNavWidget *
+#m_NewButton : QPushButton *
+#m_Printer : QPrinter *
+#m_ScrollArea : QScrollArea *
+#m_ScrollBg : QWidget *
+#m_TopWidget : OTListViewItem *
+{static} +staticMetaObject : const QMetaObject
+#totalResult : int
+}
+class "OTListView::QPrivateSignal" as C_0018231367947418340158
+class C_0018231367947418340158 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "QPrinter" as C_0000888128253254250142
+class C_0000888128253254250142 {
+__
+}
+class "Ui_NavWidget" as C_0009918554617734328299
+class C_0009918554617734328299 {
++retranslateUi(QWidget * NavWidget) : void
++setupUi(QWidget * NavWidget) : void
+__
++backButton : QToolButton *
++endButton : QToolButton *
++gridLayout : QGridLayout *
++hboxLayout : QHBoxLayout *
++label_2 : QLabel *
++label_2_2 : QLabel *
++label_3 : QLabel *
++label_4 : QLabel *
++label_5 : QLabel *
++layoutWidget : QWidget *
++nextButton : QToolButton *
++orderButton : QToolButton *
++rangeBox : QSpinBox *
++sortBox : QComboBox *
++startBox : QSpinBox *
++startButton : QToolButton *
++whatBox : QComboBox *
+}
+class "OTNavWidget" as C_0017247911880730629307
+class C_0017247911880730629307 {
++OTNavWidget(QWidget * parent = nullptr) : void
++~OTNavWidget() : void
+..
+#changeOrderPix() : void
++changeOrderSlot() : void
++fillValues(int type, int sort, int range, int start, bool asc) : void
++getSortBox() : QComboBox *
++getStartBox() : QSpinBox *
++getWhatBox() : QComboBox *
++goBackSlot() : void
++goEndSlot() : void
++goNextSlot() : void
++goStartSlot() : void
++incRange(int steps = 1) : void
++metaObject() const : const QMetaObject *
++modified() : void
++mustEmitSlot() : void
++orderAsc() : bool
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++range() : int
++rangeBoxChangedSlot() : void
+#resizeEvent(QResizeEvent * event) : void
++setEnabledBack(bool enabled) : void
++setEnabledForward(bool enabled) : void
++setMaxValue(int value) : void
++startBoxChangedSlot() : void
++startBoxValue() : int
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++value() : int
++whatBoxChangedSlot() : void
++whatBoxIndex() : int
+__
+#m_MaxValue : int
+#m_SortOrder : bool
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTNavWidget::QPrivateSignal" as C_0010038439774470127934
+class C_0010038439774470127934 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTFullSizeBridge" as C_0013466144202388291116
+class C_0013466144202388291116 {
++OTFullSizeBridge(QObject * parent = nullptr) : void
+..
++del() : void
++deleteRequested() : void
++edit() : void
++editRequested() : void
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTFullSizeBridge::QPrivateSignal" as C_0015005591191626886441
+class C_0015005591191626886441 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTFullSizePicView::QPrivateSignal" as C_0017035364212362709658
+class C_0017035364212362709658 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTIndexedAction" as C_0011726080572192350045
+class C_0011726080572192350045 {
++OTIndexedAction(int index, QObject * parent) : void
++OTIndexedAction(int index, const QString & text, QObject * parent) : void
++~OTIndexedAction() : void
+..
++choosen(int) : void
+#emitChoosen() : void
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_Id : int
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTIndexedAction::QPrivateSignal" as C_0004392457538818024128
+class C_0004392457538818024128 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTSheetWidget::QPrivateSignal" as C_0000501814089152610819
+class C_0000501814089152610819 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTTreeSummary" as C_0017327163342245905379
+class C_0017327163342245905379 {
++OTTreeSummary(QWidget * parent, int recordId, TSortTree sort) : void
++~OTTreeSummary() : void
+..
++addEventSlot() : void
++addPictureSlot() : void
+#contextMenuEvent(QContextMenuEvent * e) : void
++deleteTreeSlot() : void
++editTreeSlot() : void
++exportToHtml(QString imDir, QPrinter * pr = 0) : QString
+#fillValues() : void
++historyNewTabSig(int value) : void
++historyNewTabSlot() : void
++metaObject() const : const QMetaObject *
+#mouseDoubleClickEvent(QMouseEvent * event) : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#addEvent : QAction *
+#addPicture : QAction *
+#deleteTree : QAction *
+#editTree : QAction *
+#grid : QGridLayout *
+#historyNewTab : QAction *
+#m_Sort : TSortTree
+#picture : QLabel *
+{static} +staticMetaObject : const QMetaObject
+#treeName : QLabel *
+#variantLabel : QLabel *
+}
+class "OTTreeSummary::QPrivateSignal" as C_0004309464472419493348
+class C_0004309464472419493348 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "QGridLayout" as C_0007882823539668963149
+class C_0007882823539668963149 {
+__
+}
+class "OTNewPicBox::QPrivateSignal" as C_0016878097032978705936
+class C_0016878097032978705936 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "QList<QImage>" as C_0006065664432953751244
+class C_0006065664432953751244 {
+__
+}
+class "QList<QThread *>" as C_0002493152397260537658
+class C_0002493152397260537658 {
+__
+}
+class "OTResizerObject::QPrivateSignal" as C_0004092693287826167431
+class C_0004092693287826167431 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "QCheckBox" as C_0002325834612087365632
+class C_0002325834612087365632 {
+__
+}
+class "QAction" as C_0013748804682844678274
+class C_0013748804682844678274 {
+__
+}
+class "QTextEdit" as C_0017804341602479419360
+class C_0017804341602479419360 {
+__
+}
+class "OTPotView::QPrivateSignal" as C_0010072893334469142004
+class C_0010072893334469142004 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "Ui_NewPotDlg" as C_0002970772277287541825
+class C_0002970772277287541825 {
++retranslateUi(QDialog * NewPotDlg) : void
++setupUi(QDialog * NewPotDlg) : void
+__
++buttonCancel : QPushButton *
++buttonOk : QPushButton *
++checkBox : QCheckBox *
++colorEdit : QLineEdit *
++dateEdit : QDateEdit *
++depthBox : QSpinBox *
++gridLayout : QGridLayout *
++gridLayout1 : QGridLayout *
++hboxLayout : QHBoxLayout *
++hboxLayout1 : QHBoxLayout *
++lengthBox : QSpinBox *
++nameEdit : QLineEdit *
++originEdit : QLineEdit *
++potterEdit : QLineEdit *
++priceBox : QSpinBox *
++shapeBox : QComboBox *
++spacerItem : QSpacerItem *
++textEdit : QTextEdit *
++textLabel1 : QLabel *
++textLabel10 : QLabel *
++textLabel11 : QLabel *
++textLabel12 : QLabel *
++textLabel2 : QLabel *
++textLabel3 : QLabel *
++textLabel4 : QLabel *
++textLabel6 : QLabel *
++textLabel7 : QLabel *
++textLabel8 : QLabel *
++textLabel9 : QLabel *
++textLabel_ : QLabel *
++volumeBox : QSpinBox *
++widthBox : QSpinBox *
+}
+class "OTNewPotDlg" as C_0010299571920954301463
+class C_0010299571920954301463 {
++OTNewPotDlg(QWidget * parent = 0) : void
++OTNewPotDlg(int potId, QWidget * parent = 0) : void
++~OTNewPotDlg() : void
+..
++canAcceptSlot() : void
++execAndProceed() : int
+#initCompleters() : void
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#setupPicLabel() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_Grid : QGridLayout
+#m_PicLabel : OTPixLabelNoDistort *
+#m_PotId : int
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTNewPotDlg::QPrivateSignal" as C_0003106401680155993607
+class C_0003106401680155993607 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTPotEvent" as C_0013135932835954891233
+class C_0013135932835954891233 {
++OTPotEvent(QWidget * parent, int recordId) : void
++~OTPotEvent() : void
+..
+#contextMenuEvent(QContextMenuEvent * e) : void
++exportToHtml(QString imDir, QPrinter * pr = 0) : QString
++metaObject() const : const QMetaObject *
++openTreeHistorySlot() : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_TreeId : int
+#openTree : QAction *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTPotEvent::QPrivateSignal" as C_0018213856299383052299
+class C_0018213856299383052299 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTLoadImageThread" as C_0004324426066601297395
+class C_0004324426066601297395 {
++OTLoadImageThread(QString path, int newH, int newW, bool fast, QObject * parent) : void
++~OTLoadImageThread() : void
+..
++getStatus() : bool
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+#run() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_Fast : bool
++m_Image : QImage
+#m_NewH : int
+#m_NewW : int
+#m_Path : QString
++m_Resized : QImage
+#m_Status : bool
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTLoadImageThread::QPrivateSignal" as C_0004096346319118880025
+class C_0004096346319118880025 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTHtmlExportDlg" as C_0015887948266292623904
+class C_0015887948266292623904 {
++OTHtmlExportDlg(QWidget * parent) : void
++~OTHtmlExportDlg() : void
+..
++backgroundImgSlot() : void
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++siteHomeSlot() : void
++styleSheetSlot() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++updateOkButton() : void
+__
++m_DirPath : QLineEdit *
++m_ImgPath : QLineEdit *
++m_OkButton : QPushButton *
++m_PicSize : QSpinBox *
++m_StyleSheetPath : QLineEdit *
++m_UseImg : QGroupBox *
++m_UseStyleSheet : QGroupBox *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTHtmlExportDlg::QPrivateSignal" as C_0005761119668636866247
+class C_0005761119668636866247 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTTreeView::QPrivateSignal" as C_0005585336428873766322
+class C_0005585336428873766322 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTPicView::QPrivateSignal" as C_0000759186838551472471
+class C_0000759186838551472471 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTPotHistoryBridge" as C_0000633394289939180735
+class C_0000633394289939180735 {
++OTPotHistoryBridge(QObject * parent = nullptr) : void
+..
++editPot() : void
++editPotRequested() : void
++metaObject() const : const QMetaObject *
++newPicture() : void
++newPictureRequested() : void
++openTreeHistory(int treeId) : void
++openTreeHistoryRequested(int treeId) : void
++picFullSize(int picId) : void
++picFullSizeRequested(int picId) : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTPotHistoryBridge::QPrivateSignal" as C_0013315262108056458163
+class C_0013315262108056458163 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTPotHistoryView::QPrivateSignal" as C_0018133026353236796798
+class C_0018133026353236796798 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTAbout" as C_0006762038539747499472
+class C_0006762038539747499472 {
++OTAbout(QWidget * parent) : void
++~OTAbout() : void
+..
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTAbout::QPrivateSignal" as C_0014421311234882998663
+class C_0014421311234882998663 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTSheetList::QPrivateSignal" as C_0006146030805943991220
+class C_0006146030805943991220 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTUpdatePotHistoryEvent" as C_0004446469867442144343
+class C_0004446469867442144343 {
++OTUpdatePotHistoryEvent(int potId) : void
++~OTUpdatePotHistoryEvent() : void
+__
+}
+class "OTAddTreeEvent" as C_0009310941222558096056
+class C_0009310941222558096056 {
++OTAddTreeEvent(int treeId) : void
++~OTAddTreeEvent() : void
+__
+}
+class "OTBasicDataTreeEvent" as C_0007166035387177116381
+class C_0007166035387177116381 {
++OTBasicDataTreeEvent(int treeId) : void
++~OTBasicDataTreeEvent() : void
+__
+}
+class "OTDeleteTreeEvent" as C_0002650736289862248794
+class C_0002650736289862248794 {
++OTDeleteTreeEvent(int treeId) : void
++~OTDeleteTreeEvent() : void
+..
++addEventId(int eventId) : void
++addPicId(int picId) : void
++eventIdAt(int i) : int
++eventNum() : int
++picIdAt(int i) : int
++picNum() : int
+__
+#m_EventIds : QList<int>
+#m_PicIds : QList<int>
+}
+class "OTEventDisplayView::QPrivateSignal" as C_0002998904225898284908
+class C_0002998904225898284908 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTExportCollectionWizard" as C_0000610807544702001655
+class C_0000610807544702001655 {
++OTExportCollectionWizard(QWidget * parent = nullptr) : void
++~OTExportCollectionWizard() : void
+..
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++reject() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_Page2 : OTECWizardPage2 *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTExportCollectionWizard::QPrivateSignal" as C_0017251908438591245673
+class C_0017251908438591245673 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "picData" as C_0009101272571180179610
+class C_0009101272571180179610 {
+__
++fileName : QString
++item : QListWidgetItem *
++picId : int
+}
+class "QList<picData>" as C_0018430051619231842068
+class C_0018430051619231842068 {
+__
+}
+class "OTChooseDefaultPic" as C_0007881600515158694937
+class C_0007881600515158694937 {
++OTChooseDefaultPic(int treeId, QWidget * parent) : void
++~OTChooseDefaultPic() : void
+..
++execAndProceed() : int
++listWidgetSlot(int row) : void
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++radioButtonSlot() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#m_ListBut : QRadioButton *
+#m_ListWidget : QListWidget *
+#m_PicList : QList<picData>
+#m_PixLabel : OTPixLabelNoDistort *
++m_RefPic : int
++m_ShowPic : int
+#m_TreeId : int
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTChooseDefaultPic::QPrivateSignal" as C_0012241329645083209868
+class C_0012241329645083209868 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "QListWidgetItem" as C_0002314471622653931033
+class C_0002314471622653931033 {
+__
+}
+class "QListWidget" as C_0005765977198030773914
+class C_0005765977198030773914 {
+__
+}
+class "QRadioButton" as C_0009092166145687434785
+class C_0009092166145687434785 {
+__
+}
+class "OTPicDisplay" as C_0008635826322036212173
+class C_0008635826322036212173 {
++OTPicDisplay(QWidget * parent, int recordId) : void
++~OTPicDisplay() : void
+..
+#computeSizeForPrinting(QPrinter * pr) : QSize
+#contextMenuEvent(QContextMenuEvent * e) : void
++exportToHtml(QString imDir, QPrinter * pr = 0) : QString
+#fillValues() : void
++metaObject() const : const QMetaObject *
++picDelSlot() : void
++picEditSlot() : void
++picFullSizeSig(int value) : void
++picFullSizeSlot() : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++resizePicSlot() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#HLayout : QHBoxLayout *
+#VLayout : QVBoxLayout *
+#delPic : QAction *
+#editPic : QAction *
+#m_Frame : QFrame *
+#m_PixLabel : OTPixLabelNoDistort *
+#mainLayout : QVBoxLayout *
+#picFullSize : QAction *
+#resizePic : QAction *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTPicDisplay::QPrivateSignal" as C_0013263200480635894733
+class C_0013263200480635894733 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTScalePicWidget" as C_0011597083778025882403
+class C_0011597083778025882403 {
++OTScalePicWidget(int recordId, QWidget * parent = 0) : void
++~OTScalePicWidget() : void
+..
+#actualizePixmap() : void
+#contextMenuEvent(QContextMenuEvent * e) : void
+#deletePicSlot() : void
+#editPicSlot() : void
+#fitToWindowSlot() : void
+#fullSizeSlot() : void
+#imageFile() : QString
+#loadImage() : void
++metaObject() const : const QMetaObject *
+#openInEditorSlot() : void
+#openOriginalInEditorSlot() : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++requestPicDel() : void
++requestPicEdit() : void
+#resizeEvent(QResizeEvent * event) : void
+#resizePicSlot() : void
+#resizeReducedPicSlot() : void
+#saveAsSlot() : void
+#saveImage(QImage & img) : void
+#saveOriginalAsSlot() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+#zoomInSlot() : void
+#zoomOutSlot() : void
+__
+#deletePic : QAction *
+#editPic : QAction *
+#fitToWindow : QAction *
+#fullSize : QAction *
+#m_DoScale : bool
+#m_Image : QImage
+#m_PixLabel : QLabel *
+#m_RecordId : int
+#m_Scale : double
+#m_Scroll : QScrollArea *
+#openInEditor : QAction *
+#openOriginalInEditor : QAction *
+#resizePic : QAction *
+#resizeReducedPic : QAction *
+#saveAs : QAction *
+#saveOriginalAs : QAction *
+{static} +staticMetaObject : const QMetaObject
+#zoomIn : QAction *
+#zoomOut : QAction *
+}
+class "OTScalePicWidget::QPrivateSignal" as C_0009497522529326779032
+class C_0009497522529326779032 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTDummyEvent" as C_0015443763239090519092
+class C_0015443763239090519092 {
++OTDummyEvent() : void
++~OTDummyEvent() : void
+__
+}
+class "OTECWizardPage2::QPrivateSignal" as C_0018430874608806809134
+class C_0018430874608806809134 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTTreeHistoryBotttomWidget" as C_0005283646481142617532
+class C_0005283646481142617532 {
++OTTreeHistoryBotttomWidget(QWidget * parent, int recordId) : void
++~OTTreeHistoryBotttomWidget() : void
+..
++exportToHtml(QString imDir, QPrinter * pr = 0) : QString
+__
+#m_ItemList : QList<OTListViewItem *>
+}
+class "OTPotSummary" as C_0004770287542589437020
+class C_0004770287542589437020 {
++OTPotSummary(QWidget * parent, int recordId, TSortPot sort) : void
++~OTPotSummary() : void
+..
++addPictureSlot() : void
+#contextMenuEvent(QContextMenuEvent * e) : void
++deletePotSlot() : void
++editPotSlot() : void
+#fillValues() : void
++historyNewTabSig(int value) : void
++historyNewTabSlot() : void
++metaObject() const : const QMetaObject *
+#mouseDoubleClickEvent(QMouseEvent * event) : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#addPicture : QAction *
+#deletePot : QAction *
+#editPot : QAction *
+#historyCurTab : QAction *
+#historyNewTab : QAction *
+#m_Date : QLabel *
+#m_Layout : QGridLayout *
+#m_PicLabel : OTPixLabelNoDistort *
+#m_Potter : QLabel *
+#m_Title : QLabel *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTPotSummary::QPrivateSignal" as C_0008434990765221697323
+class C_0008434990765221697323 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTECWizardPage1" as C_0001269296377110112320
+class C_0001269296377110112320 {
++OTECWizardPage1(QWidget * parent = nullptr) : void
++~OTECWizardPage1() : void
+..
++chooseLocationSlot() : void
++metaObject() const : const QMetaObject *
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
++validatePage() : bool
+__
+#nameEdit : QLineEdit *
+#pathEdit : QLineEdit *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTECWizardPage1::QPrivateSignal" as C_0013255012911524292035
+class C_0013255012911524292035 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTPotHistoryTopWidget" as C_0012438268324767187445
+class C_0012438268324767187445 {
++OTPotHistoryTopWidget(QWidget * parent, int recordId) : void
++~OTPotHistoryTopWidget() : void
+..
+#checkRowCol(int & i, int & j) : void
+#computeSizeForPrinting(QPrinter * pr) : QSize
+#contextMenuEvent(QContextMenuEvent * e) : void
++deletePotSlot() : void
++exportToHtml(QString imDir, QPrinter * pr = 0) : QString
++metaObject() const : const QMetaObject *
++newPictureSlot() : void
++potEditSlot() : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#deletePot : QAction *
+#m_PixLabel : OTPixLabelNoDistort *
+#newPicture : QAction *
+#potEdit : QAction *
+{static} +staticMetaObject : const QMetaObject
+}
+class "OTPotHistoryTopWidget::QPrivateSignal" as C_0015607432136158011134
+class C_0015607432136158011134 {
++QPrivateSignal() constexpr = default : void
+__
+}
+class "OTEventSummary" as C_0016487728342993643045
+class C_0016487728342993643045 {
++OTEventSummary(QWidget * parent, int recordId) : void
++~OTEventSummary() : void
+..
++closeEventSlot() : void
+#contextMenuEvent(QContextMenuEvent * e) : void
++deleteEventSlot() : void
++editEventSlot() : void
++eventNewTabSig(int value) : void
++exportToHtml(QString imDir, QPrinter * pr = 0) : QString
+#fillValues() : void
++metaObject() const : const QMetaObject *
+#mouseDoubleClickEvent(QMouseEvent * event) : void
++openTreeHistorySlot() : void
+{static} -qt_create_metaobjectdata<typename>() constexpr : auto
++qt_metacall(QMetaObject::Call, int, void **) : int
++qt_metacast(const char *) : void *
+{static} -qt_static_metacall(QObject *, QMetaObject::Call, int, void **) : void
++reload() : void
+{static} +tr(const char * s, const char * c = nullptr, int n = -1) : QString
+__
+#closeEvent : QAction *
+#deleteEvent : QAction *
+#editEvent : QAction *
+#endDate : QLabel *
+#eventKind : QLabel *
+#grid : QGridLayout *
+#notes : QLabel *
+#openTreeHistory : QAction *
+#startDate : QLabel *
+{static} +staticMetaObject : const QMetaObject
+#treeName : QLabel *
+}
+class "OTEventSummary::QPrivateSignal" as C_0007789895649018148812
+class C_0007789895649018148812 {
++QPrivateSignal() constexpr = default : void
+__
+}
+C_0011422998336337802205 <|-- C_0009328657461621906466
+C_0013025243795687575815 <|-- C_0010806237910344705720
+C_0014642538272382316285 <|-- C_0002634238883684829196
+C_0008513582856838822975 <|-- C_0010468705259160644878
+C_0017974993675189667678 <|-- C_0016497120481256524355
+C_0005816086389251591106 <|-- C_0018412552491959889903
+C_0008397914312921005715 <|-- C_0008682225388935642099
+C_0009918554617734328299 <|-- C_0001580677659159015879
+C_0002970772277287541825 <|-- C_0015861217937035982923
+C_0009328657461621906466 <|-- C_0009451583687794418403
+C_0016468950625080525105 --+ C_0009451583687794418403
+C_0017427881029590952467 --+ C_0008078009395574185298
+C_0014191497855066854316 --+ C_0000370148579343690405
+C_0014935846521745472642 ..> C_0001780256766684419594
+C_0015860526181207907120 ..> C_0012958471149463907653
+C_0015860526181207907120 ..> C_0014935846521745472642
+C_0015860526181207907120 ..> C_0001780256766684419594
+C_0015860526181207907120 ..> C_0017978967318331465470
+C_0015860526181207907120 --> C_0014766482429178674463 : +dbType
+C_0007963803598862976328 --> C_0009451583687794418403 : +dbPrefPane
+C_0007963803598862976328 --> C_0008078009395574185298 : +pathPrefPane
+C_0007963803598862976328 --> C_0005504080580630969842 : +resizingPane
+C_0007963803598862976328 --> C_0000370148579343690405 : +miscPrefPane
+C_0003773062555160192066 --+ C_0007963803598862976328
+C_0006580768245992385588 --> C_0012958471149463907653 : +otetsudaiqt
+C_0001641767934501346250 --+ C_0006580768245992385588
+C_0000660388202866983644 ..> C_0014221582055846323125
+C_0005504080580630969842 o-- C_0000660388202866983644 : +m_SpinList
+C_0017721753373558216338 --+ C_0005504080580630969842
+C_0012958471149463907653 ..> C_0002296006664540731606
+C_0012958471149463907653 ..> C_0011470310723418464941
+C_0012958471149463907653 ..> C_0013668956055875038006
+C_0012958471149463907653 ..> C_0018177727117847201049
+C_0012958471149463907653 ..> C_0014141279037224326540
+C_0012958471149463907653 ..> C_0006957544931699730721
+C_0012958471149463907653 ..> C_0007040132032702260322
+C_0012958471149463907653 o-- C_0003062517925712468997 : -m_SheetList
+C_0012958471149463907653 o-- C_0010116575595255967387 : -m_HistoryList
+C_0012958471149463907653 o-- C_0008291543517836957097 : -m_PotViewList
+C_0012958471149463907653 o-- C_0013042419497094779835 : -m_PicViewList
+C_0012958471149463907653 o-- C_0016570665533959472086 : -m_EventDisplayViewList
+C_0012958471149463907653 --> C_0014111134969277286202 : -m_TreeView
+C_0012958471149463907653 --> C_0000729637592070777958 : -m_EventView
+C_0012958471149463907653 --> C_0010759746971638331437 : -m_PicView
+C_0012958471149463907653 --> C_0006761561849560241525 : -m_PotView
+C_0012958471149463907653 --> C_0013912967443304849519 : -m_SheetView
+C_0012958471149463907653 <.. C_0014200603026059428073 : +<<friend>>
+C_0012958471149463907653 <.. C_0006580768245992385588 : +<<friend>>
+C_0003719599131611608314 o-- C_0010626946153887841159 : #m_LabelList
+C_0008038693502935191652 --+ C_0003719599131611608314
+C_0006071305055877924327 --+ C_0008878619518514402920
+C_0007032637327632411314 ..> C_0010242330096984524220
+C_0007032637327632411314 --> C_0008878619518514402920 : #m_PicLabel
+C_0003719599131611608314 <|-- C_0007032637327632411314
+C_0014206086112239898421 --+ C_0007032637327632411314
+C_0013025243795687575815 --> C_0008878619518514402920 : +picLabel
+C_0000954893008049710980 ..> C_0014166757705599443785
+C_0016445425584835902696 ..> C_0005277146074089694875
+C_0009202350559911312056 ..> C_0008375322064658753815
+C_0009202350559911312056 ..> C_0014166757705599443785
+C_0009202350559911312056 ..> C_0005277146074089694875
+C_0009202350559911312056 o-- C_0000954893008049710980 : #m_WidgetList
+C_0009202350559911312056 o-- C_0016445425584835902696 : #m_PicInfo
+C_0005531123652104988146 <|-- C_0009202350559911312056
+C_0015090062110488474095 --+ C_0009202350559911312056
+C_0010806237910344705720 <|-- C_0017010118801115997448
+C_0017065053219223391001 --+ C_0017010118801115997448
+C_0018177727117847201049 o-- C_0017978967318331465470 : #m_Type
+C_0004472035223809755006 ..> C_0017978967318331465470
+C_0018177727117847201049 <|-- C_0004472035223809755006
+C_0000397989916448964743 ..> C_0017978967318331465470
+C_0018177727117847201049 <|-- C_0000397989916448964743
+C_0008464288436836286715 ..> C_0017978967318331465470
+C_0018177727117847201049 <|-- C_0008464288436836286715
+C_0003062517925712468997 ..> C_0011470310723418464941
+C_0010116575595255967387 ..> C_0005027723118120207495
+C_0008291543517836957097 ..> C_0017614140950615161771
+C_0013042419497094779835 ..> C_0016990698768142099276
+C_0016570665533959472086 ..> C_0017179776166332407599
+C_0005037910789826231111 --+ C_0012958471149463907653
+C_0013964469147854302583 <|-- C_0004156824251912383828
+C_0017420900719185101456 <|-- C_0009847347032682084271
+C_0017420900719185101456 <|-- C_0013504131389858299036
+C_0017420900719185101456 <|-- C_0016158196824692371945
+C_0017420900719185101456 <|-- C_0014969440808092568767
+C_0017420900719185101456 <|-- C_0002004366938829823781
+C_0017420900719185101456 <|-- C_0000919905861666939686
+C_0017420900719185101456 <|-- C_0016265221647417590720
+C_0017420900719185101456 <|-- C_0000886459692581969616
+C_0017420900719185101456 <|-- C_0007105829355455201894
+C_0017420900719185101456 <|-- C_0012634317110531270299
+C_0017420900719185101456 <|-- C_0008750757185391809278
+C_0010211106738536759057 <|-- C_0000729637592070777958
+C_0003499465546831980885 ..> C_0005277146074089694875
+C_0003499465546831980885 o-- C_0006065664432953751244 : #m_IncomingPix
+C_0003499465546831980885 o-- C_0006065664432953751244 : #m_ResizedPix
+C_0003499465546831980885 o-- C_0016445425584835902696 : #m_PicInfoList
+C_0003499465546831980885 o-- C_0002493152397260537658 : #m_ThreadList
+C_0003499465546831980885 o-- C_0008375322064658753815 : #m_PathList
+C_0003499465546831980885 <.. C_0009202350559911312056 : +<<friend>>
+C_0005027723118120207495 o-- C_0014935846521745472642 : -m_TreeAncestors
+C_0005027723118120207495 --> C_0007275702324297566827 : -m_Bridge
+C_0010211106738536759057 <|-- C_0006761561849560241525
+C_0010211106738536759057 --> C_0007541786607953798769 : #m_NavWidget
+C_0010211106738536759057 --> C_0005186320683649283853 : #m_Bridge
+C_0010211106738536759057 <|-- C_0010759746971638331437
+C_0005531123652104988146 <|-- C_0011470310723418464941
+C_0013912967443304849519 ..> C_0013668956055875038006
+C_0013912967443304849519 ..> C_0012958471149463907653
+C_0010211106738536759057 <|-- C_0014111134969277286202
+C_0014166757705599443785 ..> C_0017978967318331465470
+C_0014166757705599443785 ..> C_0005277146074089694875
+C_0014166757705599443785 --> C_0008878619518514402920 : #m_PixLabel
+C_0014166757705599443785 --> C_0005011033231925861129 : #m_Title
+C_0014166757705599443785 --> C_0017804341602479419360 : #m_Notes
+C_0015893531513923793986 <|-- C_0014166757705599443785
+C_0014200603026059428073 o-- C_0008375322064658753815 : #m_FileList
+C_0014200603026059428073 o-- C_0008375322064658753815 : #m_DirList
+C_0014200603026059428073 o-- C_0011585549761316093340 : #m_State
+C_0016990698768142099276 --> C_0013466144202388291116 : -m_Bridge
+C_0017614140950615161771 --> C_0000633394289939180735 : -m_Bridge
+C_0002314471622653931033 <|-- C_0008339636034623410763
+C_0004895890599096668249 o-- C_0005277146074089694875 : +m_Info
+C_0011620924457700486779 --+ C_0013050807480610167359
+C_0007125984117351360434 ..> C_0008375322064658753815
+C_0017364251888537349916 o-- C_0007125984117351360434 : #m_InitialContent
+C_0015893531513923793986 <|-- C_0017364251888537349916
+C_0017367641787941851338 --+ C_0017364251888537349916
+C_0014274818453132985732 --> C_0016180000301601061445 : #m_Page2
+C_0012500840998947032328 --+ C_0014274818453132985732
+C_0011296757296837601037 --+ C_0013737901211536281603
+C_0003711719913152744756 ..> C_0006004936777324672519
+C_0016180000301601061445 o-- C_0008375322064658753815 : #m_RemoveFileList
+C_0016180000301601061445 o-- C_0008375322064658753815 : #m_RemoveDirList
+C_0016180000301601061445 o-- C_0003711719913152744756 : #m_MovedDir
+C_0016180000301601061445 o-- C_0003711719913152744756 : #m_MovedFile
+C_0016180000301601061445 o-- C_0011585549761316093340 : #m_State
+C_0005042727889828814821 --+ C_0016180000301601061445
+C_0005969613272439915175 --+ C_0007275702324297566827
+C_0000733467871831687960 --+ C_0005027723118120207495
+C_0014642538272382316285 --> C_0008878619518514402920 : +treePic
+C_0001327316342953649494 o-- C_0009930239730765920299 : #m_Mode
+C_0002634238883684829196 <|-- C_0001327316342953649494
+C_0010781029884372852766 --+ C_0001327316342953649494
+C_0009930239730765920299 --+ C_0001327316342953649494
+C_0008513582856838822975 --> C_0009202350559911312056 : +m_PictureList
+C_0002483206062092681462 ..> C_0017978967318331465470
+C_0002483206062092681462 o-- C_0008375322064658753815 : #m_ToCommitFiles
+C_0002483206062092681462 o-- C_0008375322064658753815 : #m_CommittedFiles
+C_0002483206062092681462 o-- C_0008375322064658753815 : #m_FileNames
+C_0002483206062092681462 o-- C_0008375322064658753815 : #m_Titles
+C_0002483206062092681462 o-- C_0008375322064658753815 : #m_Notes
+C_0010468705259160644878 <|-- C_0002483206062092681462
+C_0011230408074845515799 --+ C_0002483206062092681462
+C_0016497120481256524355 <|-- C_0007443872134507425559
+C_0005685263726782891813 --+ C_0007443872134507425559
+C_0003719599131611608314 <|-- C_0001185948639858506570
+C_0008377740615712768828 --+ C_0001185948639858506570
+C_0014141279037224326540 <|-- C_0001276249829505617273
+C_0014141279037224326540 <|-- C_0001882917220262954603
+C_0012913745682133972929 o-- C_0013668956055875038006 : #m_Records
+C_0014141279037224326540 <|-- C_0012913745682133972929
+C_0001374519334466251720 --+ C_0007541786607953798769
+C_0014512259581912151909 --+ C_0005186320683649283853
+C_0005539780559708504092 --+ C_0010211106738536759057
+C_0005375320671465285959 --+ C_0000729637592070777958
+C_0017364251888537349916 <|-- C_0017043110720928767424
+C_0015879770946439830385 --+ C_0017043110720928767424
+C_0017392914670632336154 --+ C_0011882915047728096707
+C_0011544073424300301696 --+ C_0017068617409956487703
+C_0005462066621428077816 o-- C_0014766482429178674463 : +dbType
+C_0005462066621428077816 --> C_0009358488984082392616 : #setUp
+C_0014503360202510883709 --+ C_0005462066621428077816
+C_0009358488984082392616 <.. C_0005462066621428077816 : +<<friend>>
+C_0000634785940444026983 --+ C_0009358488984082392616
+C_0016093128138824801334 --+ C_0006601705485256952149
+C_0000102958846111293038 --> C_0004895890599096668249 : #m_Thread
+C_0009564208426855158926 --+ C_0000102958846111293038
+C_0017364251888537349916 <|-- C_0015159561022786634276
+C_0017939485421626895823 --+ C_0015159561022786634276
+C_0010646007415556181866 ..> C_0013685624505691971361
+C_0010646007415556181866 --> C_0017364251888537349916 : #m_View
+C_0007872629241390204369 --+ C_0010646007415556181866
+C_0017364251888537349916 <|-- C_0011292015696718335521
+C_0013887556544691282312 --+ C_0011292015696718335521
+C_0017364251888537349916 <|-- C_0000756393496744468007
+C_0000577297893329929600 --+ C_0000756393496744468007
+C_0017364251888537349916 <|-- C_0002700800329703228170
+C_0001689371731746365865 --+ C_0002700800329703228170
+C_0017364251888537349916 <|-- C_0018285339656450138608
+C_0017774984141838675465 --+ C_0018285339656450138608
+C_0015358672222465959362 --+ C_0016784971897587310287
+C_0016784971897587310287 <|-- C_0006868452156674165486
+C_0018412552491959889903 <|-- C_0006868452156674165486
+C_0010800073201571730138 --+ C_0006868452156674165486
+C_0006957544931699730721 <|-- C_0018041497627179591372
+C_0006957544931699730721 <|-- C_0013501548460482656633
+C_0008961725299149101400 o-- C_0013668956055875038006 : #m_PicIds
+C_0008961725299149101400 o-- C_0013668956055875038006 : #m_TreeIds
+C_0006957544931699730721 <|-- C_0008961725299149101400
+C_0016784971897587310287 <|-- C_0001798349481862912617
+C_0008682225388935642099 <|-- C_0001798349481862912617
+C_0008233145949864337367 --+ C_0001798349481862912617
+C_0010243902860537568452 <|-- C_0004681548269774753393
+C_0014075246379232785037 --+ C_0004681548269774753393
+C_0004641332338685100389 --> C_0008878619518514402920 : #m_PixLabel
+C_0003719599131611608314 <|-- C_0004641332338685100389
+C_0008753300630880763288 --+ C_0004641332338685100389
+C_0015206428772284069665 ..> C_0008086986453811362695
+C_0015206428772284069665 o-- C_0007536766062617640391 : -itemList
+C_0007120283685576644899 ..> C_0003719599131611608314
+C_0009801949428267086324 --> C_0016784971897587310287 : #m_NavWidget
+C_0009801949428267086324 --> C_0015206428772284069665 : #m_Layout
+C_0009801949428267086324 --> C_0003719599131611608314 : #m_TopWidget
+C_0009801949428267086324 o-- C_0007120283685576644899 : #m_ItemList
+C_0009801949428267086324 <.. C_0012958471149463907653 : +<<friend>>
+C_0018231367947418340158 --+ C_0009801949428267086324
+C_0016784971897587310287 <|-- C_0017247911880730629307
+C_0001580677659159015879 <|-- C_0017247911880730629307
+C_0010038439774470127934 --+ C_0017247911880730629307
+C_0015005591191626886441 --+ C_0013466144202388291116
+C_0017035364212362709658 --+ C_0016990698768142099276
+C_0013748804682844678274 <|-- C_0011726080572192350045
+C_0004392457538818024128 --+ C_0011726080572192350045
+C_0000501814089152610819 --+ C_0011470310723418464941
+C_0017327163342245905379 o-- C_0015811914139583831551 : #m_Sort
+C_0003719599131611608314 <|-- C_0017327163342245905379
+C_0004309464472419493348 --+ C_0017327163342245905379
+C_0016878097032978705936 --+ C_0014166757705599443785
+C_0004092693287826167431 --+ C_0003499465546831980885
+C_0010072893334469142004 --+ C_0006761561849560241525
+C_0010299571920954301463 --> C_0008878619518514402920 : #m_PicLabel
+C_0015861217937035982923 <|-- C_0010299571920954301463
+C_0003106401680155993607 --+ C_0010299571920954301463
+C_0003719599131611608314 <|-- C_0013135932835954891233
+C_0018213856299383052299 --+ C_0013135932835954891233
+C_0004096346319118880025 --+ C_0004324426066601297395
+C_0005761119668636866247 --+ C_0015887948266292623904
+C_0005585336428873766322 --+ C_0014111134969277286202
+C_0000759186838551472471 --+ C_0010759746971638331437
+C_0013315262108056458163 --+ C_0000633394289939180735
+C_0018133026353236796798 --+ C_0017614140950615161771
+C_0014421311234882998663 --+ C_0006762038539747499472
+C_0006146030805943991220 --+ C_0013912967443304849519
+C_0007040132032702260322 <|-- C_0009310941222558096056
+C_0007040132032702260322 <|-- C_0007166035387177116381
+C_0002650736289862248794 o-- C_0013668956055875038006 : #m_PicIds
+C_0002650736289862248794 o-- C_0013668956055875038006 : #m_EventIds
+C_0007040132032702260322 <|-- C_0002650736289862248794
+C_0002998904225898284908 --+ C_0017179776166332407599
+C_0000610807544702001655 --> C_0014200603026059428073 : #m_Page2
+C_0017251908438591245673 --+ C_0000610807544702001655
+C_0018430051619231842068 ..> C_0009101272571180179610
+C_0007881600515158694937 --> C_0008878619518514402920 : #m_PixLabel
+C_0007881600515158694937 o-- C_0018430051619231842068 : #m_PicList
+C_0012241329645083209868 --+ C_0007881600515158694937
+C_0008635826322036212173 --> C_0008878619518514402920 : #m_PixLabel
+C_0003719599131611608314 <|-- C_0008635826322036212173
+C_0013263200480635894733 --+ C_0008635826322036212173
+C_0009497522529326779032 --+ C_0011597083778025882403
+C_0018430874608806809134 --+ C_0014200603026059428073
+C_0005283646481142617532 o-- C_0007120283685576644899 : #m_ItemList
+C_0003719599131611608314 <|-- C_0005283646481142617532
+C_0004770287542589437020 ..> C_0012250763917131286669
+C_0004770287542589437020 --> C_0008878619518514402920 : #m_PicLabel
+C_0003719599131611608314 <|-- C_0004770287542589437020
+C_0008434990765221697323 --+ C_0004770287542589437020
+C_0013255012911524292035 --+ C_0001269296377110112320
+C_0012438268324767187445 --> C_0008878619518514402920 : #m_PixLabel
+C_0003719599131611608314 <|-- C_0012438268324767187445
+C_0015607432136158011134 --+ C_0012438268324767187445
+C_0003719599131611608314 <|-- C_0016487728342993643045
+C_0007789895649018148812 --+ C_0016487728342993643045
+
+'Generated with clang-uml, version 0.6.2
+'LLVM version Debian clang version 19.1.7 (3+b1)
+@enduml

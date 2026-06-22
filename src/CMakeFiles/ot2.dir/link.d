@@ -13,7 +13,6 @@ ot2: \
   CMakeFiles/ot2.dir/otnavwidget.cpp.o \
   CMakeFiles/ot2.dir/otprefdlg.cpp.o \
   CMakeFiles/ot2.dir/otlistviewitem.cpp.o \
-  CMakeFiles/ot2.dir/ottreesummary.cpp.o \
   CMakeFiles/ot2.dir/othtmllistview.cpp.o \
   CMakeFiles/ot2.dir/otimageprovider.cpp.o \
   CMakeFiles/ot2.dir/otsimplenavwidget.cpp.o \
@@ -22,23 +21,16 @@ ot2: \
   CMakeFiles/ot2.dir/otnewpicdlg.cpp.o \
   CMakeFiles/ot2.dir/otneweventdlg.cpp.o \
   CMakeFiles/ot2.dir/otindexedlistitem.cpp.o \
-  CMakeFiles/ot2.dir/oteventsummary.cpp.o \
   CMakeFiles/ot2.dir/otpixlabelnodistort.cpp.o \
-  CMakeFiles/ot2.dir/otpicsummary.cpp.o \
   CMakeFiles/ot2.dir/otpicview.cpp.o \
-  CMakeFiles/ot2.dir/otpotsummary.cpp.o \
   CMakeFiles/ot2.dir/oteventview.cpp.o \
   CMakeFiles/ot2.dir/otpotview.cpp.o \
   CMakeFiles/ot2.dir/otnewpotdlg.cpp.o \
-  CMakeFiles/ot2.dir/ottreehistorytopwidget.cpp.o \
   CMakeFiles/ot2.dir/ottreehistoryview.cpp.o \
   CMakeFiles/ot2.dir/otabstractnavwidget.cpp.o \
-  CMakeFiles/ot2.dir/otlinenavwidget.cpp.o \
-  CMakeFiles/ot2.dir/otpicdisplay.cpp.o \
   CMakeFiles/ot2.dir/oteventdisplay.cpp.o \
   CMakeFiles/ot2.dir/otpothistoryview.cpp.o \
   CMakeFiles/ot2.dir/otpotevent.cpp.o \
-  CMakeFiles/ot2.dir/otpothistorytopwidget.cpp.o \
   CMakeFiles/ot2.dir/otfullsizepicview.cpp.o \
   CMakeFiles/ot2.dir/otscalepicwidget.cpp.o \
   CMakeFiles/ot2.dir/otnewspeciesdlg.cpp.o \
@@ -46,13 +38,11 @@ ot2: \
   CMakeFiles/ot2.dir/othomewidget.cpp.o \
   CMakeFiles/ot2.dir/otmanual.cpp.o \
   CMakeFiles/ot2.dir/otabout.cpp.o \
-  CMakeFiles/ot2.dir/ottreehistorybotttomwidget.cpp.o \
   CMakeFiles/ot2.dir/ottableview.cpp.o \
   CMakeFiles/ot2.dir/otchoosedefaultpic.cpp.o \
   CMakeFiles/ot2.dir/othtmlexportdlg.cpp.o \
   CMakeFiles/ot2.dir/otmiscprefpane.cpp.o \
   CMakeFiles/ot2.dir/otabstracttableview.cpp.o \
-  CMakeFiles/ot2.dir/otcheckbox.cpp.o \
   CMakeFiles/ot2.dir/oteventtable.cpp.o \
   CMakeFiles/ot2.dir/ottreetable.cpp.o \
   CMakeFiles/ot2.dir/otpicturetable.cpp.o \
@@ -68,9 +58,7 @@ ot2: \
   CMakeFiles/ot2.dir/otresizingthread.cpp.o \
   CMakeFiles/ot2.dir/otloadimagethread.cpp.o \
   CMakeFiles/ot2.dir/otpicupdateevent.cpp.o \
-  CMakeFiles/ot2.dir/otupdatepothistoryevent.cpp.o \
   CMakeFiles/ot2.dir/otupdatetreehistoryevent.cpp.o \
-  CMakeFiles/ot2.dir/oteventnavwidget.cpp.o \
   CMakeFiles/ot2.dir/ottreeevent.cpp.o \
   CMakeFiles/ot2.dir/otpothevent.cpp.o \
   CMakeFiles/ot2.dir/oteventdisplayview.cpp.o \
@@ -220,8 +208,6 @@ CMakeFiles/ot2.dir/otprefdlg.cpp.o:
 
 CMakeFiles/ot2.dir/otlistviewitem.cpp.o:
 
-CMakeFiles/ot2.dir/ottreesummary.cpp.o:
-
 CMakeFiles/ot2.dir/othtmllistview.cpp.o:
 
 CMakeFiles/ot2.dir/otimageprovider.cpp.o:
@@ -238,15 +224,9 @@ CMakeFiles/ot2.dir/otneweventdlg.cpp.o:
 
 CMakeFiles/ot2.dir/otindexedlistitem.cpp.o:
 
-CMakeFiles/ot2.dir/oteventsummary.cpp.o:
-
 CMakeFiles/ot2.dir/otpixlabelnodistort.cpp.o:
 
-CMakeFiles/ot2.dir/otpicsummary.cpp.o:
-
 CMakeFiles/ot2.dir/otpicview.cpp.o:
-
-CMakeFiles/ot2.dir/otpotsummary.cpp.o:
 
 CMakeFiles/ot2.dir/oteventview.cpp.o:
 
@@ -254,23 +234,15 @@ CMakeFiles/ot2.dir/otpotview.cpp.o:
 
 CMakeFiles/ot2.dir/otnewpotdlg.cpp.o:
 
-CMakeFiles/ot2.dir/ottreehistorytopwidget.cpp.o:
-
 CMakeFiles/ot2.dir/ottreehistoryview.cpp.o:
 
 CMakeFiles/ot2.dir/otabstractnavwidget.cpp.o:
-
-CMakeFiles/ot2.dir/otlinenavwidget.cpp.o:
-
-CMakeFiles/ot2.dir/otpicdisplay.cpp.o:
 
 CMakeFiles/ot2.dir/oteventdisplay.cpp.o:
 
 CMakeFiles/ot2.dir/otpothistoryview.cpp.o:
 
 CMakeFiles/ot2.dir/otpotevent.cpp.o:
-
-CMakeFiles/ot2.dir/otpothistorytopwidget.cpp.o:
 
 CMakeFiles/ot2.dir/otfullsizepicview.cpp.o:
 
@@ -286,8 +258,6 @@ CMakeFiles/ot2.dir/otmanual.cpp.o:
 
 CMakeFiles/ot2.dir/otabout.cpp.o:
 
-CMakeFiles/ot2.dir/ottreehistorybotttomwidget.cpp.o:
-
 CMakeFiles/ot2.dir/ottableview.cpp.o:
 
 CMakeFiles/ot2.dir/otchoosedefaultpic.cpp.o:
@@ -297,8 +267,6 @@ CMakeFiles/ot2.dir/othtmlexportdlg.cpp.o:
 CMakeFiles/ot2.dir/otmiscprefpane.cpp.o:
 
 CMakeFiles/ot2.dir/otabstracttableview.cpp.o:
-
-CMakeFiles/ot2.dir/otcheckbox.cpp.o:
 
 CMakeFiles/ot2.dir/oteventtable.cpp.o:
 
@@ -330,11 +298,7 @@ CMakeFiles/ot2.dir/otloadimagethread.cpp.o:
 
 CMakeFiles/ot2.dir/otpicupdateevent.cpp.o:
 
-CMakeFiles/ot2.dir/otupdatepothistoryevent.cpp.o:
-
 CMakeFiles/ot2.dir/otupdatetreehistoryevent.cpp.o:
-
-CMakeFiles/ot2.dir/oteventnavwidget.cpp.o:
 
 CMakeFiles/ot2.dir/ottreeevent.cpp.o:
 

@@ -2,8 +2,6 @@ file(REMOVE_RECURSE
   "CMakeFiles/ot2_autogen"
   "ot2_autogen/include/ui_dbprefpane.h"
   "ot2_autogen/include/ui_editpicdlgtemp.h"
-  "ot2_autogen/include/ui_eventnavwidget.h"
-  "ot2_autogen/include/ui_linenavwidget.h"
   "ot2_autogen/include/ui_mainwindow.h"
   "ot2_autogen/include/ui_navwidget.h"
   "ot2_autogen/include/ui_neweventdlg.h"

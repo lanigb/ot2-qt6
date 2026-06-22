@@ -197,19 +197,15 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtCore/qyieldcpu.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QAction \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QActionGroup \
-	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QContextMenuEvent \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QImage \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QPageLayout \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QPixmap \
-	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/QTransform \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qaction.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qactiongroup.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qbitmap.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qbrush.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qcolor.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qcursor.h \
-	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qevent.h \
-	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qeventpoint.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qfont.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qfontinfo.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qfontmetrics.h \
@@ -218,7 +214,6 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qguiapplication_platform.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qicon.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qimage.h \
-	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qinputdevice.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qinputmethod.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qkeysequence.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpagedpaintdevice.h \
@@ -231,13 +226,10 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpicture.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpixelformat.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpixmap.h \
-	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpointingdevice.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qpolygon.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qregion.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qrgb.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qrgba64.h \
-	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qscreen.h \
-	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qscreen_platform.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qtextcursor.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qtextdocument.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qtextformat.h \
@@ -247,8 +239,6 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qtguiglobal.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qtransform.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qvalidator.h \
-	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qvector2d.h \
-	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qvectornd.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtGui/qwindowdefs.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qssl.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtNetwork/qsslcertificate.h \
@@ -289,7 +279,6 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/qtwebenginewidgetsglobal.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWebEngineWidgets/qwebengineview.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QApplication \
-	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QCheckBox \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QComboBox \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QDateEdit \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/QDialog \
@@ -326,7 +315,6 @@ ot2_autogen/timestamp: \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qabstractspinbox.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qapplication.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qboxlayout.h \
-	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qcheckbox.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qcombobox.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qdatetimeedit.h \
 	/home/alain/Qt/6.11.1/gcc_64/include/QtWidgets/qdialog.h \
@@ -375,8 +363,6 @@ ot2_autogen/timestamp: \
 	/home/alain/devel/ot2-qt6/src/otabstracttableview.h \
 	/home/alain/devel/ot2-qt6/src/otapplication.cpp \
 	/home/alain/devel/ot2-qt6/src/otapplication.h \
-	/home/alain/devel/ot2-qt6/src/otcheckbox.cpp \
-	/home/alain/devel/ot2-qt6/src/otcheckbox.h \
 	/home/alain/devel/ot2-qt6/src/otchoosedefaultpic.cpp \
 	/home/alain/devel/ot2-qt6/src/otchoosedefaultpic.h \
 	/home/alain/devel/ot2-qt6/src/otdbprefpane.cpp \
@@ -391,10 +377,6 @@ ot2_autogen/timestamp: \
 	/home/alain/devel/ot2-qt6/src/oteventdisplay.h \
 	/home/alain/devel/ot2-qt6/src/oteventdisplayview.cpp \
 	/home/alain/devel/ot2-qt6/src/oteventdisplayview.h \
-	/home/alain/devel/ot2-qt6/src/oteventnavwidget.cpp \
-	/home/alain/devel/ot2-qt6/src/oteventnavwidget.h \
-	/home/alain/devel/ot2-qt6/src/oteventsummary.cpp \
-	/home/alain/devel/ot2-qt6/src/oteventsummary.h \
 	/home/alain/devel/ot2-qt6/src/oteventtable.cpp \
 	/home/alain/devel/ot2-qt6/src/oteventtable.h \
 	/home/alain/devel/ot2-qt6/src/oteventview.cpp \
@@ -421,8 +403,6 @@ ot2_autogen/timestamp: \
 	/home/alain/devel/ot2-qt6/src/otindexedaction.h \
 	/home/alain/devel/ot2-qt6/src/otindexedlistitem.cpp \
 	/home/alain/devel/ot2-qt6/src/otindexedlistitem.h \
-	/home/alain/devel/ot2-qt6/src/otlinenavwidget.cpp \
-	/home/alain/devel/ot2-qt6/src/otlinenavwidget.h \
 	/home/alain/devel/ot2-qt6/src/otlistviewitem.cpp \
 	/home/alain/devel/ot2-qt6/src/otlistviewitem.h \
 	/home/alain/devel/ot2-qt6/src/otloadimagethread.cpp \
@@ -449,10 +429,6 @@ ot2_autogen/timestamp: \
 	/home/alain/devel/ot2-qt6/src/otnewtreedlg.h \
 	/home/alain/devel/ot2-qt6/src/otpathprefpane.cpp \
 	/home/alain/devel/ot2-qt6/src/otpathprefpane.h \
-	/home/alain/devel/ot2-qt6/src/otpicdisplay.cpp \
-	/home/alain/devel/ot2-qt6/src/otpicdisplay.h \
-	/home/alain/devel/ot2-qt6/src/otpicsummary.cpp \
-	/home/alain/devel/ot2-qt6/src/otpicsummary.h \
 	/home/alain/devel/ot2-qt6/src/otpicturelistwidget.cpp \
 	/home/alain/devel/ot2-qt6/src/otpicturelistwidget.h \
 	/home/alain/devel/ot2-qt6/src/otpicturetable.cpp \
@@ -467,12 +443,8 @@ ot2_autogen/timestamp: \
 	/home/alain/devel/ot2-qt6/src/otpotevent.h \
 	/home/alain/devel/ot2-qt6/src/otpothevent.cpp \
 	/home/alain/devel/ot2-qt6/src/otpothevent.h \
-	/home/alain/devel/ot2-qt6/src/otpothistorytopwidget.cpp \
-	/home/alain/devel/ot2-qt6/src/otpothistorytopwidget.h \
 	/home/alain/devel/ot2-qt6/src/otpothistoryview.cpp \
 	/home/alain/devel/ot2-qt6/src/otpothistoryview.h \
-	/home/alain/devel/ot2-qt6/src/otpotsummary.cpp \
-	/home/alain/devel/ot2-qt6/src/otpotsummary.h \
 	/home/alain/devel/ot2-qt6/src/otpottable.cpp \
 	/home/alain/devel/ot2-qt6/src/otpottable.h \
 	/home/alain/devel/ot2-qt6/src/otpotview.cpp \
@@ -505,20 +477,12 @@ ot2_autogen/timestamp: \
 	/home/alain/devel/ot2-qt6/src/ottableview.h \
 	/home/alain/devel/ot2-qt6/src/ottreeevent.cpp \
 	/home/alain/devel/ot2-qt6/src/ottreeevent.h \
-	/home/alain/devel/ot2-qt6/src/ottreehistorybotttomwidget.cpp \
-	/home/alain/devel/ot2-qt6/src/ottreehistorybotttomwidget.h \
-	/home/alain/devel/ot2-qt6/src/ottreehistorytopwidget.cpp \
-	/home/alain/devel/ot2-qt6/src/ottreehistorytopwidget.h \
 	/home/alain/devel/ot2-qt6/src/ottreehistoryview.cpp \
 	/home/alain/devel/ot2-qt6/src/ottreehistoryview.h \
-	/home/alain/devel/ot2-qt6/src/ottreesummary.cpp \
-	/home/alain/devel/ot2-qt6/src/ottreesummary.h \
 	/home/alain/devel/ot2-qt6/src/ottreetable.cpp \
 	/home/alain/devel/ot2-qt6/src/ottreetable.h \
 	/home/alain/devel/ot2-qt6/src/ottreeview.cpp \
 	/home/alain/devel/ot2-qt6/src/ottreeview.h \
-	/home/alain/devel/ot2-qt6/src/otupdatepothistoryevent.cpp \
-	/home/alain/devel/ot2-qt6/src/otupdatepothistoryevent.h \
 	/home/alain/devel/ot2-qt6/src/otupdatetreehistoryevent.cpp \
 	/home/alain/devel/ot2-qt6/src/otupdatetreehistoryevent.h \
 	/home/alain/devel/ot2-qt6/src/otutils.cpp \
@@ -816,8 +780,6 @@ ot2_autogen/timestamp: \
 	/usr/lib/linux/uapi/x86/asm/types.h \
 	/home/alain/devel/ot2-qt6/src/dbprefpane.ui \
 	/home/alain/devel/ot2-qt6/src/editpicdlgtemp.ui \
-	/home/alain/devel/ot2-qt6/src/eventnavwidget.ui \
-	/home/alain/devel/ot2-qt6/src/linenavwidget.ui \
 	/home/alain/devel/ot2-qt6/src/navwidget.ui \
 	/home/alain/devel/ot2-qt6/src/neweventdlg.ui \
 	/home/alain/devel/ot2-qt6/src/newpicdlgtemp.ui \

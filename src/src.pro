@@ -11,9 +11,7 @@ FORMS += dbprefpane.ui \
   newpicdlgtemp.ui \
   neweventdlg.ui \
   newpotdlg.ui \
-  linenavwidget.ui \
   editpicdlgtemp.ui \
-  eventnavwidget.ui
 TRANSLATIONS += ot2.french.ts \
   ot2.german.ts \
   ot2.dutch.ts \
@@ -30,29 +28,21 @@ HEADERS += otmainwindow.h \
   otnavwidget.h \
   otprefdlg.h \
   otlistviewitem.h \
-  ottreesummary.h \
   ottreeview.h \
   otnewtreedlg.h \
   otnewpicdlg.h \
   otneweventdlg.h \
   otindexedlistitem.h \
-  oteventsummary.h \
   otpixlabelnodistort.h \
-  otpicsummary.h \
   otpicview.h \
-  otpotsummary.h \
   otpotview.h \
   oteventview.h \
   otnewpotdlg.h \
-  ottreehistorytopwidget.h \
   ottreehistoryview.h \
   otabstractnavwidget.h \
-  otlinenavwidget.h \
-  otpicdisplay.h \
   oteventdisplay.h \
   otpothistoryview.h \
   otpotevent.h \
-  otpothistorytopwidget.h \
   otfullsizepicview.h \
   otscalepicwidget.h \
   otnewspeciesdlg.h \
@@ -60,13 +50,11 @@ HEADERS += otmainwindow.h \
   othomewidget.h \
   otmanual.h \
   otabout.h \
-  ottreehistorybotttomwidget.h \
   ottableview.h \
   otchoosedefaultpic.h \
   othtmlexportdlg.h \
   otmiscprefpane.h \
   otabstracttableview.h \
-  otcheckbox.h \
   oteventtable.h \
   ottreetable.h \
   otpicturetable.h \
@@ -82,9 +70,7 @@ HEADERS += otmainwindow.h \
   otresizingthread.h \
   otloadimagethread.h \
   otpicupdateevent.h \
-  otupdatepothistoryevent.h \
   otupdatetreehistoryevent.h \
-  oteventnavwidget.h \
   ottreeevent.h \
   otpothevent.h \
   oteventdisplayview.h \
@@ -107,30 +93,22 @@ SOURCES += otmainwindow.cpp \
   otlistview.cpp \
   otprefdlg.cpp \
   otlistviewitem.cpp \
-  ottreesummary.cpp \
   ottreeview.cpp \
   otnewtreedlg.cpp \
   otnewpicdlg.cpp \
   otneweventdlg.cpp \
   otindexedlistitem.cpp \
-  oteventsummary.cpp \
   otpixlabelnodistort.cpp \
-  otpicsummary.cpp \
   otpicview.cpp \
-  otpotsummary.cpp \
   oteventview.cpp \
   otpotview.cpp \
   otnewpotdlg.cpp \
   ot2.cpp \
-  ottreehistorytopwidget.cpp \
   ottreehistoryview.cpp \
   otabstractnavwidget.cpp \
-  otlinenavwidget.cpp \
-  otpicdisplay.cpp \
   oteventdisplay.cpp \
   otpothistoryview.cpp \
   otpotevent.cpp \
-  otpothistorytopwidget.cpp \
   otfullsizepicview.cpp \
   otscalepicwidget.cpp \
   otnewspeciesdlg.cpp \
@@ -138,13 +116,11 @@ SOURCES += otmainwindow.cpp \
   othomewidget.cpp \
   otmanual.cpp \
   otabout.cpp \
-  ottreehistorybotttomwidget.cpp \
   ottableview.cpp \
   otchoosedefaultpic.cpp \
   othtmlexportdlg.cpp \
   otmiscprefpane.cpp \
   otabstracttableview.cpp \
-  otcheckbox.cpp \
   oteventtable.cpp\
   ottreetable.cpp \
   otpicturetable.cpp \
@@ -160,9 +136,7 @@ SOURCES += otmainwindow.cpp \
   otresizingthread.cpp \
   otloadimagethread.cpp \
   otpicupdateevent.cpp \
-  otupdatepothistoryevent.cpp \
   otupdatetreehistoryevent.cpp \
-  oteventnavwidget.cpp \
   ottreeevent.cpp \
   otpothevent.cpp \
   oteventdisplayview.cpp \

@@ -1,0 +1,8 @@
+compilation_database_dir: build
+
+diagrams:
+  hierarchy:
+    type: class
+    glob:
+      - src/**/*.cpp
+      - include/**/*.hpp

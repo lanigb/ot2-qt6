@@ -42,8 +42,6 @@ class OTDbCantInitErr : public OTDbErr
 {};
 class OTNoDbPathErr: public OTDbErr
 {};
-class OTDbMoreRecent: public OTDbErr
-{};
 class OTIncompatibleDb: public OTDbErr
 {};
 class OTCantUpdateDb: public OTDbErr
@@ -51,8 +49,6 @@ class OTCantUpdateDb: public OTDbErr
 class OTUnknowDbErr : public OTDbErr
 {};
 
-class OTDbHasOtherTablesErr : public OTDbErr
-{};
 class OTDbEmptyErr : public OTDbErr
 {};
 class OTDbFailedQueryErr:  public OTDbErr

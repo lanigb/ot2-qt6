@@ -10,7 +10,6 @@ set(OT2_SOURCES
     otnavwidget.cpp
     otprefdlg.cpp
     otlistviewitem.cpp
-    ottreesummary.cpp
     othtmllistview.cpp
     otimageprovider.cpp
     otsimplenavwidget.cpp
@@ -19,23 +18,16 @@ set(OT2_SOURCES
     otnewpicdlg.cpp
     otneweventdlg.cpp
     otindexedlistitem.cpp
-    oteventsummary.cpp
     otpixlabelnodistort.cpp
-    otpicsummary.cpp
     otpicview.cpp
-    otpotsummary.cpp
     oteventview.cpp
     otpotview.cpp
     otnewpotdlg.cpp
-    ottreehistorytopwidget.cpp
     ottreehistoryview.cpp
     otabstractnavwidget.cpp
-    otlinenavwidget.cpp
-    otpicdisplay.cpp
     oteventdisplay.cpp
     otpothistoryview.cpp
     otpotevent.cpp
-    otpothistorytopwidget.cpp
     otfullsizepicview.cpp
     otscalepicwidget.cpp
     otnewspeciesdlg.cpp
@@ -43,13 +35,11 @@ set(OT2_SOURCES
     othomewidget.cpp
     otmanual.cpp
     otabout.cpp
-    ottreehistorybotttomwidget.cpp
     ottableview.cpp
     otchoosedefaultpic.cpp
     othtmlexportdlg.cpp
     otmiscprefpane.cpp
     otabstracttableview.cpp
-    otcheckbox.cpp
     oteventtable.cpp
     ottreetable.cpp
     otpicturetable.cpp
@@ -65,9 +55,7 @@ set(OT2_SOURCES
     otresizingthread.cpp
     otloadimagethread.cpp
     otpicupdateevent.cpp
-    otupdatepothistoryevent.cpp
     otupdatetreehistoryevent.cpp
-    oteventnavwidget.cpp
     ottreeevent.cpp
     otpothevent.cpp
     oteventdisplayview.cpp
@@ -91,9 +79,7 @@ set(OT2_UI_FILES
     newpicdlgtemp.ui
     neweventdlg.ui
     newpotdlg.ui
-    linenavwidget.ui
     editpicdlgtemp.ui
-    eventnavwidget.ui
 )
 
 # ── Ressources ────────────────────────────────────────────────────────────────
